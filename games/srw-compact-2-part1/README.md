@@ -1,4 +1,4 @@
-# Super Robot Taisen Compact 2 Part 1: Earth Upheaval - AI English translation patch v1.1
+# Super Robot Taisen Compact 2 Part 1: Earth Upheaval - AI English translation patch v1.2
 
 **Super Robot Taisen Compact 2 Part 1: Earth Upheaval** (スーパーロボット大戦コンパクト2 第1部 地上激動篇) is the first of three cartridges that tell one story: Banpresto's tactical-RPG crossover of the Super Robot Wars series for the monochrome WonderSwan (2001-02). You move your robots on a map, fight with spirit commands and weapons, and read the story between stages. This cartridge's story is set in: Earth: Japan, the world, Byston Well and Jaburo. It was released only in Japan. This patch translates all the text the game shows into English. The other two parts are separate patches.
 
@@ -17,7 +17,8 @@
 **How it was made: AI translation, independent checks, human decisions**
 
 * Claude worked out the game's text format (one id table, banks of messages and quotes, a names block, cut-in and prologue tables), wrote the English, redrew the picture text and rebuilt the ROM, repacking text into free space so that lines fit the original boxes. The ROM stays 4 MiB, like the original.
-* The final build (r20) went through the project's automated test run: 17 of 18 checks passed. The one that did not is the random-play soak: from one saved state the screen held still a little longer than on the original. That same flag has come up in every run since early builds; the frames were looked at each time and nothing was wrong on screen. The run includes:
+* 1.2 (build r21) changes only short labels and eight layout positions. On it the builder's byte check, a label-width probe on the menu, status, upgrade, forecast and pilot screens and the menu-tour Japanese detector (0 flags) were run, and every changed screen was compared on screen with the original and with 1.1.
+* The 1.1 build (r20) went through the project's automated test run: 17 of 18 checks passed. The one that did not is the random-play soak: from one saved state the screen held still a little longer than on the original. That same flag has come up in every run since early builds; the frames were looked at each time and nothing was wrong on screen. The run includes:
   * every string decoded, re-encoded and rebuilt byte for byte; no Japanese text candidate uncovered;
   * 11,665 text units drawn by the game's own renderer: 0 flagged; the same sweep on the original flags Japanese, so the check can see it;
   * 119 starts from saved states across the game, 330,827 frames of menus, map and dialogue: no Japanese on screen at runtime; the same run on the original sees it;
@@ -33,10 +34,12 @@
 * the hero name drawn by a message from a save made with the English keyboard (the capture shows the garble of a Japanese save)
 * part 1 scene 0Eh frames of the original that come from a different moment than the English ones (the English reads correctly)
 * **The game was not played from start to finish by a person**, and not on real hardware.
+* **Labels (1.2):** the spirit abbreviation So and the "Scenario Info" box header were not seen on screen; the shortened skill names were shown by a test build, not with a pilot who has them in play.
 * **Result captions (1.1):** the five captions that depend on the defending unit (Double Image, Mach Special, True Mach Special, Getter Vision, Aura Barrier) were not reached in a real battle; real battles showed only Beam Coating and Critical. All nine were checked in the Debug edition's Battle Test.
 
 **Changelog**
 
+* **v1.2** (2026-12-01): labels that were wider than their space no longer spill a letter into the next row or over a number: the unit command menu (Xfrm, Wtr, Part, Supp), the shield line and terrain ranks of the unit status, the unit type (G/Undg), the attack line of the weapon upgrade box (Atk Pwr), skill names with a level (Cyber-NT, Holy Warr.), the spirit abbreviation So and the stage list terrain (Spc). Found from a player report; thank you. The Debug edition has the same fixes.
 * **v1.1** (2026-11-28): nine battle result caption pictures (Double Image, Critical, Beam Coating, E-Field, Mach Special, Aura Barrier, Getter Vision, True Mach Special, Shield) were still Japanese in 1.0 and are now English. They turned up when we checked this game after a player sent screenshots of the same kind of fault in Compact 3: thanks to that player. Saves keep working: the 1.0 and 1.1 builds differ only in those nine pictures and the checksum (checked by comparing the two ROMs byte by byte; I did not load a 1.0 save into 1.1). Apply the 1.1 patch to the original Japanese ROM, not to an English ROM. It applies to the standard and the Debug edition.
 * **v1.0**: first public release.
 * **v1.0, Debug edition added**: a second patch whose Debug Menu opens with Y1 + START on the title; the standard patch is unchanged.
@@ -132,6 +135,10 @@ Debug edition only (the original's developer screens, forced by RAM pokes, on th
 
    ![Battle result caption (Critical) in the Debug edition's Battle Test: the 1.0 build on the left (caption still Japanese), 1.1 on the right; the left side is not the Japanese original (new in 1.1)](images/20-battle-caption.png)
 
+21. Unit command menu: the Japanese original, 1.1 with the labels cut (Xfor, Wate, Part:, Resu) and 1.2 (Xfrm, Wtr, Part, Supp); a test build puts these four commands in the slots of a saved map (new in 1.2)
+
+   ![Unit command menu: the Japanese original, 1.1 with the labels cut (Xfor, Wate, Part:, Resu) and 1.2 (Xfrm, Wtr, Part, Supp); a test build puts these four commands in the slots of a saved map (new in 1.2)](images/22-label-fix.png)
+
 **Editions**
 
 Both patches go on the same Japanese ROM and give a 4,194,304-byte file; each is released on its own.
@@ -140,9 +147,9 @@ Both patches go on the same Japanese ROM and give a 4,194,304-byte file; each is
 
 | --- | --- | --- | --- |
 
-| Standard | `srw-compact-2-part1-en-1.1.bps` | `AA88E0A3` | `49d7f346a659fe810b1c8597cdcc18334fc94410` |
+| Standard | `srw-compact-2-part1-en-1.2.bps` | `EFDB6BC5` | `b4443a6651c88beb21dbb03a7b4f35f5e0ae87c6` |
 
-| Debug | `srw-compact-2-part1-en-debug-1.1.bps` | `A37089E8` | `9272d7115589b77fbeadbec18d9de9dc903976d8` |
+| Debug | `srw-compact-2-part1-en-debug-1.2.bps` | `905F49FC` | `8011496a7c33a75aa6c0bd057743b3f4626a6d75` |
 
 **Debug**
 
@@ -153,12 +160,12 @@ The same translation as the standard patch, plus a **Debug Menu**: on the title 
 
 Apply the BPS file to the Japanese ROM **Super Robot Taisen Compact 2 - Dai-1-bu - Chijou Gekidou Hen (Japan).ws** (4,194,304 bytes, CRC32 `782877BC`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes:
 
-* Standard: `srw-compact-2-part1-en-1.1.bps`; the result should be CRC32 AA88E0A3.
-* Debug edition: `srw-compact-2-part1-en-debug-1.1.bps`; the result should be CRC32 A37089E8.
+* Standard: `srw-compact-2-part1-en-1.2.bps`; the result should be CRC32 EFDB6BC5.
+* Debug edition: `srw-compact-2-part1-en-debug-1.2.bps`; the result should be CRC32 905F49FC.
 
 It's a monochrome WonderSwan game, so keep the .ws extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `782877BC`); another revision is refused or gives a wrong result.
 
-**Download:** `srw-compact-2-part1-en-1.1.bps`, `srw-compact-2-part1-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.1).
+**Download:** `srw-compact-2-part1-en-1.2.bps`, `srw-compact-2-part1-en-debug-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-2-part1-v1.2).
 
 **Known issues (Debug edition)**
 
@@ -171,7 +178,7 @@ It's a monochrome WonderSwan game, so keep the .ws extension. You must provide y
 
 **Technical notes (for the curious)**
 
-* The Debug edition (`srw-compact-2-part1-en-debug-1.1.bps`) is the standard build plus `tools/sr2_debug_edition.py`: a Y1 + START check in the two key tests of the title, a new mode 16h menu, English labels in mode 12h and a few code hooks in unused ROM space (3DE000h-3DFFFFh); it is a separate patch, not part of the standard patch. It was checked by applying it to the original ROM and comparing with the Debug build byte for byte; the standard build was not changed.
+* The Debug edition (`srw-compact-2-part1-en-debug-1.2.bps`) is the standard build plus `tools/sr2_debug_edition.py`: a Y1 + START check in the two key tests of the title, a new mode 16h menu, English labels in mode 12h and a few code hooks in unused ROM space (3DE000h-3DFFFFh); it is a separate patch, not part of the standard patch. It was checked by applying it to the original ROM and comparing with the Debug build byte for byte; the standard build was not changed.
 
 **A Note On My Justifications for AI Use**
 
