@@ -139,9 +139,9 @@ Debug edition only (the original's developer screens, forced by RAM pokes, on th
 
    ![Battle result caption (Critical) in the Debug edition's Battle Test: the 1.0 build on the left (caption still Japanese), 1.1 on the right; the left side is not the Japanese original (new in 1.1)](images/21-battle-caption.png)
 
-22. Unit command menu: the Japanese original, 1.1 with the labels cut (Xfor, Wate, Part:, Resu) and 1.2 (Xfrm, Wtr, Part, Supp); a test build puts these four commands in the slots of a saved map (new in 1.2)
+22. Unit command menu with the four commands 1.2 shortened so they fit (Xfrm, Wtr, Part, Supp; 1.1 cut them to Xfor, Wate, Part:, Resu); a test build puts these four commands in the slots of a saved map (new in 1.2)
 
-   ![Unit command menu: the Japanese original, 1.1 with the labels cut (Xfor, Wate, Part:, Resu) and 1.2 (Xfrm, Wtr, Part, Supp); a test build puts these four commands in the slots of a saved map (new in 1.2)](images/22-label-fix.png)
+   ![Unit command menu with the four commands 1.2 shortened so they fit (Xfrm, Wtr, Part, Supp; 1.1 cut them to Xfor, Wate, Part:, Resu); a test build puts these four commands in the slots of a saved map (new in 1.2)](images/22-label-fix.png)
 
 **Editions**
 
