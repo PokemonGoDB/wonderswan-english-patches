@@ -1,4 +1,4 @@
-# Tokyo Majin Gakuen: Fuju Houroku (WonderSwan) - AI English translation patch v1.0
+# Tokyo Majin Gakuen: Fuju Houroku (WonderSwan) - AI English translation patch v1.1
 
 **Tokyo Majin Gakuen: Fuju Houroku** (東京魔人學園 符咒封録) is a story-driven spell-card battle game for the WonderSwan, made by Shout! Designworks and published by Asmik Ace Entertainment (12 October 2000), based on the *Tokyo Majin* series. You play a hero who is made the tutelary god of two teenagers, Shun Yamura and Isuzu Mizukane, and together you seal the evil (邪気) spreading across Tokyo by fighting with spell cards, over 13 chapters. The console is held on its side. This patch translates the text the game shows into English.
 
@@ -9,20 +9,20 @@
 * **The story:** 18,130 text boxes across the 13 chapters, the 120 card-character conversations, narration and the ending with the staff roll. The villains' threats and the dark scenes are kept at full strength, as the Japanese has them (decision items 11-14).
 * **Menus and systems:** the title and settings menus, name entry (Latin letters, 6 per part), birthplace, birthday and blood type, the deck editor, card lists and card details, the shops and trade lists, the battle screens and prompts, the rules help and the 27-page tutorial.
 * **Names and terms:** the card, skill and place names, and the roughly 400 picture labels (title, chapter cards, place banners, card titles, the brush banners Switch / Victory / Defeat / Fight!!, the seal and emotion effects, the Koumyouin sin labels). Character names follow the licensed *Tokyo Majin* anime (ADV/Funimation) where it has the character (for example Tatsuma Hiyuu, and **Reiji Sagaya** as the owner chose); the rest use the game's own readings. Sources are in `official-names.md`; no English release of any game in the series exists.
-* **Choices made on the decision pages (44 items in three rounds, all answered):** the default hero name is Hiyuu / Tatsu (Tatsuma does not fit 6 letters); the cast-roll name 嵯峨野麗司 is Reiji Sagaya; the card detail shows an English element word (Wood, Fire, Earth, Metal, Water) under each element circle while the kanji stay in the circle; the brush banners are redrawn in a brush style; the sin labels are whole words ("Greed" for 貪欲); the Versus screen is centred.
+* **Choices made on the decision pages (45 items in four rounds, all answered):** the default hero name is Hiyuu / Tatsu (Tatsuma does not fit 6 letters); the cast-roll name 嵯峨野麗司 is Reiji Sagaya; the card detail shows an English element word (Wood, Fire, Earth, Metal, Water) under each element circle while the kanji stay in the circle; the brush banners are redrawn in a brush style; the sin labels are whole words ("Greed" for 貪欲); the Versus screen is centred; for 1.1, the six shortened card names were approved as built (item 45).
 * **Letter size:** story, deck and list text use a slim 11-pixel-capital font, a little smaller than the original's 13-pixel kanji (owner item 4); numbers and the big banners are drawn at or above the original size. The project's font-size table (`qa/font-size.json`) lists every place that stays smaller.
 * **Stays Japanese by decision:** the studio logo 魔人プロジェクト and the mottos around the title (items 24, 37), the element kanji in the card circles (item 25) and the small kanji icons of the emotion crosses (item 27).
 
 **How it was made: AI translation, independent checks, human decisions**
 
 * Claude worked out the game's text format (Shift-JIS runs in 128 banks, six interpreters, a tile-pair font), wrote the English, redrew the picture text, and rebuilt the ROM with a proportional-width renderer in free ROM space so that lines and names fit the original boxes. The ROM stays 8 MiB, like the original.
-* The final build (f15) went through a full automated run of 9 checks. Results:
+* Version 1.1 (build f17) changes only what the changelog lists. Checked for 1.1: the deck editor (all ten index tabs in all five card kinds, the land list and info panel), the card detail panel and the keyword help list on screen beside the original, enlarged; the six large and four small redrawn card titles as pictures against the originals at 4x; the runtime Japanese detector on 19 battle and deck-editor states (381,406 frames, no Japanese); the ending and staff roll again (927 screens, no Japanese, nothing past a box edge; the renamed Fox Mask Priestess fits); and a 1.0 save loads. Then the 1.1 build went through the same full automated run of 9 checks as 1.0, with the same results:
   * the coverage checker finds all 51,758 Japanese text runs of the original handled;
   * the rendering sweep ran 159 scenarios (every story entry and character conversation, with the widest player name) in the emulator with every font call logged: 10,073 boxes, 0 flags (nothing past the right edge, no box with too many lines), 0 Japanese glyphs;
   * the runtime Japanese detector walked 33 saved states (about 990,000 frames) and saw no Japanese on the English build; the same detector sees 268 Japanese glyphs on the original (control);
   * the attract loop (90,000 frames from power-on, both ROMs), the ending and staff roll (927 screens on the English build, 0 Japanese; the original shows 869), and 80 screen-inventory captures per ROM all passed;
   * a soak of 2,970,000 frames from 33 saved states with random button presses raised no flag (4 states do not react to buttons by design).
-* Every captured screen was read beside the original for English and for alignment by a separate Claude reviewer; the 218 automatic alignment candidates were classified screen by screen (see "Known issues").
+* Every captured screen was read beside the original for English and for alignment by a separate Claude reviewer; the 218 automatic alignment candidates were classified screen by screen (see "Known issues"). In 1.1 only three card-detail screens changed (the new gap after the ability numbers); their 10 new candidates were judged the same way.
 * The English was read against the Japanese by an independent read-only Claude reviewer: 19 errors, about 86 minor findings and about 111 preferences; 133 edits were applied, the rest rejected with reasons.
 * Every decision that was mine to make was put on decision pages with options and pictures; I answered every one. Some answers changed the build (Sagaya, the Versus screen centring, the element words only under the circle).
 * The mechanics were audited (lookups, widths, name comparisons, save limits, the card sort and the birthplace list) and the faults found were fixed.
@@ -38,6 +38,7 @@
 
 **Changelog**
 
+* **v1.1** (from a player report, thank you): each card keyword now uses one word everywhere, so the word printed on a card can be looked up in the keyword help list: Bond, Raise, Call, Zeal, Satori, Cycle, Scry, Love, Bet, Craft, Morph and Occult (1.0 showed, for example, Bond on the card but Friendship in the help). The deck editor's ABC index bar (A C F H K M P S U X) now puts its cursor under the letter it filters and scrolls one letter at a time like the original; in 1.0 the cursor pointed at the wrong letter from M on. Six card names were too wide for the deck editor (one ran into the count column and erased a digit, others ran under the panel icon) and are shorter: Zoushigaya Graves, Sakuragaoka Hosp., Shinjuku Chuo Park, Sealed Demon Zone, Fox Mask Priestess, Young Yokai Artist; every card name now fits both the list and the info panel. The small card-title strips of three of these cards now read Chuo Pk., Demon Zn. and Artist, and two strips (Artist, Avenger) are drawn on the white background of the original instead of grey. The keyword help list no longer draws its cursor over the first letter, and its rows are one even width like the original's; the card detail leaves a small gap after the ability numbers ("1 Cover", was "1Cover").
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -101,16 +102,17 @@
 
 Apply the BPS file to the Japanese ROM **Tokyo Majin Gakuen - Fuju Houroku (Japan).ws** (8,388,608 bytes, CRC32 `91117D1B`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 8,388,608 bytes:
 
-* Standard: `tokyo-majin-gakuen-en-1.0.bps`; the result should be CRC32 7850C84C (8,388,608 bytes).
+* Standard: `tokyo-majin-gakuen-en-1.1.bps`; the result should be CRC32 A5BE7694 (8,388,608 bytes).
 
 It's a monochrome WonderSwan game, so keep the .ws extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `91117D1B`); another revision is refused or gives a wrong result. Start a new save: a save made on the Japanese version stores kanji names that the English name entry does not show.
 
-**Download:** `tokyo-majin-gakuen-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.0).
+**Download:** `tokyo-majin-gakuen-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1).
 
 **Known issues**
 
 * It hasn't been played start to finish by a person (see "What was not seen on screen"). If you find leftover Japanese or anything broken, please tell me where it happened.
-* The card title in the info panel is clipped for 14 long names (about 100 px of room); the deck editor and shop menus use short labels (All, Char, Poss, Shiki) because of the tile budget (decision items 30, 33).
+* Long card names are shortened so that they fit the 97-pixel title of the card info panel (decision item 33; 1.1 adds six names the 1.0 check missed); the deck editor and shop menus use short labels (All, Char, Poss, Shiki) because of the tile budget (decision item 30).
+* A save made with 1.0 keeps working with 1.1: patch again and keep the save file next to the new ROM under the same name.
 * The staff-roll name Kazunari Tanaka (田中 一永) is a guess: the game gives no reading.
 
 **A Note On My Justifications for AI Use**
