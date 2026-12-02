@@ -2,6 +2,8 @@
 
 **Senkaiden Ni: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 弐 TVアニメーション 仙界伝封神演義より, "Senkaiden 2: from the TV animation Senkaiden Houshin Engi") is a story RPG for the WonderSwan Color, published by Bandai in 2000. It is a tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English). You play Tensho Ko (Huang Tianxiang), the youngest son of Hiko Ko, in the time after the manga's Hoshin Project: you walk through towns and fields, talk to people, buy food and gear in shops, and fight turn-based battles with a party that includes your talking sword Hito. Dakki, the villain of the manga, comes back with a new plan, and the story follows the hero's party against her. There is no name entry: the game picks your companion's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.
 
+The first game has its own page: [Senkaiden: TV Animation Senkaiden Houshin Engi Yori (WonderSwan)](../senkaiden/README.md).
+
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
 **What's translated**
