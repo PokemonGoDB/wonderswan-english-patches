@@ -1,4 +1,4 @@
-# Super Robot Taisen Compact for WonderSwan Color - AI English translation patch v1.1
+# Super Robot Taisen Compact for WonderSwan Color - AI English translation patch v1.2
 
 **Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.
 
@@ -36,7 +36,8 @@ So no screen of this game can show these messages, and they were not translated:
 **How it was made: AI translation, independent checks, human decisions**
 
 * Claude worked out the game's text format, wrote the English, and rebuilt the ROM with variable-width fonts and a text renderer added to the cartridge, so that lines and names fit the original boxes. The ROM stays 4 MiB, like the original.
-* The final build (scw12b) went through a full automated test run, scw12c, of 12 checks, and all 12 passed:
+* 1.2 (build scw13a) changes only four labels (three short strings and one window layout row). After a player reported labels running past their space in Compact 2, every label of this game was checked against the space the game really gives it: a probe logged every letter the game drew on all the screens of the inventory and on the status, upgrade and parts screens of every unit, and whole name tables were measured. Every changed screen was compared with the original and with 1.1 at 3x, the bytes that differ from 1.1 were all accounted for, and one independent reviewer found no fault. The full 12-check run below was not repeated on 1.2.
+* The 1.1 build (scw12b) went through a full automated test run, scw12c, of 12 checks, and all 12 passed:
   * every piece of Japanese-looking text in the ROM is either translated or a reviewed exclusion (map data and number tables), the English passes the width rules, and the strict build is byte for byte the ROM that was tested;
   * 13,955 story messages, battle quotes, attack quotes and prologue lines were drawn by the game in the real dialogue box with the widest player names (489,250 letters drawn, nothing flagged: no Japanese, nothing past the right edge, no box with too many lines); the 1,423 menu and name strings are checked on the screens below;
   * random-button walks from 70 saved states (5.79 million frames, 3.79 million letters drawn) found no Japanese on the English build; the same walks on the original flagged 8,408 times, so the check can see it;
@@ -44,7 +45,7 @@ So no screen of this game can show these messages, and they were not translated:
   * every one of the 53 screens of the screen inventory that can be reached was captured on both ROMs (113 captures; 6 more could not be reached, with the reason written down) and read;
   * a measured alignment audit found no new misaligned row (726 flagged rows were looked at, none left open), and a soak test of 2.46 million frames from 31 saved states raised no flags.
 * The English text was read against the Japanese by independent read-only Claude reviewers, in two passes over the text (the first listed 64 findings), and the captured screens were read beside the originals in every test round; every finding was fixed, rejected with a reason or put on a decision page, and no screen is left pending review.
-* Every decision that was mine to make was put on three decision pages, 46 items in all (letter size, name spellings, wording, the Debug edition, the unused messages and so on), with options and pictures, and I answered every one of them.
+* Every decision that was mine to make was put on four decision pages, 47 items in all (letter size, name spellings, wording, the Debug edition, the unused messages and so on), with options and pictures, and I answered every one of them.
 
 **What was not seen on screen** (please report anything odd)
 
@@ -54,9 +55,11 @@ So no screen of this game can show these messages, and they were not translated:
 * **What the checks cannot see:** the detector does not see kana drawn with codes the English font reuses, nor text drawn as pictures outside the pictures that were listed; those screens were checked by screenshot.
 * The game was not played from start to finish by a person, and not on real hardware.
 * **Placeholders in weapon lists (1.1):** the `??` placeholders in the weapon lists of an unscanned enemy have no screen route that I could find, so they were checked only in the card.
+* **Labels (1.2):** the shortened skill names and the shortened weapon name were shown by test builds that put them in a saved game's slots; I did not meet a pilot with Cyber-Newtype or Fighter's Spirit, or a unit with the Afterimage Beam Bazooka, in play.
 
 **Changelog**
 
+* **v1.2** (2026-12-02): four labels that were wider than their space are fixed. In the skill slots of the pilot card and Pilot Stats, `Cyber-Newtype` is now `Cyber-NT` and `Fighter's Spirit` is `Fighter's Spir.` (they ran into the next skill); in the weapon list, `Afterimage Bazooka` is now `Afterimage Bzk.` (it ran over the first digit of the attack power; the battle screens keep the full name); on Pilot Stats 2/2 a stray mark between `Level` and the number is gone. Found from a player report; thank you. Saves keep working: the 1.1 and 1.2 builds differ only in text strings, one window layout row and the checksum (checked by comparing the two ROMs byte by byte; I did not load a 1.1 save into 1.2). Apply the 1.2 patch to the original Japanese ROM, not to an English ROM. The Debug edition has the same fixes.
 * **v1.1** (2026-11-28): fixes after a player report. In the unknown-enemy card the labels overlapped the `??` placeholders; they now clear them. Critical hits were checked: the CRITICAL banner was already English in 1.0 (seen with test builds that force the roll). Thanks to the player who sent screenshots. Saves keep working: the 1.0 and 1.1 builds differ only in pictures, window layout and the checksum (checked by comparing the two ROMs byte by byte; I did not load a 1.0 save into 1.1). Apply the 1.1 patch to the original Japanese ROM, not to an English ROM. It applies to both editions.
 * **v1.0**: first public release (2026-11-20).
 * **v1.0, Debug edition added** (2026-11-25): a second patch with a Debug entry on the title menu; the standard patch is unchanged.
@@ -140,6 +143,10 @@ Debug edition only (the original's developer screens, forced by RAM pokes, on th
 
    ![Battle with a critical hit (new in 1.1)](images/17-critical-battle.png)
 
+18. Weapon list with `Afterimage Bzk.`, which 1.1 drew over the attack power; a test build puts this weapon in the first row of a saved list (new in 1.2)
+
+   ![Weapon list with Afterimage Bzk., which 1.1 drew over the attack power; a test build puts this weapon in the first row of a saved list (new in 1.2)](images/18-label-fix.png)
+
 **Editions**
 
 Both patches go on the same Japanese ROM and give a 4,194,304-byte file; each is released on its own.
@@ -148,9 +155,9 @@ Both patches go on the same Japanese ROM and give a 4,194,304-byte file; each is
 
 | --- | --- | --- | --- |
 
-| Standard | `srw-compact-wsc-en-1.1.bps` | `74498827` | `1a0ec25a2a811003d287a71a7a4eea9f60202078` |
+| Standard | `srw-compact-wsc-en-1.2.bps` | `15F7764C` | `bfc5e619ba9db59a48e0abc4a9f3bee84293c5f6` |
 
-| Debug | `srw-compact-wsc-en-debug-1.1.bps` | `8FFB7B79` | `5609a2d17a9c05027dca14befde2266309782e59` |
+| Debug | `srw-compact-wsc-en-debug-1.2.bps` | `436164BD` | `d3900af755948a60d743c19f7e2daf1cfa9c6a80` |
 
 **Debug**
 
@@ -163,12 +170,12 @@ The cartridge has a third developer mode, a map debug screen. It is not offered:
 
 Apply one BPS file to the Japanese ROM **Super Robot Taisen Compact for WonderSwan Color (Japan).wsc** (4,194,304 bytes, CRC32 `16E0D929`, SHA-1 `bf212cecbbc51ee32ee2655a072f55e7bf70b9ec`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes:
 
-* Standard: `srw-compact-wsc-en-1.1.bps`; the result should be CRC32 74498827.
-* Debug edition: `srw-compact-wsc-en-debug-1.1.bps`; the result should be CRC32 8FFB7B79 (also 4,194,304 bytes).
+* Standard: `srw-compact-wsc-en-1.2.bps`; the result should be CRC32 15F7764C.
+* Debug edition: `srw-compact-wsc-en-debug-1.2.bps`; the result should be CRC32 436164BD (also 4,194,304 bytes).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `srw-compact-wsc-en-1.1.bps`, `srw-compact-wsc-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.1).
+**Download:** `srw-compact-wsc-en-1.2.bps`, `srw-compact-wsc-en-debug-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.2).
 
 **Known issues**
 
@@ -187,7 +194,7 @@ It's a WonderSwan Color game, so keep the .wsc extension. You must provide your 
 
 * The game keeps its text in message banks, battle quote banks, a name and weapon pool and a prologue block; the patch replaces the text and the fonts and adds code in unused ROM space; the ROM stays 4 MiB. The engine is the one Compact 3 uses, so the patch builds on that translation's tools.
 * The patch was checked by applying it to the original ROM and comparing with the tested build byte for byte.
-* The Debug edition (`srw-compact-wsc-en-debug-1.1.bps`, the cartridge's Battle Test and Viewer developer modes behind a title-menu entry) is a separate patch; it is not part of the standard patch.
+* The Debug edition (`srw-compact-wsc-en-debug-1.2.bps`, the cartridge's Battle Test and Viewer developer modes behind a title-menu entry) is a separate patch; it is not part of the standard patch.
 
 **A Note On My Justifications for AI Use**
 
