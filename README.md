@@ -86,6 +86,7 @@ English translation patches for Japanese-only WonderSwan and WonderSwan Color ga
 | [Slither Link](games/slither-link/README.md) (Bandai and Nikoli's pencil-and-paper loop puzzle; every word is picture art, all redrawn) | WonderSwan | [1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/slither-link-v1.0) | BPS | `F00A0330` | `EE3020DB` |
 | [Taikyoku Igo: Heisei Kiin](games/taikyoku-igo-heisei-kiin/README.md) (a Go game with a thinking engine and a Go course; boot fix included) | WonderSwan | [1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0) | BPS | `9597F37F` | `24A4E1A6` |
 | [Kidou Senshi Gundam SEED](games/gundam-seed/README.md) (2D lock-on shooter with story dialogue; Gundam SEED tie-in; title logo redrawn) | WonderSwan Color | [1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.0) | BPS | `BCE15137` | `3A971AA6` |
+| [SD Gundam: Emotional Jam](games/sd-gundam-emotional-jam/README.md) (turn-based Gundam crossover strategy with battle scenes and versus mode; 4 MiB patched ROM; title strip redrawn) | WonderSwan | [1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0) | BPS | `AE83F873` | `4F912660` |
 
 Each game's page lists what's translated, how it was made, known issues and technical notes. The patch files are on
 the [Releases](https://github.com/PokemonGoDB/wonderswan-english-patches/releases) page.
