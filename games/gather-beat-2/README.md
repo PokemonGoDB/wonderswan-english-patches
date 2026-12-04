@@ -1,4 +1,4 @@
-# SD Gundam G Generation: Gather Beat 2 (WonderSwan Color) - AI English translation patch v1.4 (Extras page: stat boosts by Gigan, Stage Select)
+# SD Gundam G Generation: Gather Beat 2 (WonderSwan Color) - AI English translation patch v1.5 (Extras page: stat boosts by Gigan, Stage Select)
 
 **SD Gundam G Generation: Gather Beat 2** (SDガンダム Gジェネレーション ギャザービート2) is Bandai's 2001 G Generation strategy game for the WonderSwan Color, released only in Japan. You command a mixed force of mobile suits and ships from across the Gundam series on grid maps, replaying battles from Mobile Suit Gundam, The 08th MS Team, 0083, Zeta, ZZ, Char's Counterattack, Victory, G Gundam, Gundam Wing, Gundam X, Turn A and more. Pilots fire ID commands (special abilities with their own speech), between stages you manage the Backstage (buying, developing and modifying units, assigning pilots), and the game adds an encyclopedia of characters and mobile suits, adventure scenes, two endings and unit trading over the link cable. This patch translates it into English. (The first Gather Beat has its own patch and release.)
 
@@ -9,7 +9,7 @@
 * All story, map and battle dialogue, ID and battle speech, the adventure scenes, menus and names, the encyclopedia (684 entries), and the narration of both endings.
 * Link cable: the Unit Trade screens and messages.
 * WonderGate: the shop screens for the post-game downloads of extra units, pilots and scenarios. The downloads work with the Swan Revival service.
-* Pictures redrawn in English: the 33 stage title cards, the Backstage panel and its captions, the effect markers (hand-drawn letters), the battle words (CRITICAL!, MISS!, I-FIELD ...), the title menus and copyright, the UNIT TRADE plate and both staff rolls.
+* Pictures redrawn in English: the 34 stage title cards, the Backstage panel and its captions, the effect markers (hand-drawn letters), the battle words (CRITICAL!, MISS!, I-FIELD ...), the title menus and copyright, the UNIT TRADE plate and both staff rolls.
 * Kept as they are, because the original is already in English: the title logo, PRESS START BUTTON, the Backstage logo, the turn banners, and the NEWS and EYES ONLY signs in the second ending.
 
 **Names and terms**
@@ -23,9 +23,9 @@ Characters, mobile suits, ships and places use Bandai's current official English
 * On screen: every translated text box was shown in the game's own dialogue boxes in the emulator with every drawn letter logged (12,583 boxes and 5,911 other lines), random walks through menus and maps were watched for any Japanese reaching the screen and for any English label drawn over a window frame, both endings and staff rolls were played in test ROMs, screens were compared with the Japanese side by side for centring and spacing, real WonderGate sessions were run against the project's own server, and unit trades were made between two emulated consoles (English with English, and English with Japanese).
 * The judgement calls (names, ranks, short forms, redrawn pictures, typos in the original art) were listed with the Japanese, a literal reading and the options, and I decided each one by hand over three rounds.
 
-**Extras page (new in v1.4)**
+**Extras page (since v1.4)**
 
-The title's Options row has a fourth item, EXTRAS, with four switches. All are off until you turn them on, and with all of them off the game plays exactly as v1.3. UP and DOWN choose a row, A switches it, B saves and goes back. The switches are kept in the cartridge save, outside the three save slots, so they stay set after power-off and apply to every slot.
+The title's Options row has a fourth item, EXTRAS, with four switches. All are off until you turn them on, and with all of them off the game plays exactly as the 8 MB edition. UP and DOWN choose a row, A switches it, B saves and goes back. The switches are kept in the cartridge save, outside the three save slots, so they stay set after power-off and apply to every slot.
 
 * **Stronger Main Pilots:** 57 lead pilots (Amuro, Kamille, Judau, Domon, Heero ...) get close combat and shooting x1.3 and SP x2.
 * **Stronger Support Pilots:** 39 supporting pilots (Kai, Hayato, Sayla, Emma, Bright ...) get close combat x2, shooting and agility x1.5, critical rate and SP x2.5.
@@ -36,7 +36,7 @@ The title's Options row has a fourth item, EXTRAS, with four switches. All are o
 
 What a switch changes on a game in progress: maximum HP, defence, move, weapon power, pilot stats and maximum SP change at once, for the units and pilots you already have. Current HP is stored in the save, so after switching on a unit shows, for example, 400/800 until the next stage starts. After switching off, the next time a save is loaded the game lowers stored HP, ammo and SP to the normal maximum.
 
-Link-cable Unit Trade works between v1.4 with the switches on and v1.3: a trade sends only which unit it is, and the receiving game gives it its own values.
+Link-cable Unit Trade works between a game with the switches on and one without the Extras page (checked between v1.4 and v1.3): a trade sends only which unit it is, and the receiving game gives it its own values.
 
 **Notes on the original**
 
@@ -45,6 +45,7 @@ Link-cable Unit Trade works between v1.4 with the switches on and v1.3: a trade 
 
 **Changelog**
 
+* **v1.5**: fixes the game hanging on a black screen when the story advances to Stage EX-6, "Ple and Axis": its title card was missing, in every version until now. The two downloadable scenarios in the WonderGate shop ("Char's Counteratk.", "Soldiers Again") and the "All Clear" label on the save screen are now in English; they showed as garbled characters. Thanks to the players who reported these. The 8 MB edition is v1.5 too. Saves from earlier versions and from the Japanese version work.
 * **v1.4**: one patch with an Extras page on the title's Options row: Gigan's three stat hacks and the stage select as switches, all off by default (with every switch off the game is the same as v1.3). The patched ROM is now 16 MB. SETTINGS on that row is drawn slightly narrower to make room for EXTRAS. The separate Stage Select patch is retired. Saves from v1.3 and from the Japanese version work.
 * **v1.3**: fixes a freeze in battle: every battle in which an attack missed stopped after the MISS! word (thanks to the player who reported it, issue #1). The other battle words (CRITICAL!, I-FIELD ...) now end exactly as in the original too. Nothing else changed; saves from v1.2 work.
 * **v1.2**: names and labels the original wrote in Latin letters (0080 and 0083 in the encyclopedia's series list, F91, ID in the command menu, the WonderGate keypad, Total EXP) now use the same English font as the text around them instead of the original's taller letters.
@@ -163,29 +164,29 @@ Link-cable Unit Trade works between v1.4 with the switches on and v1.3: a trade 
 
    ![The title's Options row, with the new EXTRAS item](images/26-gb2-options-extras.png)
 
-27. The Extras page (v1.4 only: all switches off on the left, on on the right)
+27. The Extras page (16 MB version only: all switches off on the left, on on the right)
 
-   ![The Extras page (v1.4 only: all switches off on the left, on on the right)](images/27-gb2-extras-page.png)
+   ![The Extras page (16 MB version only: all switches off on the left, on on the right)](images/27-gb2-extras-page.png)
 
 **How to patch**
 
 Apply one of the BPS files to the Japanese ROM "SD Gundam G Generation - Gather Beat 2 (Japan)" (CRC32 4D21A347) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS:
 
-* Standard: `gather-beat-gb2-en-1.4.bps`, the result should be CRC32 B0BB0D1E.
-* 8 MB edition (v1.3, no Extras page): `gather-beat-gb2-en-1.3.bps`, the result should be CRC32 2306E8BE.
+* Standard: `gather-beat-gb2-en-1.5.bps`, the result should be CRC32 8D10DA9C.
+* 8 MB edition (no Extras page): `gather-beat-gb2-en-8mb-1.5.bps`, the result should be CRC32 EE0BE6ED.
 
-Keep the .wsc extension. With v1.4 the patched ROM is 16 MB (the original is 8 MB): the game's stat tables are switched by mapping a second copy of part of the game, one per combination of switches. The WonderSwan supports 16 MB cartridges, but v1.4 has so far been tested only in our emulator, not on a console, a flash cartridge or other emulators. If it does not start on your setup, use the 8 MB v1.3, which is the same translation without the Extras page, and please tell me. Saves from the Japanese version and from v1.3 work.
+Keep the .wsc extension. With the standard patch the ROM is 16 MB (the original is 8 MB): the game's stat tables are switched by mapping a second copy of part of the game, one per combination of switches. The WonderSwan supports 16 MB cartridges, but it has so far been tested only in our emulator, not on a console, a flash cartridge or other emulators. If it does not start on your setup, use the 8 MB edition, which is the same translation without the Extras page, and please tell me. Saves from the Japanese version and from earlier versions work.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `gather-beat-gb2-en-1.4.bps`, `gather-beat-gb2-en-1.3.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.4).
+**Download:** `gather-beat-gb2-en-1.5.bps`, `gather-beat-gb2-en-8mb-1.5.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.5).
 
 **Known issues**
 
 * The game hasn't been played start to finish by a person. If you find leftover Japanese or anything broken, please tell me where it happened.
 * The WonderGate connection-failure screen was not produced in testing; its text is translated (the "not connected" screen was seen in English).
-* v1.4's 16 MB ROM has not been tried on real hardware, flash cartridges or emulators other than ours.
-* Taking a save back from v1.4 to v1.3 or the Japanese version: first turn the three stat switches off, choose Continue, load the slot and save it again. A save written while a stat switch was on can hold HP above the normal maximum, and v1.3 and the original break in the next enemy attack on such a unit. (v1.4 itself corrects this whenever it loads a save.)
+* The 16 MB ROM has not been tried on real hardware, flash cartridges or emulators other than ours.
+* Taking a save back from the 16 MB version to the 8 MB edition or the Japanese version: first turn the three stat switches off, choose Continue, load the slot and save it again. A save written while a stat switch was on can hold HP above the normal maximum, and the 8 MB edition and the original break in the next enemy attack on such a unit. (The 16 MB version itself corrects this whenever it loads a save.)
 * With Stage Select on (the developers' menu): a stage started from it can show a small red square on the map, a red block at the top of the screen for a few frames in a stage's opening dialogue, and garbage tiles in the intro's first portrait after B; some stages it starts are scripted and give no control.
 
 **Technical notes (for the curious)**
