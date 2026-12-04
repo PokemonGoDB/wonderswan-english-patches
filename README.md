@@ -87,6 +87,7 @@ English translation patches for Japanese-only WonderSwan and WonderSwan Color ga
 | [Taikyoku Igo: Heisei Kiin](games/taikyoku-igo-heisei-kiin/README.md) (a Go game with a thinking engine and a Go course; boot fix included) | WonderSwan | [1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/taikyoku-igo-heisei-kiin-v1.0) | BPS | `9597F37F` | `24A4E1A6` |
 | [Kidou Senshi Gundam SEED](games/gundam-seed/README.md) (2D lock-on shooter with story dialogue; Gundam SEED tie-in; title logo redrawn) | WonderSwan Color | [1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.0) | BPS | `BCE15137` | `3A971AA6` |
 | [SD Gundam: Emotional Jam](games/sd-gundam-emotional-jam/README.md) (turn-based Gundam crossover strategy with battle scenes and versus mode; 4 MiB patched ROM; title strip redrawn) | WonderSwan | [1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/sd-gundam-emotional-jam-v1.0) | BPS | `AE83F873` | `4F912660` |
+| [Mobile Suit Gundam MSVS](games/gundam-msvs/README.md) (mobile-suit battle game played with the console held vertically: 24 COM stages, the MS Dock, pilots; menu pictures redrawn) | WonderSwan | [1.0](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-msvs-v1.0) | BPS | `53B9FEF8` | `1774174A` |
 
 Each game's page lists what's translated, how it was made, known issues and technical notes. The patch files are on
 the [Releases](https://github.com/PokemonGoDB/wonderswan-english-patches/releases) page.
