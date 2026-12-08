@@ -14,7 +14,7 @@
 **Hidden extras**
 
 * **Sound Test:** on the Options screen, put the cursor on BACK TO SELECT, hold the **Y4** button, then press **A** (hold Y4 first). It plays the game's sounds and music by number, and it's in English in this patch.
-* **One-console 2P mode:** hold **Y2** and **Y4** while choosing 2P BATTLE MODE. It skips the link check and opens the match select and settings box on one console. It's a developer test: the second player never confirms, so no battle starts.
+* **One-console versus mode:** hold **Y2** and **Y4** while choosing 2P BATTLE MODE to play the two-player battle on one console, as the game's manual describes. Player 1 moves with X4/X2 and fires with B. Player 2 moves with Y4/Y2 and fires with A; in the settings box, player 2 moves the cursor with Y1/Y3, changes values with Y2/Y4 and confirms with A.
 * **DEBUG MODE page in PAUSE:** the game has a debug page (no death, speeds and timers) opened by a cheat key sequence that I didn't work out. Its labels were already English and are unchanged.
 
 **My choices, in short** (I answered all 10 decision items on 2026-12-08)
@@ -37,7 +37,7 @@
   * the build against the original: same size, valid checksum, changes only in the picture banks;
   * a runtime detector that logs every tile drawn, with no Japanese reaching the screen (the control run on the original finds its Japanese);
   * the attract loop with no input, 40,000 frames;
-  * two emulated consoles linked by cable, through every two-player screen, with the cable cut at every point;
+  * two emulated consoles linked by cable, through every two-player screen, with the cable cut at every point, and the one-console versus mode played through to the end of a match;
   * single-player rounds past round 1, the mystery ship, extra life and game over;
   * every graphics resource in the ROM rendered and checked for Japanese;
   * a soak of random presses over 2.15 million frames with no freezes;
@@ -52,7 +52,7 @@
 
 **Changelog**
 
-* **v1.0**: first public release.
+* **v1.0**: first public release. Same day: the one-console versus mode was described wrongly at first (as a developer test where no battle starts); it is a full mode and has been played through on the patched game, all in English. The patch file did not change.
 
 **Sources consulted**
 
