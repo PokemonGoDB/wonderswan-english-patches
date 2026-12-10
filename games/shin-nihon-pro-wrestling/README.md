@@ -1,6 +1,6 @@
 # Shin Nihon Pro Wrestling - Toukon Retsuden (WonderSwan) - AI English translation patch v1.0
 
-**Shin Nihon Pro Wrestling - Toukon Retsuden** (新日本プロレスリング 闘魂烈伝, "New Japan Pro-Wrestling: Toukon Retsuden") is Tomy's 1999 WonderSwan game of the New Japan Pro-Wrestling league, released only in Japan. Six of its stars are in the ring: Hashimoto, Chono, Mutoh, Sasaki, Tenzan and Liger. You can chase the IWGP heavyweight title, enter the G1 Climax round-robin, race the clock in Time Attack, or practise in Training. This patch puts the whole game into English.
+**Shin Nihon Pro Wrestling - Toukon Retsuden** (新日本プロレスリング 闘魂烈伝) is Tomy's 1999 WonderSwan game of the New Japan Pro-Wrestling league, released only in Japan. Six of its stars are in the ring: Hashimoto, Chono, Mutoh, Sasaki, Tenzan and Liger. You can chase the IWGP heavyweight title, enter the G1 Climax round-robin, race the clock in Time Attack, or practise in Training. This patch puts the whole game into English.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
