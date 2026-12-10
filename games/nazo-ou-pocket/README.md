@@ -124,8 +124,8 @@ Pick Standard if you want the game as it was; pick Corrected Facts if you would 
 
 Apply a BPS file to the Japanese ROM **Nazo Ou Pocket (Japan).ws** (1,048,576 bytes, CRC32 `4ED8820C`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. Choose one edition:
 
-* **Standard:** `nazo-ou-pocket-en-1.0.bps`; the result is 2,097,152 bytes and should be CRC32 C514E701.
-* **Corrected Facts:** `nazo-ou-pocket-en-corrected-1.0.bps`; the result is 2,097,152 bytes and should be CRC32 267BB8D9.
+* Standard: `nazo-ou-pocket-en-1.0.bps`; the result is 2,097,152 bytes and should be CRC32 C514E701.
+* Corrected Facts: `nazo-ou-pocket-en-corrected-1.0.bps`; the result is 2,097,152 bytes and should be CRC32 267BB8D9.
 
 It's a WonderSwan game, so keep the .ws extension. The patched ROM grows to 2 MiB; saves are interchangeable with the Japanese version, so a save from one works in the other. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `4ED8820C`); another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
