@@ -1,4 +1,4 @@
-# Star Hearts: Hoshi to Daichi no Shisha (WonderSwan Color) - AI English translation patch v1.3
+# Star Hearts: Hoshi to Daichi no Shisha (WonderSwan Color) - AI English translation patch v1.4
 
 **Star Hearts: Hoshi to Daichi no Shisha** (スターハーツ ～星と大地の使者～, "Star Hearts: Messenger of the Stars and the Earth") is Bandai's 2001 action RPG for the WonderSwan Color, released only in Japan. You play the child of Inde Village's chief, sent out on the day you come of age to free the land's spirits and fairies from the Evil Emperor Zorg. It is a top-down adventure with magic, animal abilities, weapon "Arts", charms you fit to your gear, a pet that hatches from a meteorite egg and fights other players' pets over the link cable, and an online bazaar on Bandai's WonderGate service.
 
@@ -25,6 +25,14 @@ Like the original, the name screen reacts to some names. Japanese names typed on
 * The names the original already accepted in Latin letters or digits, now typed in English: hi-ge, tai-pin, mi-na, tsu-yo, gunpey, kao, KAO, hiromi, toshibo, exe, DGM, GM, gO, RPG, 110 (also 911), 177 and 1242 (mostly the developers' nicknames and phone-number jokes).
 * Zelda, Link and Shiren are refused (XXX), as in the original; Ultraman, Baltan, Miffy, Kyonkyon, Kimutaku, Mipolin, Noripi and chacha have their jokes.
 
+**Your name sets your starting stats**
+
+As in the Japanese game, the name you type decides your hero's starting Life, Magic and four stats. Each letter has a value, the values are added up, and the total picks one of ten sets (Life 60-100, Magic 60-100). The same name always gives the same hero: Danda starts with Life 80 and Magic 60, Kenji with 90 and 60, Jack with 60 and 70. VJUMP gives an eleventh, stronger set.
+
+The name also decides what about twenty of the treasure chests hold: usually something extra on top of the normal item, sometimes a different item.
+
+Before v1.4 the English letters had no values, so every ordinary English name got the same stats and the same chests. This is set when you start a new game; a save from an earlier version keeps what it has.
+
 **How it was made: AI translation, independent checks, human decisions**
 
 * Claude translated everything directly from the Japanese in the ROM and did all the hacking. The ROM grows from 4 to 8 MiB to hold the English. The game's text renderer draws English with variable widths, the speaker tags and map labels got a new variable-width renderer, and the game's runtime messages (item pickups, numbers, link errors) were fitted to English.
@@ -42,6 +50,7 @@ Like the original, the name screen reacts to some names. Japanese names typed on
 
 **Changelog**
 
+* **v1.4**: your hero's name sets the starting stats again, as in the Japanese game. In earlier versions every ordinary English name got the same stats, and with them the same treasure chests. Start a new game to see it; saves from v1.3 keep working and keep their stats. Nothing else changed.
 * **v1.3**: fixes the smith's menu: the first choice, "Weapons", was blank (it could still be chosen), and after opening it the screen wipes between rooms were garbled until another menu was opened. Earlier versions all had this (thanks to the player who reported it). Nothing else changed; your in-game saves from v1.2 keep working.
 * **v1.2**: fixes the game freezing in story scenes where a character's name tag is set (for example right after Tirawaka's introduction in the Holy Temple). This affected 1.0 and 1.1 in every such scene, 216 events in all; each one was checked in the fixed version. Your in-game saves from v1.1 keep working: just patch again and keep the save file next to the new ROM under the same name.
 * **v1.1**: the title screen's subtitle is redrawn in the style of the Japanese one (cream letters, dark outline, soft shadow).
@@ -189,15 +198,15 @@ Like the original, the name screen reacts to some names. Japanese names typed on
 
 **How to patch**
 
-Apply `star-hearts-en-1.3.bps` to the Japanese ROM "Star Hearts - Hoshi to Daichi no Shisha (Japan)" (CRC32 138D1018) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is an 8 MB ROM with CRC32 7B9CBF96 (SHA-1 79bf466b7653dbb9c3322af4da3364bd312dde27).
+Apply `star-hearts-en-1.4.bps` to the Japanese ROM "Star Hearts - Hoshi to Daichi no Shisha (Japan)" (CRC32 138D1018) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is an 8 MB ROM with CRC32 C5636D5E (SHA-1 535dbdc9481fd8cce04dc6d4ecea49ba06762f19).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `star-hearts-en-1.3.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.3).
+**Download:** `star-hearts-en-1.4.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.4).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. The opening, the first areas, the menus, shops, saving, continuing and game over were played; later areas were reached by random walks with every story flag set. The final battle and the ending scenes were not played to: their text was checked in the game's own boxes, and the staff roll was seen on screen. The music room was not reached; its titles were checked the same way. If you find leftover Japanese or anything broken, please tell me where it happened.
+* It hasn't been played start to finish by a person. The opening, the first areas, the menus, shops, saving, continuing and game over were played; later areas were reached by random walks with every story flag set. The last battles, the ending scenes and the music room were seen on screen by jumping straight to them. If you find leftover Japanese or anything broken, please tell me where it happened.
 * Link Cable needs a hatched pet. Choosing it without one crashes the game, as it does in the original.
 * Bandai's WonderGate server is long gone. Swan Revival's server supports this game's Gate Bazaar.
 
