@@ -1,4 +1,4 @@
-# Nazo Ou Pocket (WonderSwan) - AI English translation patch v1.0
+# Nazo Ou Pocket (WonderSwan) - AI English translation patch v1.1
 
 **Nazo Ou Pocket** (謎王 pocket) is Bandai Visual's 1999 quiz game for the monochrome WonderSwan, released only in Japan. It has two modes. The story mode (王国侵入, Kingdom Invasion on the English menu) is a quiz adventure in the Riddle Kingdom: you walk the map, meet sages and gate guards, and fight quiz bouts at the gates, collecting items such as the life item, the Proof and the Seal. The quiz-only mode (クイズ独房) is called Quiz Cell here. The game holds 5,000 questions in 15 pools and six question types. This patch translates the whole game into English, in two editions (see below).
 
@@ -21,9 +21,9 @@ Pick Standard if you want the game as it was; pick Corrected Facts if you would 
 
 **My choices in short** (I answered all 12 decision items; the full list is in the project's DECISIONS file)
 
-* **Names:** Riddle Kingdom, Mountain Gate, Quiz Cell, and the two sages Kodo and Koma. The patch is named "Riddle King Pocket" in my notes.
+* **Names:** Riddle Kingdom, Mountain Gate, Quiz Cell, and the two sages Kodo and Torama, read as the game's manual prints them. The patch is named "Riddle King Pocket" in my notes.
 * **Rewritten questions:** Japanese-only questions are rewritten as same-kind English questions, as described above.
-* **Staff credits:** romanised from the kanji with guessed readings, since the game shows no kana for them (the sage names Kodo and Koma are guessed the same way).
+* **Staff credits:** romanised from the kanji with guessed readings, since the game shows no kana for them (the sage names come from the game's manual).
 * **Two editions:** the original's wrong facts are kept in Standard and fixed in Corrected Facts, so you can choose.
 * **Item boxes:** the two item boxes on the floor show the single letters L (the life item) and P (the Proof), centred in the original frame.
 * **Ordering quizzes:** they lose the game's appended "Put them in order!", because every English ordering question already says it, and the repeat would have split mid-word at the box edge.
@@ -63,6 +63,7 @@ Pick Standard if you want the game as it was; pick Corrected Facts if you would 
 
 **Changelog**
 
+* **v1.1**: the sage 虎魔 is now Torama, the reading in the game's manual (was Koma).
 * **v1.0**: first public release, in two editions.
 
 **Sources consulted**
@@ -124,12 +125,12 @@ Pick Standard if you want the game as it was; pick Corrected Facts if you would 
 
 Apply a BPS file to the Japanese ROM **Nazo Ou Pocket (Japan).ws** (1,048,576 bytes, CRC32 `4ED8820C`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. Choose one edition:
 
-* Standard: `nazo-ou-pocket-en-1.0.bps`; the result is 2,097,152 bytes and should be CRC32 C514E701.
-* Corrected Facts: `nazo-ou-pocket-en-corrected-1.0.bps`; the result is 2,097,152 bytes and should be CRC32 267BB8D9.
+* Standard: `nazo-ou-pocket-en-1.1.bps`; the result is 2,097,152 bytes and should be CRC32 3AF86DD8.
+* Corrected Facts: `nazo-ou-pocket-en-corrected-1.1.bps`; the result is 2,097,152 bytes and should be CRC32 3D0CBEA7.
 
 It's a WonderSwan game, so keep the .ws extension. The patched ROM grows to 2 MiB; saves are interchangeable with the Japanese version, so a save from one works in the other. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `4ED8820C`); another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** `nazo-ou-pocket-en-1.0.bps` (Standard) and `nazo-ou-pocket-en-corrected-1.0.bps` (Corrected Facts) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.0).
+**Download:** `nazo-ou-pocket-en-1.1.bps` (Standard) and `nazo-ou-pocket-en-corrected-1.1.bps` (Corrected Facts) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nazo-ou-pocket-v1.1).
 
 **Known issues**
 
