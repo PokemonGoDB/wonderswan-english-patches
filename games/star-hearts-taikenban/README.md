@@ -1,5 +1,6 @@
 # Star Hearts: Hoshi to Daichi no Shisha - Taikenban (WonderSwan Color) - AI English translation patch v1.0
 
+
 **Star Hearts: Hoshi to Daichi no Shisha - Taikenban** (スターハーツ ～星と大地の使者～ 体験版) is the trial version of Bandai's 2001 action RPG for the WonderSwan Color. It was never sold: copies were given away in a prize draw run by the magazine Famitsu. You play the opening of Star Hearts as the child of Inde Village's chief, on the day of your coming-of-age trial, and the trial ends with a scene made just for it. This patch translates it into English, using our translation of the [full game](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.4).
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
@@ -45,10 +46,12 @@ As in the Japanese game, the name you type decides your hero's starting Life, Ma
 **What was not seen on screen** (please report anything odd)
 
 * **No one has played it from start to finish.** It was checked in an emulator with scripted routes, and later areas were reached by test versions that start there. It has not been tried on real hardware, and sound wasn't listened to.
+* **Developer Edition:** the title menu, the sound test, the room-number screen and landings in maps 5, 479, 480, 481 and 1E8 were checked on screen; cancelling the New Game screens after Room Select and Continue with a real save were tried and work. The 267 developer-room lines were all read in a chained test of every box, but not all at their own signs and characters.
 
 **Changelog**
 
-* **v1.0**: first public release.
+* **v1.0**: first public release (2026-12-10).
+* **v1.0, Developer Edition added** (2026-12-11): a second patch with the developer test rooms and sound test in English and two extra title-menu items; the standard patch is unchanged.
 
 **Sources consulted**
 
@@ -113,13 +116,41 @@ As in the Japanese game, the name you type decides your hero's starting Life, Ma
 
    ![The last screen, with the release date](images/14-continued.png)
 
+Developer Edition only (both sides English; nothing in the Japanese trial opens these screens):
+
+15. Title menu: standard patch on the left, Developer Edition with Sound Test and Room Select on the right
+
+   ![Title menu: standard patch on the left, Developer Edition with Sound Test and Room Select on the right](images/15-dev-title.png)
+
+16. The developer sound test, with its labels in English
+
+   ![The developer sound test, with its labels in English](images/16-dev-sound-test.png)
+
+17. Room Select: the room-number screen, and a developer test room with its signs
+
+   ![Room Select: the room-number screen, and a developer test room with its signs](images/17-dev-room-select.png)
+
+**Developer Edition**
+
+A second patch for the same trial, next to the standard one, which is unchanged. Use the standard one to play; this one is for people who want to look at what the developers left in the trial. Everything in the standard patch is included.
+
+* **The developer test rooms in English.** The 267 text boxes of the three test rooms (maps 479-481) are translated; the standard patch leaves them in Japanese.
+* **The developer sound test in English.** All 368 labels are translated.
+* **A way to open them.** In the original nothing in the trial leads to the sound test or the room selector. In this edition the title menu has two extra items in a third row: **Sound Test** (B goes back to the title) and **Room Select** (pick a map and two room numbers with the X buttons and press A; the usual New Game screens follow, and the game starts at that map and room). The old key combinations also work: hold Y-up and Y-down, or Y-right and Y-left, and press A or START.
+* **A fixed screen.** The room-number screen draws the digits A to F wrongly in the original; this edition draws them correctly.
+* Only A leaves the room-number screen. It stops at map 1E8, the highest map that exists (the original lets you pick numbers up to 1F8, and the game crashes on those). Map 481 has no usable room 1; enter room numbers 0 and 0 for it.
+* These are the developers' unfinished tools. Some rooms are odd or empty, and that is how the original is.
+
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **Star Hearts - Hoshi to Daichi no Shisha - Taikenban (Japan).wsc** (4,194,304 bytes, CRC32 `9874E9A2`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `star-hearts-taikenban-en-1.0.bps`; the result is 8,388,608 bytes and should be CRC32 132D6A94.
+Apply the BPS file to the Japanese ROM **Star Hearts - Hoshi to Daichi no Shisha - Taikenban (Japan).wsc** (4,194,304 bytes, CRC32 `9874E9A2`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 8,388,608 bytes.
+
+* Standard: `star-hearts-taikenban-en-1.0.bps`; the result should be CRC32 132D6A94.
+* Developer Edition: `star-hearts-taikenban-en-developer-1.0.bps`; the result should be CRC32 0E9DAAD4.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese trial to apply it. It does not fit the full game, which has [its own patch](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.4).
 
-**Download:** `star-hearts-taikenban-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-taikenban-v1.0).
+**Download:** `star-hearts-taikenban-en-1.0.bps` (standard) and `star-hearts-taikenban-en-developer-1.0.bps` (Developer Edition) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-taikenban-v1.0).
 
 **Known issues**
 
