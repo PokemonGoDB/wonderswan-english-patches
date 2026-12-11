@@ -93,15 +93,20 @@
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **Shougi Touryuumon (Japan).ws** (524,288 bytes, CRC32 `FFF1C0D6`, SHA-256 `9b8c529433e84379e7eb84da18ed4b0445a411bfd22d69df1d0d0e7f4e457f2e`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/) or with any BPS patcher.
+You must provide your own copy of the original Japanese game, **Shougi Touryuumon (Japan).ws**. It exists as two dumps of the same game; apply the patch that matches yours, in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/) or with any BPS patcher.
 
-* **English:** `shougi-touryuumon-en-1.0.bps` -> 524,288 bytes, CRC32 `95AA1027`
-* **Kanji Pieces:** `shougi-touryuumon-en-kanji-1.0.bps` -> 524,288 bytes, CRC32 `3B1BF908`
-* **Debug Edition:** `shougi-touryuumon-en-debug-1.0.bps` -> 524,288 bytes, CRC32 `A5670BD8`
+* 512 KiB dump (524,288 bytes, CRC32 `FFF1C0D6`): `shougi-touryuumon-en-1.0.bps` (English), `shougi-touryuumon-en-kanji-1.0.bps` (Kanji Pieces), `shougi-touryuumon-en-debug-1.0.bps` (Debug Edition).
+* 1 MiB dump (1,048,576 bytes, CRC32 `3AD194EB`, the current No-Intro dump): the same three with `1mb` in the name, `shougi-touryuumon-1mb-en-1.0.bps`, `shougi-touryuumon-1mb-en-kanji-1.0.bps`, `shougi-touryuumon-1mb-en-debug-1.0.bps`.
 
-It's a monochrome WonderSwan game, so keep the `.ws` extension. You must provide your own copy of the original Japanese game. The patch only fits that dump; another revision is refused or gives a wrong result.
+Both dumps give the same English ROM, 524,288 bytes:
 
-**Download:** `shougi-touryuumon-en-1.0.bps` (English), `shougi-touryuumon-en-kanji-1.0.bps` (Kanji Pieces) and `shougi-touryuumon-en-debug-1.0.bps` (Debug Edition) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0).
+* **English:** CRC32 `95AA1027`
+* **Kanji Pieces:** CRC32 `3B1BF908`
+* **Debug Edition:** CRC32 `A5670BD8`
+
+It's a monochrome WonderSwan game, so keep the `.ws` extension. Another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
+
+**Download:** the six patch files (English, Kanji Pieces and Debug Edition, each for the 512 KiB and the 1 MiB dump) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shougi-touryuumon-v1.0).
 
 **Known issues**
 
