@@ -89,21 +89,12 @@
 
 **How to patch**
 
-Apply the BPS file to your Japanese ROM in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. There are two ROM revisions, and each one has its own patches. Check your ROM's CRC32 first:
+Apply a BPS file to your Japanese ROM in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. There are two ROM revisions, and each one has its own patches: Rev A is **mama Mitte (Japan) (Program).wsc** and Rev D is **mama Mitte (Japan) (Rev D) (Program).wsc**, both 1,048,576 bytes. Check your ROM's CRC32 first, then use the line for it:
 
-* **mama Mitte (Japan) (Program).wsc** (the first dump, 1,048,576 bytes, CRC32 `F366172E`): use a Rev A file.
-* **mama Mitte (Japan) (Rev D) (Program).wsc** (1,048,576 bytes, CRC32 `867A8A3F`): use a Rev D file.
+* Rev A (CRC32 F366172E): `mama-mitte-en-1.0.bps`, the result should be CRC32 A0BB601D. Original Console Check: `mama-mitte-console-check-en-1.0.bps`, result 2D1450CD.
+* Rev D (CRC32 867A8A3F): `mama-mitte-rev-d-en-1.0.bps`, the result should be CRC32 0AD9955B. Original Console Check: `mama-mitte-rev-d-console-check-en-1.0.bps`, result 2B7AFCBE.
 
-There are two editions. **Standard** is the one most people want: it skips the console check and runs on a normal WonderSwan Color, a SwanCrystal or an emulator. **Original Console Check** keeps the original check, so it only starts on a console that carries the mama Mitte SwanCrystal marker (or an emulator set up the same way); anywhere else it shows the English warning screen and stops.
-
-Editions:
-
-* Standard (Rev A): `mama-mitte-en-1.0.bps`
-* Standard (Rev D): `mama-mitte-rev-d-en-1.0.bps`
-* Original Console Check (Rev A): `mama-mitte-console-check-en-1.0.bps`
-* Original Console Check (Rev D): `mama-mitte-rev-d-console-check-en-1.0.bps`
-
-Each result is 2,097,152 bytes. Its CRC32 should be `A0BB601D` (Standard, Rev A), `0AD9955B` (Standard, Rev D), `2D1450CD` (Original Console Check, Rev A) or `2B7AFCBE` (Original Console Check, Rev D).
+The first file on each line is the Standard edition, the one most people want: it skips the console check and runs on a normal WonderSwan Color, a SwanCrystal or an emulator. The Original Console Check edition keeps the original check, so it only starts on a console that carries the mama Mitte SwanCrystal marker (or an emulator set up the same way); anywhere else it shows the English warning screen and stops. Each result is 2,097,152 bytes.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. Each patch only fits the dump named above; the other revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
