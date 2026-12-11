@@ -1,6 +1,6 @@
 # mama Mitte (WonderSwan Color) - AI English translation patch v1.0
 
-**mama Mitte** (ママミッテ) is a WonderSwan Color health and baby-care program from Bandai, released only in Japan. It was sold as a set with a Tanita body-fat scale and a special SwanCrystal: you hold the console over the scale and your weight and body fat are sent to it by infrared. The program is meant for a woman before, during and after pregnancy, and for her family. It has a weighing mode, a birth and childcare encyclopedia of 459 articles, measurement data with graphs, exercises, a calendar of family events and customs, user settings, mini-games, and a toy box room that you fill with points from daily weighing. There is no story. This patch translates the whole program into English.
+**mama Mitte** (ママミッテ) is a WonderSwan Color health and baby-care program from Tanita, licensed by Bandai, released only in Japan. It was sold as a set with a Tanita body-fat scale and a special SwanCrystal: you hold the console over the scale and your weight and body fat are sent to it by infrared. The program is meant for a woman before, during and after pregnancy, and for her family. It has a weighing mode, a birth and childcare encyclopedia of 459 articles, measurement data with graphs, exercises, a calendar of family events and customs, user settings, mini-games, and a toy box room that you fill with points from daily weighing. There is no story. This patch translates the whole program into English.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
@@ -107,7 +107,7 @@ It's a WonderSwan Color game, so keep the .wsc extension. You must provide your 
 * The scale's infrared link could not be tested with a real scale; weighing was tested in the emulator with a simulated scale.
 * It was not tested on real hardware.
 
-**Credits:** Translation and hacking: Claude (Anthropic) for the WonderSwan Translation Project. Original game: Bandai.
+**Credits:** Translation and hacking: Claude (Anthropic) for the WonderSwan Translation Project. Original program: Tanita, licensed by Bandai.
 
 **A Note On My Justifications for AI Use**
 
