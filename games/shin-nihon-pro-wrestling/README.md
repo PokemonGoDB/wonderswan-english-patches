@@ -45,11 +45,13 @@ The game holds no text at all: every word is a picture. So everything below was 
 * **No human playtest.** It was checked with scripted routes and saved states in an emulator, not on real hardware. Sound wasn't listened to.
 * The save-error messages only appear with a faulty save; they were seen on a test ROM.
 * The ranking has names for two wrestlers, Kanemoto and Kojima, who aren't in the game. They're in English, but they can't appear in normal play.
-* The game has an unused DEBUG MODE (scene select, sprite test and sound test) that nothing in the game opens. This patch leaves it closed.
+* The game has an unused DEBUG MODE (scene select, sprite test and sound test) that nothing in the game opens. The standard patch leaves it closed; the Debug Edition (below) opens it.
+* **Debug Edition:** its three screens and every move name in the sprite test were checked on screen beside the original. The sound test's sounds weren't listened to, and the scene select was only tried on the first scenes.
 
 **Changelog**
 
-* **v1.0**: first public release.
+* **v1.0**: first public release (2026-12-09).
+* **v1.0, Debug Edition added** (2026-12-11): a second patch that opens the game's DEBUG MODE; the standard patch is unchanged.
 
 **Sources consulted**
 
@@ -95,13 +97,34 @@ The game holds no text at all: every word is a picture. So everything below was 
 
    ![Time Attack ranking](images/09-ranking.png)
 
+Debug Edition only (the original's DEBUG MODE, opened for the test by changing the game's memory, on the left):
+
+10. The DEBUG MODE menu
+
+   ![The DEBUG MODE menu](images/10-debug-menu.png)
+
+11. SPRITE TEST with the move names in English
+
+   ![SPRITE TEST with the move names in English](images/11-debug-sprite-test.png)
+
+12. SOUND TEST
+
+   ![SOUND TEST](images/12-debug-sound-test.png)
+
+**Debug Edition**
+
+The same translation, plus a way into the game's own unused DEBUG MODE: on the title screen (the animated title or PUSH START), hold **B** and press **START**. Its menu offers GOTO PROGRAM (start any of the game's scenes by number), SPRITE TEST (every wrestler and all 53 moves, with the move names in English) and SOUND TEST (play any music or sound effect by number). B on the menu goes back to the attract loop. The menu, GOTO PROGRAM and SOUND TEST were already in English in the original. Three move names are shortened to fit the 17-letter field: BACK GRAPPLE ATK and CORNER POST ATK 1 and 2. Without B held, the game plays exactly like the standard patch. It's for exploring, not for normal play.
+
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **Shin Nihon Pro Wrestling - Toukon Retsuden (Japan).ws** (1,048,576 bytes, CRC32 `5B76F901`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `shin-nihon-pro-wrestling-en-1.0.bps`; the result is 1,048,576 bytes and should be CRC32 2DA7AA33.
+Apply the BPS file to the Japanese ROM **Shin Nihon Pro Wrestling - Toukon Retsuden (Japan).ws** (1,048,576 bytes, CRC32 `5B76F901`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 1,048,576 bytes.
+
+* Standard: `shin-nihon-pro-wrestling-en-1.0.bps`; the result should be CRC32 2DA7AA33.
+* Debug Edition: `shin-nihon-pro-wrestling-en-debug-1.0.bps`; the result should be CRC32 EF306E3A.
 
 It's a WonderSwan game, so keep the .ws extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `5B76F901`); another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** `shin-nihon-pro-wrestling-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shin-nihon-pro-wrestling-v1.0).
+**Download:** `shin-nihon-pro-wrestling-en-1.0.bps` (standard) and `shin-nihon-pro-wrestling-en-debug-1.0.bps` (Debug Edition) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shin-nihon-pro-wrestling-v1.0).
 
 **Known issues**
 
