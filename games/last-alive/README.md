@@ -1,4 +1,4 @@
-# Last Alive (WonderSwan Color) - AI English translation patch v1.1
+# Last Alive (WonderSwan Color) - AI English translation patch v1.2
 
 **Last Alive** (ラスト アライブ) is a horror adventure in the form of a photo novel for the WonderSwan Color, published by Bandai on 26 July 2001 and played with the console held upright. Japanese tourists on the luxury liner Blue Silence are caught in a typhoon and a seajacking by island separatists. You read the story page by page, choose at the branch points and either survive or die. There are two scenarios, Yosuke's (a job-hunting graduate) and Hikaru's (a high-school girl on a school trip), and the story is told with photographs of the cast. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering.
 
@@ -32,6 +32,7 @@
 
 **Changelog**
 
+* **v1.2** (2026-12-14) — Corrected the cartridge header to report the full 8 MiB image and recalculated its checksum. Game code, text and save format are unchanged. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.1. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.1** (2026-12-14) — The English startup warning on the original monochrome WonderSwan now displays in full. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
@@ -87,11 +88,11 @@
 
 Apply the BPS file to the Japanese ROM **Last Alive (Japan).wsc** (4,194,304 bytes, CRC32 `DA4479BF`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 8,388,608 bytes (8 MiB, larger than the original):
 
-* `last-alive-en-1.1.bps`; the result should be CRC32 159B3B71.
+* `last-alive-en-1.2.bps`; the result should be CRC32 CFE0DA67.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `DA4479BF`); another revision is refused or gives a wrong result.
 
-**Download:** `last-alive-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-alive-v1.1).
+**Download:** `last-alive-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-alive-v1.2).
 
 **Known issues**
 

@@ -1,4 +1,4 @@
-# Nobunaga's Ambition for WonderSwan (WonderSwan) - AI English translation patch v1.0
+# Nobunaga's Ambition for WonderSwan (WonderSwan) - AI English translation patch v1.1
 
 **Nobunaga no Yabou for WonderSwan** (信長の野望 for WonderSwan) is Koei's historical strategy game for the WonderSwan, released in Japan in 1999 under licence from Bandai. It is the WonderSwan version of *Nobunaga's Ambition*, built on the same simple design as Koei's Game Boy version. You rule one clan in Sengoku-era Japan and, season by season, run your fiefs, raise and train troops, trade rice, deal with rival daimyo and fight battles on a hex map until you unify the country. The WonderSwan version adds family treasures and two dated scenarios. It was released only in Japan. This patch translates the whole game.
 
@@ -50,6 +50,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Corrected the cartridge checksum. Only the final two bytes changed. Game code, text and save format are unchanged. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.0. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -123,11 +124,11 @@
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **Nobunaga no Yabou for WonderSwan (Japan).ws** (524,288 bytes, CRC32 `C1734309`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `nobunaga-no-yabou-en-1.0.bps`; the result is 524,288 bytes and should be CRC32 83678B2E.
+Apply the BPS file to the Japanese ROM **Nobunaga no Yabou for WonderSwan (Japan).ws** (524,288 bytes, CRC32 `C1734309`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `nobunaga-no-yabou-en-1.1.bps`; the result is 524,288 bytes and should be CRC32 CAC476A1.
 
 It's a WonderSwan game, so keep the .ws extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `C1734309`); another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** `nobunaga-no-yabou-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.0).
+**Download:** `nobunaga-no-yabou-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/nobunaga-no-yabou-v1.1).
 
 **Known issues**
 

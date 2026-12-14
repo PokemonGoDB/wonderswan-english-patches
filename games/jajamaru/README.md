@@ -1,4 +1,4 @@
-# Ganso Jajamaru-kun (WonderSwan) - AI English translation patch v1.0 (+ Stage Select edition)
+# Ganso Jajamaru-kun (WonderSwan) - AI English translation patch v1.1 (+ Stage Select edition)
 
 **Ganso Jajamaru-kun** (元祖じゃじゃ丸くん, "the original Jajamaru-kun") is Jaleco's 1999 remake of the 1985 Famicom game Ninja JaJaMaru-kun, for the original (monochrome) WonderSwan, released only in Japan. The ninja JaJaMaru sets out to rescue Princess Sakura from Namazu Dayu across 25 scenes in five chapters, each with four stages of yokai to defeat with your shuriken and then a boss. Each stage holds one of Princess Sakura's cherry-blossom petals; only with all four of a chapter's petals does the map let you face its boss. The giant frog Gama Pakkun is on the title screen and in the ending.
 
@@ -19,7 +19,7 @@ Names: the series' characters use their official English spellings from Ninja Ja
 
 **The Stage Select edition**
 
-The developers left a stage select in the game that nothing in the original can reach. The Stage Select edition (`jajamaru-en-special-1.0.bps`) puts it on the title screen:
+The developers left a stage select in the game that nothing in the original can reach. The Stage Select edition (`jajamaru-en-special-1.1.bps`) puts it on the title screen:
 
 * **Opening it:** the title shows START and STAGE SELECT in place of PUSH START. Left/Right (or Up/Down) move the arrow; START opens the game or the stage select.
 * **Using it:** STAGE 01-25 picks the scene and PLAYER 01-99 the lives (Up/Down choose the line, Left/Right change the number); START goes to that scene's map.
@@ -34,6 +34,7 @@ The developers left a stage select in the game that nothing in the original can 
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Corrected the cartridge checksum. Only the final two bytes changed. Game code, text and save format are unchanged. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.0. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first release.
 
 **Sources consulted**
@@ -172,14 +173,14 @@ The developers left a stage select in the game that nothing in the original can 
 
 Apply one of the BPS files to the Japanese ROM "Ganso Jajamaru-kun (Japan)" (CRC32 A193458C) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS:
 
-* Standard: `jajamaru-en-1.0.bps`, the result should be CRC32 5B68EAFE.
-* Stage Select edition (START / STAGE SELECT on the title): `jajamaru-en-special-1.0.bps`, the result should be CRC32 3A10EC60.
+* Standard: `jajamaru-en-1.1.bps`, the result should be CRC32 7A097E0A.
+* Stage Select edition (START / STAGE SELECT on the title): `jajamaru-en-special-1.1.bps`, the result should be CRC32 B5A51289.
 
 The ROM keeps its size (512 KB). It's a WonderSwan (mono) game, so keep the .ws extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `jajamaru-en-1.0.bps`, `jajamaru-en-special-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/jajamaru-v1.0).
+**Download:** `jajamaru-en-1.1.bps`, `jajamaru-en-special-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/jajamaru-v1.1).
 
 **Known issues**
 

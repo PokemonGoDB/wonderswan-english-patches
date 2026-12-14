@@ -1,4 +1,4 @@
-# Fire Pro Wrestling for WonderSwan (WonderSwan) - AI English translation patch v1.0
+# Fire Pro Wrestling for WonderSwan (WonderSwan) - AI English translation patch v1.1
 
 **Fire Pro Wrestling for WonderSwan** (ファイヤープロレスリング for WonderSwan) is Human Entertainment's handheld entry in the Fire Pro series, released in 2000 by Kaga Tech for the original (monochrome) WonderSwan and only in Japan. It plays like the other Fire Pro games, with timing-based grapples and a roster of 132 wrestlers who are thinly veiled parodies of 1990s stars. Its main mode, **Master of Ring**, makes you the promoter: you book shows venue by venue, pick title matches and five bouts, play or watch them, and are judged on the matchmaking, the match quality and the attendance. There are also single matches, one-night tournaments, round-robin leagues, team elimination matches, a wrestler editor (looks, moves, stats and CPU logic) and link-cable trading. This patch translates it into English.
 
@@ -41,6 +41,7 @@ The Japanese codes cannot be typed on the English keyboard, so the patch accepts
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Corrected the cartridge header to report the full 8 MiB image and recalculated its checksum. Game code, text and save format are unchanged. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.0. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first release.
 
 **Sources consulted**
@@ -205,13 +206,13 @@ The Japanese codes cannot be typed on the English keyboard, so the patch accepts
 
 **How to patch**
 
-Apply `fire-pro-en-1.0.bps` to the Japanese ROM "Fire Pro Wrestling for WonderSwan (Japan)" (CRC32 F246A68E) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 7E701D9E.
+Apply `fire-pro-en-1.1.bps` to the Japanese ROM "Fire Pro Wrestling for WonderSwan (Japan)" (CRC32 F246A68E) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 963D9E0A.
 
 The patched ROM is **8 MB** (the original is 4 MB): the English needs more room, so the patch doubles the ROM. It's a WonderSwan (mono) game, so keep the .ws extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `fire-pro-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.0).
+**Download:** `fire-pro-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/fire-pro-v1.1).
 
 **Known issues**
 

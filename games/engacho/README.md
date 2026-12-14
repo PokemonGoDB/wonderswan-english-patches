@@ -1,4 +1,4 @@
-# Engacho! (WonderSwan) - AI English translation patch v1.0
+# Engacho! (WonderSwan) - AI English translation patch v1.1
 
 **Engacho!** (えんがちょ! for ワンダースワン) is Nihon Application's (NAC) 1999 step puzzle for the original (monochrome) WonderSwan, with characters by UrumaDelvi, released only in Japan. You guide Sunzuki, a schoolboy, to the exit of each board within a step limit without touching the five "dirty" creatures. They don't chase you: each one reacts to your moves by a fixed rule (same direction as you, toward your right hand, opposite, toward your left hand, or not at all), so every stage is a little logic problem. Push them off the edge, trap them in dead ends, merge and split them. "Engacho" is what Japanese kids shout to ward off something dirty, like "cooties".
 
@@ -33,6 +33,7 @@ We searched The Cutting Room Floor, Hardcore Gaming 101, GameFAQs and Japanese c
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Corrected the cartridge checksum. Only the final two bytes changed. Game code, text and save format are unchanged. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.0. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first release.
 
 **Sources consulted**
@@ -43,135 +44,139 @@ We searched The Cutting Room Floor, Hardcore Gaming 101, GameFAQs and Japanese c
 
 **Images** (original on the left, English on the right)
 
-1. Attract-mode demo
+1. Title screen
+
+   ![Title screen](images/00-title.png)
+
+2. Attract-mode demo
 
    ![Attract-mode demo](images/01-demo.png)
 
-2. Training intro: the banner and the House Rules book
+3. Training intro: the banner and the House Rules book
 
    ![Training intro: the banner and the House Rules book](images/02-training-intro.png)
 
-3. A creature description (Hanabishin)
+4. A creature description (Hanabishin)
 
    ![A creature description (Hanabishin)](images/03-creature.png)
 
-4. The House Rules scroll before a training stage
+5. The House Rules scroll before a training stage
 
    ![The House Rules scroll before a training stage](images/04-house-rules.png)
 
-5. The school corridor: door signs and the KEEP OUT scroll
+6. The school corridor: door signs and the KEEP OUT scroll
 
    ![The school corridor: door signs and the KEEP OUT scroll](images/05-corridor.png)
 
-6. Room select
+7. Room select
 
    ![Room select](images/06-room-select.png)
 
-7. A Study Hall stage
+8. A Study Hall stage
 
    ![A Study Hall stage](images/07-stage.png)
 
-8. Pause menu
+9. Pause menu
 
    ![Pause menu](images/08-pause.png)
 
-9. Special mode: the Golden Hall corridor
+10. Special mode: the Golden Hall corridor
 
    ![Special mode: the Golden Hall corridor](images/09-golden-hall.png)
 
-10. Options
+11. Options
 
    ![Options](images/10-options.png)
 
-11. Training: the status bar names the creature you are learning about
+12. Training: the status bar names the creature you are learning about
 
    ![Training: the status bar names the creature you are learning about](images/11-training-stage.png)
 
-12. The school corridor: the Music Hall door
+13. The school corridor: the Music Hall door
 
    ![The school corridor: the Music Hall door](images/12-corridor-music-hall.png)
 
-13. The school corridor: the Gym Hall door
+14. The school corridor: the Gym Hall door
 
    ![The school corridor: the Gym Hall door](images/13-corridor-gym-hall.png)
 
-14. Study Hall: stage select
+15. Study Hall: stage select
 
    ![Study Hall: stage select](images/14-study-hall-select.png)
 
-15. Study Hall: stage intro with the step limit
+16. Study Hall: stage intro with the step limit
 
    ![Study Hall: stage intro with the step limit](images/15-study-hall-intro.png)
 
-16. Gym Hall: stage intro
+17. Gym Hall: stage intro
 
    ![Gym Hall: stage intro](images/16-gym-hall-intro.png)
 
-17. Lunch Hall: stage intro
+18. Lunch Hall: stage intro
 
    ![Lunch Hall: stage intro](images/17-lunch-hall-intro.png)
 
-18. Final Hall: stage intro
+19. Final Hall: stage intro
 
    ![Final Hall: stage intro](images/18-final-hall-intro.png)
 
-19. VS COM: the Duel Hall corridor
+20. VS COM: the Duel Hall corridor
 
    ![VS COM: the Duel Hall corridor](images/19-duel-hall-corridor.png)
 
-20. VS COM: Duel Hall stage select
+21. VS COM: Duel Hall stage select
 
    ![VS COM: Duel Hall stage select](images/20-duel-hall-select.png)
 
-21. VS COM: Duel Hall stage intro
+22. VS COM: Duel Hall stage intro
 
    ![VS COM: Duel Hall stage intro](images/21-duel-hall-intro.png)
 
-22. Special mode: Golden Hall stage select
+23. Special mode: Golden Hall stage select
 
    ![Special mode: Golden Hall stage select](images/22-golden-hall-select.png)
 
-23. Special mode: Golden Hall stage intro
+24. Special mode: Golden Hall stage intro
 
    ![Special mode: Golden Hall stage intro](images/23-golden-hall-intro.png)
 
-24. The hidden Exam Hall corridor (developer test rooms)
+25. The hidden Exam Hall corridor (developer test rooms)
 
    ![The hidden Exam Hall corridor (developer test rooms)](images/24-exam-hall-corridor.png)
 
-25. Exam Hall: stage select
+26. Exam Hall: stage select
 
    ![Exam Hall: stage select](images/25-exam-hall-select.png)
 
-26. Exam Hall: stage intro with a 512-step limit
+27. Exam Hall: stage intro with a 512-step limit
 
    ![Exam Hall: stage intro with a 512-step limit](images/26-exam-hall-intro.png)
 
-27. Options: the controls and match-length settings after changing them
+28. Options: the controls and match-length settings after changing them
 
    ![Options: the controls and match-length settings after changing them](images/27-options-match.png)
 
-28. Options: the sound test
+29. Options: the sound test
 
    ![Options: the sound test](images/28-options-sound-test.png)
 
-29. Options: clearing the save data asks for confirmation
+30. Options: clearing the save data asks for confirmation
 
    ![Options: clearing the save data asks for confirmation](images/29-options-clear-confirm.png)
 
-30. Options: save data cleared
+31. Options: save data cleared
 
    ![Options: save data cleared](images/30-options-cleared.png)
 
 **How to patch**
 
-Apply `engacho-en-1.0.bps` to the Japanese ROM "Engacho! for WonderSwan (Japan)" (CRC32 4E467626) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 31F0D8F8.
+Apply `engacho-en-1.1.bps` to the Japanese ROM "Engacho! for WonderSwan (Japan)" (CRC32 4E467626) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 82AAA132.
 
 The ROM keeps its size (1 MB). It's a WonderSwan (mono) game, so keep the .ws extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `engacho-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.0).
+**Download:** `engacho-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/engacho-v1.1).
 
 **Known issues**
 

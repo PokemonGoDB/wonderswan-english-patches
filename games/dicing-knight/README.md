@@ -1,4 +1,4 @@
-# Dicing Knight. (WonderSwan Color) - AI English translation patch v1.1
+# Dicing Knight. (WonderSwan Color) - AI English translation patch v1.2
 
 **Dicing Knight.** (賽目騎士遊戯) is an action roguelike by Platine Dispositif. It began as a winner of the WonderWitch programming contest and was released on cartridge in Japan in 2002 for the WonderSwan Color. You guide a hungry knight through randomly built dungeon floors, rolling dice to attack and watching your food.
 
@@ -32,6 +32,7 @@ The original has a hidden sound test, and it works in the patched game: on the m
 
 **Changelog**
 
+* **v1.2** (2026-12-14) — Balanced unused padding so the cartridge checksum verifies while keeping the WonderWitch footer intact. Back up your saves. Beetle can include the entire game in a flash save, so keep raw saves separate across versions and languages. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.1. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.1**: first public release. (1.0 was an internal build; 1.1 moves the intro caption one pixel and adds the eight data-file labels.)
 
 **Credits**
@@ -59,7 +60,7 @@ The original has a hidden sound test, and it works in the patched game: on the m
 
 **How to patch**
 
-Apply `dicing-knight-en-1.1.bps` to the Japanese ROM "Dicing Knight. (Japan)" (CRC32 D28DC930, 524,288 bytes) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 3CFAF6B3.
+Apply `dicing-knight-en-1.2.bps` to the Japanese ROM "Dicing Knight. (Japan)" (CRC32 D28DC930, 524,288 bytes) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 71357E97.
 
 The patched ROM is 512 KB, the same size as the original. It's a WonderSwan Color game, so keep the .wsc extension.
 
@@ -67,7 +68,7 @@ This patch is for the 2002 cartridge. It is not for *Dicing Knight. Period* (200
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `dicing-knight-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.1).
+**Download:** `dicing-knight-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dicing-knight-v1.2).
 
 **Known issues**
 

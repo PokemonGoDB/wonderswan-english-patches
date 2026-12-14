@@ -1,4 +1,4 @@
-# Dokodemo Hamster (WonderSwan) - AI English translation patch v1.0 (+ Long Names edition, may be buggy)
+# Dokodemo Hamster (WonderSwan) - AI English translation patch v1.1 (+ Long Names edition, may be buggy)
 
 **Dokodemo Hamster** (どこでもハムスター) is BEC's 1999 virtual pet for the original (monochrome) WonderSwan, released only in Japan. A little hamster arrives from faraway Hamster Village to live with you. You feed it, play with it and teach it words, and it writes you letters, learns tricks and chatters at you in baby talk, chu.
 
@@ -15,8 +15,8 @@ The hamster's baby talk (でちゅ) becomes a cute "chu" ("Ham-ham~ Nice to meet
 
 **Two editions**
 
-* **Standard** (`dokodemo-hamster-en-1.0.bps`): names and taught words up to 6 letters, the same limit as the Japanese save format. A few built-in words were shortened to fit.
-* **Long Names** (`dokodemo-hamster-en-long-1.0.bps`, may be buggy): your name, your hamster's name and the words you teach can be up to 10 letters, and the built-in words use their longer forms (Restaurant, Somersault...). It uses its own save: a standard save won't load in it (the game starts fresh), and the standard edition won't load a Long Names save. Link play still sends the first 6 letters of each name and is untested. It was checked on screen with 10-letter names and words (speech, Status, Save, Mailbox, taught words, save and continue), but it's newer and less tested than the standard edition, so **it may be buggy**: play the standard edition first and use this one at your own risk.
+* **Standard** (`dokodemo-hamster-en-1.1.bps`): names and taught words up to 6 letters, the same limit as the Japanese save format. A few built-in words were shortened to fit.
+* **Long Names** (`dokodemo-hamster-en-long-1.1.bps`, may be buggy): your name, your hamster's name and the words you teach can be up to 10 letters, and the built-in words use their longer forms (Restaurant, Somersault...). It uses its own save: a standard save won't load in it (the game starts fresh), and the standard edition won't load a Long Names save. Link play still sends the first 6 letters of each name and is untested. It was checked on screen with 10-letter names and words (speech, Status, Save, Mailbox, taught words, save and continue), but it's newer and less tested than the standard edition, so **it may be buggy**: play the standard edition first and use this one at your own risk.
 
 **How it was made: AI translation, independent checks, human decisions**
 
@@ -27,6 +27,7 @@ The hamster's baby talk (でちゅ) becomes a cute "chu" ("Ham-ham~ Nice to meet
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Corrected the cartridge checksum. Only the final two bytes changed. Game code, text and save format are unchanged. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.0. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first release.
 
 **Sources consulted**
@@ -148,14 +149,14 @@ The hamster's baby talk (でちゅ) becomes a cute "chu" ("Ham-ham~ Nice to meet
 
 Apply one of the BPS files to the Japanese ROM "Dokodemo Hamster (Japan)" (CRC32 89E7D950) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS:
 
-* Standard: `dokodemo-hamster-en-1.0.bps`, the result should be CRC32 F67C5588.
-* Long Names (may be buggy): `dokodemo-hamster-en-long-1.0.bps`, the result should be CRC32 22F04AF5.
+* Standard: `dokodemo-hamster-en-1.1.bps`, the result should be CRC32 B2D9A968.
+* Long Names (may be buggy): `dokodemo-hamster-en-long-1.1.bps`, the result should be CRC32 F7E561B2.
 
 The ROM keeps its size (1 MB). It's a WonderSwan (mono) game, so keep the .ws extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `dokodemo-hamster-en-1.0.bps`, `dokodemo-hamster-en-long-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.0).
+**Download:** `dokodemo-hamster-en-1.1.bps`, `dokodemo-hamster-en-long-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/dokodemo-hamster-v1.1).
 
 **Known issues**
 

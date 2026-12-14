@@ -1,4 +1,4 @@
-# Tokyo Majin Gakuen: Fuju Houroku (WonderSwan) - AI English translation patch v1.1
+# Tokyo Majin Gakuen: Fuju Houroku (WonderSwan) - AI English translation patch v1.2
 
 **Tokyo Majin Gakuen: Fuju Houroku** (東京魔人學園 符咒封録) is a story-driven spell-card battle game for the WonderSwan, made by Shout! Designworks and published by Asmik Ace Entertainment (12 October 2000), based on the *Tokyo Majin* series. You play a hero who is made the tutelary god of two teenagers, Shun Yamura and Isuzu Mizukane, and together you seal the evil (邪気) spreading across Tokyo by fighting with spell cards, over 13 chapters. The console is held on its side. This patch translates the text the game shows into English.
 
@@ -38,6 +38,7 @@
 
 **Changelog**
 
+* **v1.2** (2026-12-14) — Corrected the cartridge checksum. Only the final two bytes changed. Game code, text and save format are unchanged. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.1. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.1** (from a player report, thank you): each card keyword now uses one word everywhere, so the word printed on a card can be looked up in the keyword help list: Bond, Raise, Call, Zeal, Satori, Cycle, Scry, Love, Bet, Craft, Morph and Occult (1.0 showed, for example, Bond on the card but Friendship in the help). The deck editor's ABC index bar (A C F H K M P S U X) now puts its cursor under the letter it filters and scrolls one letter at a time like the original; in 1.0 the cursor pointed at the wrong letter from M on. Six card names were too wide for the deck editor (one ran into the count column and erased a digit, others ran under the panel icon) and are shorter: Zoushigaya Graves, Sakuragaoka Hosp., Shinjuku Chuo Park, Sealed Demon Zone, Fox Mask Priestess, Young Yokai Artist; every card name now fits both the list and the info panel. The small card-title strips of three of these cards now read Chuo Pk., Demon Zn. and Artist, and two strips (Artist, Avenger) are drawn on the white background of the original instead of grey. The keyword help list no longer draws its cursor over the first letter, and its rows are one even width like the original's; the card detail leaves a small gap after the ability numbers ("1 Cover", was "1Cover").
 * **v1.0**: first public release.
 
@@ -102,11 +103,11 @@
 
 Apply the BPS file to the Japanese ROM **Tokyo Majin Gakuen - Fuju Houroku (Japan).ws** (8,388,608 bytes, CRC32 `91117D1B`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 8,388,608 bytes:
 
-* Standard: `tokyo-majin-gakuen-en-1.1.bps`; the result should be CRC32 A5BE7694 (8,388,608 bytes).
+* Standard: `tokyo-majin-gakuen-en-1.2.bps`; the result should be CRC32 572B148D (8,388,608 bytes).
 
 It's a monochrome WonderSwan game, so keep the .ws extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `91117D1B`); another revision is refused or gives a wrong result. Start a new save: a save made on the Japanese version stores kanji names that the English name entry does not show.
 
-**Download:** `tokyo-majin-gakuen-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.1).
+**Download:** `tokyo-majin-gakuen-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/tokyo-majin-gakuen-v1.2).
 
 **Known issues**
 

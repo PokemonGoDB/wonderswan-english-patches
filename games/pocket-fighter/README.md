@@ -1,4 +1,4 @@
-# Pocket Fighter (WonderSwan) - AI English translation patch v1.0
+# Pocket Fighter (WonderSwan) - AI English translation patch v1.1
 
 **Pocket Fighter** is the WonderSwan version of Capcom's chibi fighting game (known in English as Super Gem Fighter Mini Mix), made for Bandai by Soft Machine and released only in Japan in April 2000 for the original (monochrome) WonderSwan. Twelve fighters from Street Fighter, Darkstalkers and Red Earth brawl, collect gems and level up their special moves; on top of the arcade-style story mode with an ending for every fighter, the WonderSwan version adds Point Battle, a 131-card collection with its own turn-based Card Battle mode and Card Gallery, link-cable play, and online features through Bandai's Mobile WonderGate phone adapter.
 
@@ -37,6 +37,7 @@ A second patch opens the six modes of Option > Extra (Training Mode, Sound Test,
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Translated RESUME and QUIT on the pause screen in both editions. Use Up or Down to choose and Start to confirm. Tested both choices and corrected the Extras cartridge checksum. Tested on both hardware IDs in Beetle and through startup in ares. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first release.
 
 **Sources consulted**
@@ -160,18 +161,22 @@ A second patch opens the six modes of Option > Extra (Training Mode, Sound Test,
 
    ![Ending: leading the way](images/28-ending-graveyard-follow.png)
 
+29. Pause menu
+
+   ![Pause menu](images/29-pause-menu.png)
+
 **How to patch**
 
 Apply one of the BPS files to the Japanese ROM "Pocket Fighter (Japan)" (CRC32 35361250) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS:
 
-* Standard: `pocket-fighter-en-1.0.bps`, the result should be CRC32 A20ED743.
-* Extras Unlocked: `pocket-fighter-en-extras-1.0.bps`, the result should be CRC32 624C7B55.
+* Standard: `pocket-fighter-en-1.1.bps`, the result should be CRC32 CBEC8795.
+* Extras Unlocked: `pocket-fighter-en-extras-1.1.bps`, the result should be CRC32 606CC6D9.
 
 The patched ROM is 4 MB (the original is 2 MB). It's a WonderSwan (mono) game, so keep the .ws extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `pocket-fighter-en-1.0.bps` and `pocket-fighter-en-extras-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.0).
+**Download:** `pocket-fighter-en-1.1.bps` and `pocket-fighter-en-extras-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/pocket-fighter-v1.1).
 
 **Known issues**
 

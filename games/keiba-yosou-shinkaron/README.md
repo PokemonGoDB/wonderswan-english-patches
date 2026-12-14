@@ -1,4 +1,4 @@
-# Keiba Yosou Shien Soft - Yosou Shinkaron (WonderSwan) - AI English translation patch v1.0
+# Keiba Yosou Shien Soft - Yosou Shinkaron (WonderSwan) - AI English translation patch v1.1
 
 **Keiba Yosou Shien Soft - Yosou Shinkaron** (競馬予想支援ソフト 予想進化論) is a horse-race forecasting program from Media Entertainment, released in Japan in 1999 for the original (monochrome) WonderSwan, held upright. You keep race cards with each runner's last three races, and build a "prediction logic" (a small program made of picture blocks) that rates every horse. The cartridge has 3,618 real racehorses of the 1990s built in. There is no story and no ending. This patch puts the whole program into English.
 
@@ -54,6 +54,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Fixed a save loss bug inherited from the original. Copying, moving or deleting races could cause a reset to replace saved data with samples. The race list now updates the save checksum immediately. Both source revisions now report the correct 1 MiB output size. Keep a backup. The fix cannot restore data already overwritten. Tested on both hardware IDs in Beetle and through startup in ares. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -116,16 +117,16 @@
 
 You must provide your own copy of the original Japanese game. Apply the BPS file that matches your dump, in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS:
 
-* 1 MiB dump (CRC32 517F962E, the current No-Intro dump): `keiba-yosou-shinkaron-en-1.0.bps`, the result should be CRC32 1B68FDCF.
-* 512 KiB dump (CRC32 945FC213, the older dump): `keiba-yosou-shinkaron-512k-en-1.0.bps`, the result should be CRC32 1B68FDCF.
+* 1 MiB dump (CRC32 517F962E, the current No-Intro dump): `keiba-yosou-shinkaron-en-1.1.bps`, the result should be CRC32 336641E0.
+* 512 KiB dump (CRC32 945FC213, the older dump): `keiba-yosou-shinkaron-512k-en-1.1.bps`, the result should be CRC32 336641E0.
 
 Both give the same English ROM: 1,048,576 bytes. It's a WonderSwan (mono) game, so keep the .ws extension. Another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** the two `.bps` files on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.0) (under Assets); use the one for your dump.
+**Download:** the two `.bps` files on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/keiba-yosou-shinkaron-v1.1) (under Assets); use the one for your dump.
 
 **Known issues**
 
-* **A trap in the original game, unchanged here:** after copying or deleting a race, or moving one onto another, open any race and leave it before you switch off or reset. If you do not, the game replaces the whole save with the samples the next time it starts.
+* In v1.1, race edits are saved immediately. If you still use v1.0, open a race and leave it before resetting or switching off after COPY, DEL or MOVE.
 * On the keyboard screen, a very wide typed name loses its first letters from view (the end stays visible).
 * A horse name typed in kana on the Japanese game that is nine of the widest characters loses one pixel column.
 * The help text for the & item says it mixes the values, a literal translation; what the item computes is not known.

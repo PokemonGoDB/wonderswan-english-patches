@@ -1,4 +1,4 @@
-# Goraku Ou Tango! (WonderSwan) - AI English translation patch v1.0
+# Goraku Ou Tango! (WonderSwan) - AI English translation patch v1.1
 
 **Goraku Ou Tango!** (語楽王TANGO!) is Mebius's 1999 word puzzle for the original (monochrome) WonderSwan, published by Bandai and released only in Japan. Each puzzle gives you a category (home appliances, Japanese castles, rainbow colours...) and a 6x6 board of scattered letter blocks. Slide the blocks one square at a time to spell the category's words across or down, then clear them; clear every block to win. Words cross and share blocks, so the order you clear them in matters. A short adventure ties it together: Shingo, a Japanese boy on a homestay in America, sets off with the archaeologist Professor McManan's spoiled daughter Milly and his assistant Ian to search seven ruins for crystal plates and rescue the missing professor. The title is a pun: 娯楽王 "king of fun" written with 語 "word".
 
@@ -47,6 +47,7 @@ On the **title screen**, press **Up, Up, Down, Down, Right, Left, Right, Left, U
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Corrected the cartridge checksum. Only the final two bytes changed. Game code, text and save format are unchanged. Tested on both hardware IDs in Beetle and through startup in ares. All 400 screen samples over 12,000 frames per patch matched v1.0. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first release.
 
 **Sources consulted**
@@ -174,13 +175,13 @@ On the **title screen**, press **Up, Up, Down, Down, Right, Left, Right, Left, U
 
 **How to patch**
 
-Apply `goraku-ou-tango-en-1.0.bps` to the Japanese ROM "Goraku Ou Tango! (Japan)" (CRC32 00137E86) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 76D6F197.
+Apply `goraku-ou-tango-en-1.1.bps` to the Japanese ROM "Goraku Ou Tango! (Japan)" (CRC32 00137E86) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 4C0FA6CC.
 
 The ROM keeps its size (1 MB). It's a WonderSwan (mono) game, so keep the .ws extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `goraku-ou-tango-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/goraku-ou-tango-v1.0).
+**Download:** `goraku-ou-tango-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/goraku-ou-tango-v1.1).
 
 **Known issues**
 
