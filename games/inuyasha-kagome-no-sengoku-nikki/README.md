@@ -1,4 +1,4 @@
-# Inuyasha: Kagome no Sengoku Nikki (WonderSwan Color) - AI English translation patch v1.0
+# Inuyasha: Kagome no Sengoku Nikki (WonderSwan Color) - AI English translation patch v1.1
 
 **Inuyasha: Kagome no Sengoku Nikki** (犬夜叉 かごめの戦国日記, "Kagome's Feudal Diary") is a virtual-companion adventure for the WonderSwan Color, based on Rumiko Takahashi's Inuyasha (Bandai, 2001). It runs on the cartridge's real-time clock: you set the date and time, play a short opening (the shrine, the well, the Feudal Era, Inuyasha), and then live alongside him in a main loop with a clock at the top right, a caption saying what Inuyasha is doing right now and a command menu (Explore, Talk, Mini-Games, Go Home, Items, Inuyasha, Close). From there you can go home to Kagome's room (items, the forest, the diary). It was released only in Japan. This patch translates all the text the game shows into English.
 
@@ -20,9 +20,9 @@
 
 **Two patches: Standard and Debug Edition**
 
-* **Standard** (`inuyasha-kagome-no-sengoku-nikki-en-1.0`): the translation above, and nothing else. Play this one.
-* **Debug Edition** (`inuyasha-kagome-no-sengoku-nikki-en-debug-1.0`): the same translation, plus the game's own **unused developer menu**, which opens right after you set the clock (one byte that chooses which script runs after the clock is changed, a three-line menu box is added so the third entry and the cursor are visible, and the checksum is fixed). Nothing in the normal game calls this menu. It is not meant for a first playthrough. What it gives you:
-  * **Battle:** Yura A and Yura B.
+* **Standard** (`inuyasha-kagome-no-sengoku-nikki-en-1.1`): the translation above, and nothing else. Play this one.
+* **Debug Edition** (`inuyasha-kagome-no-sengoku-nikki-en-debug-1.1`): the same translation, plus the game's own **unused developer menu**, which opens right after you set the clock (one byte that chooses which script runs after the clock is changed, a three-line menu box is added so the third entry and the cursor are visible, and the checksum is fixed). Nothing in the normal game calls this menu. It is not meant for a first playthrough. What it gives you:
+  * **Battle:** Yura A and Yura B. Both return to the developer menu.
   * **Game:** View scenarios (the Canon and Original rumour lists, epilogues and the main-story chapter lists), Event picture mode (138 event scenes), Sound mode (a caption per track) and View chibi characters (a sprite viewer), and Main game to start the normal game.
   * **Miscellaneous:** Get all items, Get all topics.
 
@@ -52,6 +52,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Fixed the clock confirmation hang in ares. The Debug Battle demo now returns to the developer menu after either ending choice and when using Back. Tested both choices and re-entered Game after returning. Tested on both hardware IDs in Beetle and through startup in ares. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first public release (standard and Debug Edition).
 
 **Sources consulted**
@@ -114,12 +115,12 @@ On the field screens (5, 6, 7 and 9) the original was captured at night and the 
 
 Apply the BPS file to the Japanese ROM **Inuyasha - Kagome no Sengoku Nikki (Japan).wsc** (2,097,152 bytes, CRC32 `0C23D551`, SHA-1 `B4FBEA1A2C50D8566685F72820B360AF4B54F82F`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes:
 
-* Standard: `inuyasha-kagome-no-sengoku-nikki-en-1.0.bps`; the result should be CRC32 B25E410B (SHA-1 `B156084890146912700F81E44642F27607F7583D`).
-* Debug Edition: `inuyasha-kagome-no-sengoku-nikki-en-debug-1.0.bps`; the result should be CRC32 1209B679 (SHA-1 `3F295F1396D7157DB783DAE90C35FD3F4B9DDFEC`).
+* Standard: `inuyasha-kagome-no-sengoku-nikki-en-1.1.bps`; the result should be CRC32 FF07F692 (SHA-1 `2EDBC025970F6534F8B42BE9C99F5A5347D397FE`).
+* Debug Edition: `inuyasha-kagome-no-sengoku-nikki-en-debug-1.1.bps`; the result should be CRC32 B2D6A886 (SHA-1 `3F295F1396D7157DB783DAE90C35FD3F4B9DDFEC`).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `0C23D551`); another revision is refused or gives a wrong result.
 
-**Download:** `inuyasha-kagome-no-sengoku-nikki-en-1.0.bps`, `inuyasha-kagome-no-sengoku-nikki-en-debug-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-sengoku-nikki-v1.0).
+**Download:** `inuyasha-kagome-no-sengoku-nikki-en-1.1.bps`, `inuyasha-kagome-no-sengoku-nikki-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-sengoku-nikki-v1.1).
 
 **Known issues**
 
@@ -134,8 +135,8 @@ It's a WonderSwan Color game, so keep the .wsc extension. You must provide your 
 **Technical notes (for the curious)**
 
 * The text is Huffman-compressed (decoder at E9AA:27D3 (segment:offset), table at ROM 0x1F8D84) and drawn with a 12x12 font in JIS order. The patch rebuilds the message banks, installs a variable-width letter routine and a Latin font in new ROM space, and relocates the fixed strings and the name entry.
-* The developer menu is script 5 (ROM 0xE185C in the original). The Debug Edition changes one byte, 01 to 05, at 0x2E17CE of the 4 MiB image, plus the menu-box change and the footer checksum.
-* The BPS files are 804,993 bytes (standard) and 805,127 bytes (Debug Edition). Applying each to the original gives the tested build byte for byte (checked with the project's patcher, `ws-patch verify`), and the ROM is 4 MiB with a corrected checksum.
+* The developer menu is script 5 (ROM 0xE185C in the original). The Debug Edition changes the starting script from 01 to 05 at 0x2E17CE of the 4 MiB image, and also fixes the menu box, Battle return path and footer checksum.
+* The BPS files are 805,049 bytes (standard) and 805,216 bytes (Debug Edition). Applying each to the original gives the tested build byte for byte (checked with the project's patcher, `ws-patch verify`), and the ROM is 4 MiB with a corrected checksum.
 
 **A Note On My Justifications for AI Use**
 

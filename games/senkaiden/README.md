@@ -1,4 +1,4 @@
-# Senkaiden: TV Animation Senkaiden Houshin Engi Yori (WonderSwan) - AI English translation patch v1.0
+# Senkaiden: TV Animation Senkaiden Houshin Engi Yori (WonderSwan) - AI English translation patch v1.1
 
 **Senkaiden: TV Animation Senkaiden Houshin Engi Yori** (仙界伝 TVアニメーション 仙界伝封神演義より, "Senkaiden: from the TV animation Senkaiden Houshin Engi") is a story RPG for the monochrome WonderSwan, published by Bandai in 1999 and 2000. It is a licensed tie-in to the TV anime of Ryu Fujisaki's manga *Houshin Engi* (*Hoshin Engi* in English), and the first of two Senkaiden games (the second, *Senkaiden Ni*, is already in this collection). You play Sosho, a Doshi of Mount Kongrong who has lost his memory, in an original story told alongside Taikobo's: you walk through field maps, towns and dungeons, talk to people, collect paope blueprints and stones, and fight turn-based battles. The menus keep two running counters, Virtue and Friend, and the game has link battles between two consoles. There is no name entry: the game picks the hero's name from the birth month stored in the console. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.
 
@@ -13,7 +13,7 @@ The sequel has its own page: [Senkaiden Ni: TV Animation Senkaiden Houshin Engi 
 * **A variable-width English font** (11 pixel letters) and a new text renderer replace the game's fixed Japanese cells, so the English fits the boxes. In some places the English is smaller or plainer than the Japanese kanji it replaces because the boxes are fixed. The heart, note and star marks are kept (21 lines use them).
 * **Names and wording:** names follow the official English releases: the VIZ manga and the 2018 anime (Taikobo, Supushan, Yozen, King Chu, paope), not the 1999 dub. The names they do not cover are romanised from the game's kana, given name first, and honorifics such as -san and -kun are dropped. The wording choices were put to me on a decision page with pictures, 29 items (9 decisions and 20 for information), and I answered them on 2026-12-02 (see below). Technique and paope names are translated (Smite Whip, Taboo Whip, Sky Compass, Taiji Chart ...); only a few person names keep romanised forms. The two Sennin on the door plates and menus are Taiitsu and Unchushi.
 * **Hero names:** the hero is Sosho in the menus, and the link screen offers Ryo Yu, Sosho, Taika and Roki, the four names the birth month can choose.
-* **Saves:** saves made with the Japanese game load (checked on 8 routes). A save that already holds the hero's kanji name keeps it, and the English font cannot draw it: start a new game to get the English name.
+* **Saves:** Continue recognizes the four original Japanese hero names. Keep a backup if you plan to return to the Japanese version.
 * **Link play** needs the English patch on **both** consoles. An English console and a Japanese console do not link (the battle timing differs); instead of waiting for ever on "Linking...", the English console gives up after 64 failed handshakes, shows "Cannot link." and returns to the title.
 * **File size:** the patched image is **4 MiB** (the original 2 MiB sits in the upper half). It runs through every check in an emulator, but I have not tried a 4 MiB image on real hardware or a flash cartridge, so I don't know whether your cartridge accepts it.
 
@@ -48,6 +48,7 @@ The sequel has its own page: [Senkaiden Ni: TV Animation Senkaiden Houshin Engi 
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Continue now displays the English hero name and reading when loading a Japanese save. Tested an existing English and Japanese save and all four hero names in prepared saves. Back up the original before saving progress in English. Tested on both hardware IDs in Beetle and through startup in ares. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -127,11 +128,11 @@ The sequel has its own page: [Senkaiden Ni: TV Animation Senkaiden Houshin Engi 
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan, WonderSwan).ws** (2,097,152 bytes, CRC32 `07A3DD46`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `senkaiden-en-1.0.bps`; the result is 4,194,304 bytes and should be CRC32 74BD9F9B.
+Apply the BPS file to the Japanese ROM **Senkaiden - TV Animation Senkaiden Houshin Engi Yori (Japan, WonderSwan).ws** (2,097,152 bytes, CRC32 `07A3DD46`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `senkaiden-en-1.1.bps`; the result is 4,194,304 bytes and should be CRC32 1E17B904.
 
 It's a mono WonderSwan game, so keep the .ws extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `07A3DD46`); another revision is refused or gives a wrong result. Remember that the result is a 4 MiB image and that I could not test it on real hardware or flash cartridges.
 
-**Download:** `senkaiden-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.0).
+**Download:** `senkaiden-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/senkaiden-v1.1).
 
 **Known issues**
 
@@ -139,7 +140,7 @@ It's a mono WonderSwan game, so keep the .ws extension. You must provide your ow
 * Whether a real WonderSwan flash cartridge accepts the 4 MiB image is unknown.
 * The 11 pixel English capitals are bigger than the original's 9 pixel half-width letters, so LV, HP and EP are 2 pixels taller than in Japanese, and g, y and j have only 1-row descenders, which looks a little cramped. The ANALYZING banner in the Search transition is tight too: its letters have the least gap there can be (1 pixel).
 * An English console and a Japanese console cannot link (see above).
-* A save that holds the hero's kanji name keeps it, and the English font cannot draw it. Start a new game.
+* An English save may display the wrong name if you take it back to the Japanese game.
 
 **Credits:** Translation and hacking: Claude (Anthropic) for the WonderSwan Translation Project.
 
