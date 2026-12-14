@@ -1,4 +1,4 @@
-# Gekitou! Crash Gear Turbo - Gear Champion League (WonderSwan Color) - AI English translation patch v1.1
+# Gekitou! Crash Gear Turbo - Gear Champion League (WonderSwan Color) - AI English translation patch v1.2
 
 **Gekitou! Crash Gear Turbo - Gear Champion League** (激闘!クラッシュギアTURBO ギアチャンピオンリーグ) is a WonderSwan Color game from Wiz, licensed by Bandai, released in August 2002 only in Japan. It is based on the anime Gekitou! Crush Gear Turbo (2001-03), in which kids build and race customised fighting gears. You run a gear team through a monthly cycle: you check the schedule, train, customise your gear, buy parts, and enter tournaments (G3, G2, G1 and the World Cup), with story scenes between the matches. The battles are shown with live commentary, and you call special moves from a command strip. There are also link battles, extra and dream battles, and a trophy room. This patch translates the whole game into English.
 
@@ -30,6 +30,7 @@
 * **The compare arrow on the Customize screen** no longer covers the last letter of "D-Attack".
 * **Redrawn pictures:** the title logo (with "FIGHT!" for the 激闘! tag), the copyright line under the title menu (romanised), the tutorial's Schedule picture, a Parts Shop picture that only the debug menu shows, and the large lower-case "g" used by the battle strip, which was a filled blob.
 * **Debug Edition only:** a fourth title-menu button, DEBUG, opens the developers' unused debug menu. Prologue, New Game and Load work as in the standard patch. The eight modes are event check (plays any story scene), still pictures, character portraits, icons, battle gear, model gear, sound check and special moves. Back up your save before using it.
+* Open **DEBUG → Special Moves**. Left and Right step by one. Up and Down step by 16. Press **A** to preview and wait for the number to return. Press **Start** at the selector to go back. The numbers are hexadecimal, from 0001 to 00B4. Entries 0073 and 0074 are empty in the original and return without an animation.
 * **Saves:** the save layout is unchanged. A gear name saved by the Japanese game stays as Japanese letters.
 * **No credit was added in the game.** The staff credits are translated; nothing about this patch was added to them.
 
@@ -53,6 +54,7 @@
 
 **Changelog**
 
+* **v1.2** (2026-12-14) — **Debug Edition** — Fixed the freeze when pressing A in Special Moves. All 180 selections now return to the selector. **Both editions** — Fixed a separate crash during Luchao Yinqi (move 66, displayed as 0042). The English translation had redirected its graphics pointer to the wrong address. Codex made these fixes. Tested all 180 selections in sequence in Beetle, entered and exited all eight debug modes and reloaded a save. Move 66 also ran in ares and in a Standard tournament battle in Beetle with the move choice forced for testing. No physical console or full playthrough was tested for this update.
 * **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release, in two editions (Standard and Debug Edition).
 
@@ -100,23 +102,27 @@
 
    ![Startup warning on the original monochrome WonderSwan](images/09-monochrome-startup.png)
 
+10. Luchao Yinqi in a tournament battle (move selected using test inputs)
+
+   ![Luchao Yinqi in a tournament battle (move selected using test inputs)](images/10-luchao-yinqi.png)
+
 **How to patch**
 
 Apply a BPS file to your Japanese ROM in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. Japanese ROM **Gekitou! Crash Gear Turbo - Gear Champion League (Japan).wsc** (CRC32 `8A8B827C`), 4,194,304 bytes. Check your ROM's CRC32 first, then use the file for the edition you want:
 
-* Standard: `crash-gear-turbo-en-1.1.bps`
-* Debug Edition: `crash-gear-turbo-en-special-1.1.bps`
+* Standard: `crash-gear-turbo-en-1.2.bps`
+* Debug Edition: `crash-gear-turbo-en-special-1.2.bps`
 
-The result of the Standard patch should be CRC32 BCBE6A34, and the result of the Debug Edition patch should be CRC32 341A53F6. Each result is 4,194,304 bytes. The Standard edition is the one most people want. The Debug Edition is the same game plus the DEBUG button on the title menu; it is a developer tool, so back up your save first.
+The result of the Standard patch should be CRC32 07F3AC34, and the result of the Debug Edition patch should be CRC32 5D9C2EB3. Each result is 4,194,304 bytes. The Standard edition is the one most people want. The Debug Edition is the same game plus the DEBUG button on the title menu; it is a developer tool, so back up your save first.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patches only fit the dump named above; another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** `crash-gear-turbo-en-1.1.bps` (Standard) and `crash-gear-turbo-en-special-1.1.bps` (Debug Edition) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.1) (under Assets).
+**Download:** `crash-gear-turbo-en-1.2.bps` (Standard) and `crash-gear-turbo-en-special-1.2.bps` (Debug Edition) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.2) (under Assets).
 
 **Known issues**
 
 * The second gear-naming letter page is still katakana (my decision 41).
-* In the Debug Edition's special moves mode, pressing A freezes the game; the cartridge's own debug menu does the same. Press START to leave it safely, or turn the console off.
+* **Link play** — Choosing Battle almost simultaneously on both systems left one emulator on the VS screen during testing. Try confirming on one system first and waiting briefly before confirming on the other. This timing issue remains unverified on hardware.
 * A gear name saved by the Japanese game shows in Japanese letters.
 * A game over was never seen (see above).
 * It was not tested on real hardware.
