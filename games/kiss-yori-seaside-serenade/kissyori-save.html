@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Kiss Yori… Seaside Serenade · Save name converter</title>
+<style>
+*{box-sizing:border-box}body{background:#f4f7f5;color:#142e39;font:17px/1.55 system-ui,sans-serif;margin:0}main{width:min(92%,620px);margin:5vh auto}h1{font-size:clamp(30px,5vw,40px);line-height:1.15;letter-spacing:-.035em;margin:.2em 0}strong,small{color:#12635b}small{font-weight:700;letter-spacing:.05em}form{padding:24px;background:white;border:1px solid #cededb;border-radius:12px}label{display:block;font-weight:600}input,button,select{display:block;border:1px solid #a2b9bf;border-radius:6px;background:white;color:inherit;font:inherit;width:100%;padding:10px;margin:6px 0 18px}button{background:#12635b;color:white;cursor:pointer;border:none;font-weight:650;margin-bottom:0}button:disabled{opacity:.45;cursor:default}section{display:flex;gap:16px}section label{min-width:0;flex:1}output{display:block;margin-top:14px;font-size:16px}p:last-child{font-size:15px}
+</style>
+<main>
+<small>WONDERSWAN · KISS YORI… SEASIDE SERENADE</small>
+<h1>Convert a Japanese save name</h1>
+<p>Use a backup of your <strong>8 KiB cartridge save</strong>. The English patch draws Japanese name codes as Latin characters. Enter the name you want to see in English. This tool works offline and creates a separate file.</p>
+<form id="form">
+<label>Original save<input id="source" type="file" required></label>
+<label>Record to match<select id="record" disabled required></select></label>
+<section>
+<label>Family name<input id="family" required maxlength="5" pattern="[A-Za-z0-9]{1,5}" value="Hirai"></label>
+<label>Given name<input id="given" required maxlength="5" pattern="[A-Za-z0-9]{1,5}" value="Keita"></label>
+</section>
+Use 1–5 letters (A–Z, a–z) or digits per name. All records with the same original name will change together.
+<button disabled id="save">Download English save copy</button>
+<output id="status" role="status">Choose a raw save file. Emulator snapshots and ROMs are unsupported.</output>
+</form>
+<p>Close the emulator before importing. Keep the original somewhere safe. Use the new copy with the English game only. This changes name fields and checksums. It cannot repair damaged data or guarantee progress will transfer.</p>
+</main>
+<script>
+'use strict';
+const el = id => document.getElementById(id);
+const alphabet = "abcdepqrstz.-&!01234fghijuvwxy?/():56789klmno";
+const grid = alphabet.repeat(2) + alphabet.toUpperCase().repeat(2);
+function encode(text) {
+  if (!/^[A-Za-z0-9]{1,5}$/.test(text)) throw Error('Check the name fields.');
+  return [...text.padEnd(5)].map(ch => ch === ' ' ? 255 : grid.indexOf(ch));
+}
+function sum(data, start, profile) {
+  let total = 0;
+  if (profile) {
+    for (let i = start; i < start + 32; i++) total += data[i];
+    return total & 255;
+  }
+  for (let i = start; i < start + 768; i += 2) total += data[i] + 256 * data[i+1];
+  return total & 65535;
+}
+function parse(data) {
+  if (data.length !== 8192 || String.fromCharCode(...data.slice(4096,4112)) !== 'Kiss yori WS EDT')
+    throw Error('Expected an 8 KiB Kiss Yori cartridge save.');
+  const records = [];
+  const flags = data[0x1010];
+  for (let n = 0; n < 6; n++) {
+    if (!(flags & (1 << n))) continue;
+    const profile = n === 5;
+    const start = profile ? 0x1f20 : 0x1020 + n * 768;
+    const pos = start + (profile ? 6 : 0x1cc);
+    const check = profile ? 0x101c : 0x1012 + 2*n;
+    const stored = data[check] + (profile ? 0 : data[check+1] * 256);
+    if (sum(data,start,profile) !== stored) throw Error('Save checksum mismatch. Use an intact backup.');
+    const original = data.slice(pos,pos+10);
+    if (original.some(x => x >= 180 && x !== 255)) throw Error('Unrecognized name codes.');
+    const label = profile ? 'Profile' : n === 4 ? 'Auto' : 'Slot ' + (n+1);
+    records.push({label,start,pos,profile,check,key:original.join('-')});
+  }
+  if (!records.length) throw Error('No occupied records found.');
+  return records;
+}
+let original, records;
+const record = el('record'), statusText = el('status'), save = el('save');
+function matches() {return records.filter(r => r.key === records[Number(record.value)].key)}
+record.onchange = () => statusText.textContent = 'Records to update — ' + matches().map(r => r.label).join(', ');
+el('source').onchange = async function() {
+  save.disabled = record.disabled = true;
+  record.replaceChildren();
+  const file = this.files[0];
+  if (!file) return;
+  try {
+    if (file.size !== 8192) throw Error('Expected an 8 KiB cartridge save.');
+    const bytes = new Uint8Array(await file.arrayBuffer());
+    if (file !== this.files[0]) return;
+    records = parse(bytes);
+    original = bytes;
+    records.forEach((r,i) => record.add(new Option(r.label,i)));
+    save.disabled = record.disabled = false;
+    record.onchange();
+  } catch (error) { statusText.textContent = error.message; }
+};
+el('form').onsubmit = event => {
+  event.preventDefault();
+  if (save.disabled) return;
+  const data = original.slice();
+  const name = [...encode(el('family').value),...encode(el('given').value)];
+  for (const r of matches()) {
+    data.set(name,r.pos);
+    const checksum = sum(data,r.start,r.profile);
+    data[r.check] = checksum & 255;
+    if (!r.profile) data[r.check+1] = checksum >> 8;
+  }
+  parse(data);
+  const link = document.createElement('a');
+  link.href = URL.createObjectURL(new Blob([data],{type:'application/octet-stream'}));
+  link.download = 'Kiss-Yori-English.sav';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(link.href),30000);
+  statusText.textContent = 'Created a copy. Your original stays unchanged.';
+};
+</script>
+</html>

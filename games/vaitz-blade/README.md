@@ -1,4 +1,4 @@
-# Vaitz Blade (WonderSwan) - AI English translation patch v1.0
+# Vaitz Blade (WonderSwan) - AI English translation patch v1.1
 
 **Vaitz Blade** (ヴァイツブレイド) is a role-playing game from Bandai for the WonderSwan (1999). You play a young soldier of the Randor Empire (the hero's name is yours to enter) who is given a platoon of Vaitz, the beasts of the continent of Farland. You walk through castles, towns and the world map, fight turn-based battles, capture weakened Vaitz, and fuse them into new ones at the farm and the smithy, with an arena, an item shop, an auction and a Trade Center along the way. This patch translates all the text the game shows into English.
 
@@ -17,8 +17,8 @@
 
 **Two patches: Standard and Debug Edition**
 
-* **Standard** (`vaitz-blade-en-1.0`): the game as described above. This is the one to play.
-* **Debug Edition** (`vaitz-blade-en-debug-1.0`): the same translation, plus a way into the developers' menu that is still on the cartridge. **Hold Y2 + A + B together on the title screen** (Y2 is the right button of the Y pad) and the menu opens; LEFT and RIGHT choose among 22 entries, A starts one. Entries: MAP SELECT (a map, event, flag and position editor), TRADE CENTER, GAME START, SHOOTING (an aerial shooter mini-game), AUCTION, ITEM DEBUG (item viewer), several cutscene demos (BABEL TOWER, CLIFF, BABEL MAP, WAR), CHR LIST CHECK and ITEM LIST CHECK (data sheets), FACE TEST, END ROLL (the epilogue and credits), FILE SELECT, TITLE, CAB TEST (battle effects) and BATTLE DEBUG (formation setup and a test battle). It is a tool for the curious, not a way to play: **ENDING and ARENA crash** (they do in the Japanese game too), ITEM SHOP and INN draw garbage because they need a town loaded, and most entries have no way back to the menu, so you reset the console. The labels of MAP SELECT, ITEM LIST CHECK, CAB TEST and the BATTLE DEBUG menu are in English (short developer-style abbreviations, some of them guesses); **the labels of CHR LIST CHECK and of the sub-screens reached with A from CAB TEST and from "To Battle" stay unreadable** (English letters drawn over the Japanese letters' codes). Apart from this menu, the two patches are the same game. It was tested in an emulator only, and every entry was only tried briefly (about 25 seconds of emulated time each, with random button presses), not played through.
+* **Standard** (`vaitz-blade-en-1.1`): the game as described above. This is the one to play.
+* **Debug Edition** (`vaitz-blade-en-debug-1.1`): the same translation, plus a way into the developers' menu that is still on the cartridge. **Hold Y2 + A + B together on the title screen** (Y2 is the right button of the Y pad) and the menu opens; LEFT and RIGHT choose among 22 entries, A starts one. Entries: MAP SELECT (a map, event, flag and position editor), TRADE CENTER, GAME START, SHOOTING (an aerial shooter mini-game), AUCTION, ITEM DEBUG (item viewer), several cutscene demos (BABEL TOWER, CLIFF, BABEL MAP, WAR), CHR LIST CHECK and ITEM LIST CHECK (data sheets), FACE TEST, END ROLL (the epilogue and credits), FILE SELECT, TITLE, CAB TEST (battle effects) and BATTLE DEBUG (formation setup and a test battle). ENDING opens a gallery of the seven hero illustrations. Browse with Left and Right, then press A, B or Start to return. Use End Roll for the epilogue and credits. ARENA starts at the desk, where you can set up a match. Item Shop and Inn now start with a valid town. All 22 entries were tested briefly in the emulator. Some developer tools still require a reset to leave.
 
 **How it was made: AI translation, independent checks, human decisions**
 
@@ -48,6 +48,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Restored the Gradus vs. Zed battle in both editions. This was verified through developer access. Its normal story trigger is unknown. Debug also repairs Arena, the shops, the inn and nested test menus, translates 35 labels and adds an Ending Gallery. Tested on both hardware IDs in Beetle and through startup in ares. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first public release, in two patches (Standard and Debug Edition).
 
 **Sources consulted**
@@ -110,16 +111,32 @@ Debug Edition only (the original's developer screen, opened by the test route, o
 
    ![BATTLE DEBUG](images/12-battle-debug.png)
 
+13. Character data
+
+   ![Character data](images/13-character-data.png)
+
+14. Effect controls
+
+   ![Effect controls](images/14-effect-controls.png)
+
+15. Battle setup
+
+   ![Battle setup](images/15-battle-setup.png)
+
+16. Scripted battle
+
+   ![Scripted battle](images/16-scripted-battle.png)
+
 **How to patch**
 
 Apply the BPS file to the Japanese ROM **Vaitz Blade (Japan).ws** (4,194,304 bytes, CRC32 `8FC9E145`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes:
 
-* Standard: `vaitz-blade-en-1.0.bps`; the result should be CRC32 EEA440C8.
-* Debug Edition: `vaitz-blade-en-debug-1.0.bps`; the result should be CRC32 E4E38BF6 (also 4,194,304 bytes).
+* Standard: `vaitz-blade-en-1.1.bps`; the result should be CRC32 A166E9D1.
+* Debug Edition: `vaitz-blade-en-debug-1.1.bps`; the result should be CRC32 1A789D6E (also 4,194,304 bytes).
 
 It's a WonderSwan game (mono), so keep the .ws extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `8FC9E145`); another revision is refused or gives a wrong result.
 
-**Download:** `vaitz-blade-en-1.0.bps`, `vaitz-blade-en-debug-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.0).
+**Download:** `vaitz-blade-en-1.1.bps`, `vaitz-blade-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/vaitz-blade-v1.1).
 
 **Known issues**
 
@@ -133,14 +150,14 @@ It's a WonderSwan game (mono), so keep the .ws extension. You must provide your 
 * Japanese saves are not compatible with the patched ROM.
 * For link trading, both consoles need the patch (names cross the cable as raw character codes). The link battle itself is dormant in the retail game.
 * It was tested in an emulator only, not on a real WonderSwan.
-* Debug Edition: ENDING and ARENA crash, ITEM SHOP and INN show garbage, CHR LIST CHECK and two sub-screens have unreadable labels, and most entries cannot return to the menu (reset the console). The standard patch has none of this because it has no way into the menu.
+* Debug Edition retains incomplete developer tools, including placeholder enemy statistics. Keep a backup and expect to reset after using some entries.
 
 **Technical notes (for the curious)**
 
 * The game keeps 4,530 catalogued text units, mostly Shift-JIS, in several ROM segments, plus text built from tile maps and pictures. The patch repacks all 3,151 dialogue messages with relocation, replaces the text and the fonts, and adds a proportional Latin renderer and a speaker-label routine in unused ROM space; the ROM stays 4 MiB.
 * The dump is the footer version 01 ("Rev 1") ROM, Bandai, 1999-06-24, serial SWJ-BAN00C, mono WonderSwan, 256 Kbit SRAM save.
-* The cartridge holds a developer debug menu with 22 entries and no retail route to it. The standard patch leaves it alone and adds no way into it. The Debug Edition adds one 5-byte hook in the main loop (the last call of the frame loop, at `4000:4554`, now calls a 64-byte routine placed in unused ROM) that opens the menu when Y2, A and B are held on the title screen, English text for 84 labels of the developer screens, and nothing else; every other byte equals the standard patch's result (checked). The Debug Edition patch file is 403,149 bytes.
-* The patch was checked by applying it to the original ROM and comparing with the tested build byte for byte; applying it to a different ROM is refused (source CRC mismatch). The patch file is 401,634 bytes.
+* The developer menu has 22 entries and no known retail route. Debug retains the title shortcut at 4000:4554, repairs its launch paths and replaces three more label maps. The Standard edition has no shortcut.
+* The patch was checked by applying it to the original ROM and comparing with the tested build byte for byte; applying it to a different ROM is refused (source CRC mismatch). The patch file is 401,648 bytes.
 
 **A Note On My Justifications for AI Use**
 

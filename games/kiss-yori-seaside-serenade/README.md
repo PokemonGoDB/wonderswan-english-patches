@@ -1,4 +1,4 @@
-# Kiss Yori... Seaside Serenade (WonderSwan) - AI English translation patch v1.0
+# Kiss Yori... Seaside Serenade (WonderSwan) - AI English translation patch v1.1
 
 **Kiss Yori... Seaside Serenade** (KISSより... Seaside Serenade) is a summer dating adventure for the WonderSwan, made by KID under Bandai's licence (1999) from the Saturn original. You play a boy in a seaside town over about 42 summer days: you pick where to go on the town map, take evening shifts at the manager's shop, talk to the four heroines (Chihiro Asaoka, Chieri Sugita, Kanna Yamazaki and Miku Hayasaka), phone them, ask them out on dates and get one of the endings on August 31. It was released only in Japan. This patch translates all the text the game shows into English.
 
@@ -13,12 +13,12 @@
 * **Letters:** the Japanese game draws every character in a fixed 12-pixel cell, 18 to a line. The English uses a variable-width font in the same three-line, 216-pixel boxes (capitals and digits 10 pixels high like the game's own Latin letters, lowercase 7), so lines hold 35 to 44 letters.
 * **Kept on purpose (all answered by me):** the toned-down "lovers' leap" for the bystander's double-suicide shout, Chieri's fling / flan mix-up, the fan-service teasing at full strength, the fish puns kept literal, the parody names (Bokemon, Rapid, Una City and so on), the heart logo's より... as the original lettering, and "Hello, Manager" at the shop (the Japanese greeting is used in evening shifts too). The date bar and map clock are in capitals (MORNING, DAY, EVENING, MIDNIGHT) and the settings screen reads "Norm" because the pictures leave no room.
 * **Left in Japanese:** 104 developer-only messages (a debug viewer; no player ever reaches them).
-* **Saves:** the game saves as before. A save made on the Japanese ROM was not tested with the patch, and the Japanese name is kana, so start a new game.
+* **Importing a Japanese save** — [Download the offline name converter](https://github.com/PokemonGoDB/wonderswan-english-patches/raw/main/games/kiss-yori-seaside-serenade/kissyori-save.html) and open the saved HTML file in your browser. Choose a backup of an 8 KiB cartridge save, select a slot and enter up to five letters or digits per name. Matching names change together in the new copy. Use that copy with the English game. You do not need this tool for an existing English save.
 * **Stays as it was:** screens that look the same in the original and the patch are not in the image list.
 
 **One patch**
 
-* `kiss-yori-seaside-serenade-en-1.0`: the translation above, and nothing else. The game has a developer flag and byte viewer, but no retail route leads to it (see the technical notes), so there is no Debug Edition. SOUND TEST and ALBUM unlock after the game is cleared, as in the original.
+* `kiss-yori-seaside-serenade-en-1.1`: the translation above with the mapper fix. The game has a developer flag and byte viewer, but no retail route leads to it (see the technical notes), so there is no Debug Edition. SOUND TEST and ALBUM unlock after the game is cleared, as in the original.
 
 **How it was made: AI translation, independent checks, human decisions**
 
@@ -39,11 +39,12 @@
 * **The bad endings of Chieri, Kanna and Miku** by honest play (shown by a test poke), and **the other endings by play**: five were reached by setting the game's state, and the 8/31 ending was reached by play.
 * **The staff roll past 9,000 frames**, and 12 name-display messages that contain no text.
 * **A save written while a message was typing.**
-* **Saves from the Japanese version** were not tested.
+* **Japanese saves** were tested with one completed slot. Names can display incorrectly without conversion. Keep a backup, especially for later saves.
 * **The game was not played from start to finish by a person**, and not on real hardware (see the known issues).
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — Fixed a startup hang caused by bank mapping in the OswanPSP loader. Reproduced with its CPU and mapper code on a computer. A physical PSP and [e]mulator remain unverified. An optional offline tool converts names in Japanese cartridge saves. Tested on both hardware IDs in Beetle and through startup in ares. No physical console or full playthrough was tested for this update. Codex made this update.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -110,11 +111,11 @@
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **Kiss Yori... - Seaside Serenade (Japan).ws** (2,097,152 bytes, CRC32 `3B4C60C6`, SHA-1 `9EF89B6FE68C5A06D34344E8C783EC24114AD959`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The BPS is `kiss-yori-seaside-serenade-en-1.0.bps` (853,794 bytes). The result is **4,194,304 bytes** (the patch makes the ROM twice as big), and it should be CRC32 `4F253095` (SHA-1 `D71D51EF5815CA13C2821859141F62B542F4E6E9`).
+Apply the BPS file to the Japanese ROM **Kiss Yori... - Seaside Serenade (Japan).ws** (2,097,152 bytes, CRC32 `3B4C60C6`, SHA-1 `9EF89B6FE68C5A06D34344E8C783EC24114AD959`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The BPS is `kiss-yori-seaside-serenade-en-1.1.bps` (853,821 bytes). The result is **4,194,304 bytes** (the patch makes the ROM twice as big), and it should be CRC32 `854FED6A` (SHA-1 `7A07D412D86AE07C8B774A9277C5A033EF4109F5`).
 
 It's a monochrome WonderSwan game, so keep the .ws extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `3B4C60C6`); another revision is refused or gives a wrong result. No other revision is known. Emulators and cartridge mappers that take a 4 MiB image should work; see the known issues for hardware.
 
-**Download:** `kiss-yori-seaside-serenade-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.0).
+**Download:** `kiss-yori-seaside-serenade-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kiss-yori-seaside-serenade-v1.1).
 
 **Known issues**
 
@@ -129,7 +130,7 @@ It's a monochrome WonderSwan game, so keep the .ws extension. You must provide y
 * The messages are byte streams with a one-byte control set; the patch adds a redirect opcode (FD) that points a message at English text stored in the larger image, plus a variable-width Latin renderer and font (the 4 MiB image also corrects 39 voice-table bank bytes). The name entry, date bar and a few pictures are replaced by redrawn English ones.
 * There is a developer flag and byte viewer in script A835 of the game, but I found no button route that reaches it; it only shows with a RAM poke, so I did not make a Debug Edition. The 104 developer-only messages stay Japanese.
 * The SOUND TEST and ALBUM unlock with the "game cleared" flag (flag 0x179).
-* The BPS file is 853,794 bytes. Applying it to the original gives the tested build byte for byte (checked with the project's patcher).
+* The BPS file is 853,821 bytes. Applying it to the original gives the tested build byte for byte (checked with the project's patcher).
 
 **A Note On My Justifications for AI Use**
 
