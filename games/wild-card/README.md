@@ -22,9 +22,15 @@ The cartridge contains the developers' own test menu, which a player cannot reac
 
 **Other languages**
 
+**Simplified Chinese v1.2** (2026-12-14) — The bottom stroke of 否 is now visible on save and load confirmations. Regular saves carry over. Make a regular save before updating, since 1.2 cannot resume a game suspended in 1.1.
+
+修复了存档和读档确认画面中“否”字下方笔画被截断的问题。普通存档可继续使用。1.2 版无法恢复 1.1 版的中断存档，请在更新前先进行普通存档。
+
+The other ten language files are unchanged at v1.1. Codex tested this update in Beetle and checked startup in ares. No physical console test.
+
 The same translation is also available in eleven other languages. Claude made each one and checked it against the Japanese, and each had a separate fluency review. I can't read these languages myself, so the choices of wording in them are Claude's. Every language build went through the same drawing sweep as the English one: every dialogue and quiz unit the sweep reaches was drawn by the game, with no Japanese left, nothing past the right edge and no box with too many lines. Each was also put through the random-button walks, the 98 routes through the menus, stages and endings, the attract mode and the soak tests, with nothing wrong found, and its endings and staff roll were looked at on screen. The pictures with Japanese text are redrawn in each language. Normal saves move freely between all the languages, the English and the Japanese.
 
-Apply one of these to the same Japanese ROM, "Wild Card (Japan, WonderSwan Color)" (CRC32 D9401F0A). The files are on their own [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.1):
+Apply one of these to the same Japanese ROM, "Wild Card (Japan, WonderSwan Color)" (CRC32 D9401F0A). The files are on their own [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/wild-card-languages-v1.2):
 
 * Brazilian Portuguese (Português do Brasil) v1.1: `wild-card-pt-BR-1.1.bps`, the result should be CRC32 F4B10763.
 * Danish (Dansk) v1.1: `wild-card-da-1.1.bps`, the result should be CRC32 50F0DF01.
@@ -36,7 +42,13 @@ Apply one of these to the same Japanese ROM, "Wild Card (Japan, WonderSwan Color
 * Norwegian Bokmål (Norsk bokmål) v1.1: `wild-card-nb-1.1.bps`, the result should be CRC32 34DE192B.
 * Spanish (Español) v1.1: `wild-card-es-1.1.bps`, the result should be CRC32 FD0FDD0B.
 * Swedish (Svenska) v1.1: `wild-card-sv-1.1.bps`, the result should be CRC32 B7DDBADA.
-* Simplified Chinese (简体中文) v1.1: `wild-card-zh-Hans-1.1.bps`, the result should be CRC32 F331EFC0. This patched ROM is 4 MB, twice the original, to hold the Chinese font. It plays in emulators; check that your flash cart takes a 4 MB WonderSwan Color game.
+* Simplified Chinese (简体中文) v1.2: `wild-card-zh-Hans-1.2.bps`, the result should be CRC32 40D74EE1. This patched ROM is 4 MB, twice the original, to hold the Chinese font. It plays in emulators; check that your flash cart takes a 4 MB WonderSwan Color game.
+
+Japanese on the left and Simplified Chinese on the right.
+
+![Title](images/01-zh-title.png)
+
+![Save confirmation](images/02-zh-confirm.png)
 
 **How it was made: AI translation, independent checks, human decisions**
 
