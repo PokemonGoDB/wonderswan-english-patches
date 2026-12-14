@@ -1,4 +1,4 @@
-# XI Little (WonderSwan Color) - AI English translation patch v1.0
+# XI Little (WonderSwan Color) - AI English translation patch v1.1
 
 **XI Little** (XI[sai]リトル) is a 2001 dice puzzle for the WonderSwan Color from Sony Computer Entertainment and Bandai, released only in Japan. It is the handheld entry in the series sold in English as Devil Dice (PlayStation): a small devil walks on and rolls large dice, groups of matching dice sink and vanish, and adding to a sinking group makes a chain. The modes are Trial, Battle, Dance and Puzzle, and there is no story. Most of the game was already in English. This patch translates what was left: the whole in-game manual, the 1 or 2 player choice, the colour names, the battery warning, and the password keyboard.
 
@@ -71,6 +71,7 @@ For example, `にて9ぬ てみ9` is typed as `WT9X Th9`. I checked it on screen
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -113,13 +114,17 @@ For example, `にて9ぬ てみ9` is typed as `WT9X Th9`. I checked it on screen
 
    ![The password keyboard](images/08-password.png)
 
+9. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/09-monochrome-startup.png)
+
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **XI Little (Japan).wsc** (2,097,152 bytes, CRC32 `25E2BA75`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `xi-little-en-1.0.bps`; the result is 4,194,304 bytes and should be CRC32 C17A19ED.
+Apply the BPS file to the Japanese ROM **XI Little (Japan).wsc** (2,097,152 bytes, CRC32 `25E2BA75`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `xi-little-en-1.1.bps`; the result is 4,194,304 bytes and should be CRC32 D4B5AB3D.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `25E2BA75`); another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** `xi-little-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/xi-little-v1.0).
+**Download:** `xi-little-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/xi-little-v1.1).
 
 **Known issues**
 

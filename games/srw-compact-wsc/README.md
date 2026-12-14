@@ -1,4 +1,4 @@
-# Super Robot Taisen Compact for WonderSwan Color - AI English translation patch v1.2
+# Super Robot Taisen Compact for WonderSwan Color - AI English translation patch v1.3
 
 **Super Robot Taisen Compact for WonderSwan Color** (スーパーロボット大戦コンパクト for WonderSwan Color) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2001), the colour remake of the first Super Robot Taisen Compact. It is a crossover of mecha anime: Mazinger Z and Great Mazinger, Getter Robo, Brave Raideen, Daimos, Daitarn 3, Dancouga, several Gundam series (the One Year War, Zeta, ZZ, Char's Counterattack, F91, Wing Endless Waltz), Aura Battler Dunbine and Heavy Metal L-Gaim. You move units on a map, fight with battle animations and spoken quotes, and between stages use the intermission menus to upgrade units and pick the next map. This patch translates all the text the game shows into English.
 
@@ -59,6 +59,7 @@ So no screen of this game can show these messages, and they were not translated:
 
 **Changelog**
 
+* **v1.3** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.2. Testing covered startup only, without a physical console.
 * **v1.2** (2026-12-02): four labels that were wider than their space are fixed. In the skill slots of the pilot card and Pilot Stats, `Cyber-Newtype` is now `Cyber-NT` and `Fighter's Spirit` is `Fighter's Spir.` (they ran into the next skill); in the weapon list, `Afterimage Bazooka` is now `Afterimage Bzk.` (it ran over the first digit of the attack power; the battle screens keep the full name); on Pilot Stats 2/2 a stray mark between `Level` and the number is gone. Found from a player report; thank you. Saves keep working: the 1.1 and 1.2 builds differ only in text strings, one window layout row and the checksum (checked by comparing the two ROMs byte by byte; I did not load a 1.1 save into 1.2). Apply the 1.2 patch to the original Japanese ROM, not to an English ROM. The Debug edition has the same fixes.
 * **v1.1** (2026-11-28): fixes after a player report. In the unknown-enemy card the labels overlapped the `??` placeholders; they now clear them. Critical hits were checked: the CRITICAL banner was already English in 1.0 (seen with test builds that force the roll). Thanks to the player who sent screenshots. Saves keep working: the 1.0 and 1.1 builds differ only in pictures, window layout and the checksum (checked by comparing the two ROMs byte by byte; I did not load a 1.0 save into 1.1). Apply the 1.1 patch to the original Japanese ROM, not to an English ROM. It applies to both editions.
 * **v1.0**: first public release (2026-11-20).
@@ -147,6 +148,10 @@ Debug edition only (the original's developer screens, forced by RAM pokes, on th
 
    ![Weapon list with Afterimage Bzk., which 1.1 drew over the attack power; a test build puts this weapon in the first row of a saved list (new in 1.2)](images/18-label-fix.png)
 
+19. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/19-monochrome-startup.png)
+
 **Editions**
 
 Both patches go on the same Japanese ROM and give a 4,194,304-byte file; each is released on its own.
@@ -155,9 +160,9 @@ Both patches go on the same Japanese ROM and give a 4,194,304-byte file; each is
 
 | --- | --- | --- | --- |
 
-| Standard | `srw-compact-wsc-en-1.2.bps` | `15F7764C` | `bfc5e619ba9db59a48e0abc4a9f3bee84293c5f6` |
+| Standard | `srw-compact-wsc-en-1.3.bps` | `F0993D9A` | `763e1e2fb960d862b37e9639d90d22432abc9d4c` |
 
-| Debug | `srw-compact-wsc-en-debug-1.2.bps` | `436164BD` | `d3900af755948a60d743c19f7e2daf1cfa9c6a80` |
+| Debug | `srw-compact-wsc-en-debug-1.3.bps` | `1E4285F7` | `65bf8949a535ca3b5b4655c6043efea7af0338cd` |
 
 **Debug**
 
@@ -170,12 +175,12 @@ The cartridge has a third developer mode, a map debug screen. It is not offered:
 
 Apply one BPS file to the Japanese ROM **Super Robot Taisen Compact for WonderSwan Color (Japan).wsc** (4,194,304 bytes, CRC32 `16E0D929`, SHA-1 `bf212cecbbc51ee32ee2655a072f55e7bf70b9ec`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes:
 
-* Standard: `srw-compact-wsc-en-1.2.bps`; the result should be CRC32 15F7764C.
-* Debug edition: `srw-compact-wsc-en-debug-1.2.bps`; the result should be CRC32 436164BD (also 4,194,304 bytes).
+* Standard: `srw-compact-wsc-en-1.3.bps`; the result should be CRC32 F0993D9A.
+* Debug edition: `srw-compact-wsc-en-debug-1.3.bps`; the result should be CRC32 1E4285F7 (also 4,194,304 bytes).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `srw-compact-wsc-en-1.2.bps`, `srw-compact-wsc-en-debug-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.2).
+**Download:** `srw-compact-wsc-en-1.3.bps`, `srw-compact-wsc-en-debug-1.3.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-wsc-v1.3).
 
 **Known issues**
 
@@ -194,7 +199,7 @@ It's a WonderSwan Color game, so keep the .wsc extension. You must provide your 
 
 * The game keeps its text in message banks, battle quote banks, a name and weapon pool and a prologue block; the patch replaces the text and the fonts and adds code in unused ROM space; the ROM stays 4 MiB. The engine is the one Compact 3 uses, so the patch builds on that translation's tools.
 * The patch was checked by applying it to the original ROM and comparing with the tested build byte for byte.
-* The Debug edition (`srw-compact-wsc-en-debug-1.2.bps`, the cartridge's Battle Test and Viewer developer modes behind a title-menu entry) is a separate patch; it is not part of the standard patch.
+* The Debug edition (`srw-compact-wsc-en-debug-1.3.bps`, the cartridge's Battle Test and Viewer developer modes behind a title-menu entry) is a separate patch; it is not part of the standard patch.
 
 **A Note On My Justifications for AI Use**
 

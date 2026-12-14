@@ -1,4 +1,4 @@
-# Inuyasha: Fuuun Emaki (WonderSwan Color) - AI English translation patch v1.0
+# Inuyasha: Fuuun Emaki (WonderSwan Color) - AI English translation patch v1.1
 
 **Inuyasha: Fuuun Emaki** (犬夜叉 風雲絵巻) is a story-driven action-adventure for the WonderSwan Color, based on Rumiko Takahashi's Inuyasha (Bandai, 2002-07-27). You follow the story chapter by chapter over a map: portrait dialogue scenes, side-scrolling battles against demons, a skill board that grows between fights and save prompts. The title menu also offers a Versus mode and, after you have saved, 100 Fights. It was released only in Japan. This patch translates all the text the game shows into English.
 
@@ -16,8 +16,8 @@
 
 **Two patches: Standard and Debug Edition**
 
-* **Standard** (`inuyasha-fuuun-emaki-en-1.0`): the translation above, and nothing else. Play this one.
-* **Debug Edition** (`inuyasha-fuuun-emaki-en-debug-1.0`): the same translation, but the cartridge **starts in the developers' test menu that is still on it** instead of the title screen (one byte of the reset vector is changed, and the checksum). The menu is already in English in the original game ("WonderSwan Color Test Program", with a date stamp of 2002-06-24). It is not meant for a first playthrough, because the game does not start on the title screen. What it gives you:
+* **Standard** (`inuyasha-fuuun-emaki-en-1.1`): the translation above, and nothing else. Play this one.
+* **Debug Edition** (`inuyasha-fuuun-emaki-en-debug-1.1`): the same translation, but the cartridge **starts in the developers' test menu that is still on it** instead of the title screen on Color hardware. The menu is already in English in the original game ("WonderSwan Color Test Program", with a date stamp of 2002-06-24). It is not meant for a first playthrough, because the game does not start on the title screen. What it gives you:
   * **Graphic Test:** a viewer for the player sprites, the enemies and three effect sets.
   * **Sound Test.**
   * **Normal Game Start:** pick a field (smp00 to smp10 and msam), then the enemy (zako or boss, from a list of enemy names), then a team option, and the game starts there.
@@ -50,6 +50,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The Debug Edition now shows the same notice on monochrome systems where the screen used to stay black. It still opens the test menu on Color. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release (standard and Debug Edition).
 
 **Sources consulted**
@@ -114,17 +115,21 @@
 
    ![Staff roll (the English role, the Japanese names kept)](images/13-staff-roll.png)
 
+14. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/14-monochrome-startup.png)
+
 
 **How to patch**
 
 Apply the BPS file to the Japanese ROM **Inuyasha - Fuuun Emaki (Japan).wsc** (4,194,304 bytes, CRC32 `3FF5791F`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes:
 
-* Standard: `inuyasha-fuuun-emaki-en-1.0.bps`; the result should be CRC32 739FF4F7.
-* Debug Edition: `inuyasha-fuuun-emaki-en-debug-1.0.bps`; the result should be CRC32 95E14D90.
+* Standard: `inuyasha-fuuun-emaki-en-1.1.bps`; the result should be CRC32 91A130CC.
+* Debug Edition: `inuyasha-fuuun-emaki-en-debug-1.1.bps`; the result should be CRC32 45C31F77.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `3FF5791F`); another revision is refused or gives a wrong result.
 
-**Download:** `inuyasha-fuuun-emaki-en-1.0.bps`, `inuyasha-fuuun-emaki-en-debug-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.0).
+**Download:** `inuyasha-fuuun-emaki-en-1.1.bps`, `inuyasha-fuuun-emaki-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-fuuun-emaki-v1.1).
 
 **Known issues**
 
@@ -138,8 +143,8 @@ It's a WonderSwan Color game, so keep the .wsc extension. You must provide your 
 **Technical notes (for the curious)**
 
 * The text is stored as 16-bit character words in message streams (22 groups, 3,484 messages) addressed from a master table at ROM 0x300490. The patch repacks all groups into new banks and installs a small variable-width letter routine and a Latin font in ROM 0x3E0000-0x3EFFFF, hooked into the game's own text printer at 4000:4923.
-* The cartridge has an unused developer test menu. It is reached by changing the reset vector's segment byte at ROM 0x3FFFF3 from FE to F0, which is all the Debug Edition does (plus the checksum). Nothing in the game jumps there in normal play (I did not search every code path, so that is the observation, not a proof).
-* The BPS files are 478,970 bytes (standard) and 478,973 bytes (Debug Edition). Applying each to the original gives the tested build byte for byte (checked with the project's patcher), and the ROM stays 4 MiB with a corrected checksum.
+* The cartridge has an unused developer test menu. The Debug Edition checks the hardware before entering the test menu on Color. Nothing in the game jumps there in normal play (I did not search every code path, so that is the observation, not a proof).
+* The BPS files are 480,002 bytes (standard) and 480,028 bytes (Debug Edition). Applying each to the original gives the tested build byte for byte (checked with the project's patcher), and the ROM stays 4 MiB with a corrected checksum.
 
 **A Note On My Justifications for AI Use**
 

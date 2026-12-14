@@ -1,4 +1,4 @@
-# One Piece: Grand Battle Swan Colosseum (WonderSwan Color) - AI English translation patch v1.3
+# One Piece: Grand Battle Swan Colosseum (WonderSwan Color) - AI English translation patch v1.4
 
 **From TV Animation One Piece: Grand Battle Swan Colosseum** is Bandai and Dimps' 2002 fighting game for the WonderSwan Color, released only in Japan. It covers the story up to the Alabasta saga: Twin Capes, Whisky Peak, Little Garden, Drum Island, then Alabasta. In Event Battle each of the 13 fighters takes on seven opponents across seven stages, with a short exchange before every fight. Most of them replay a moment from the series, and a few are "what if" match-ups that never happened in canon. Along the way there's a Kung-fu Dugong bonus round, a final showdown with Crocodile in the underground temple, and 60 wanted posters to collect, each with its own effect.
 
@@ -25,6 +25,7 @@ Names follow what most fans use online (the One Piece Wiki), not any one publish
 
 **Changelog**
 
+* **v1.4** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.3. Testing covered startup only, without a physical console.
 * **v1.3**: names checked one by one against what fans use. Fixes Carue to Karoo (in the text and on the poster), Coby to Koby (the poster keeps its original KOBY), Ben to Benn Beckman, and four move names (Bombardier Arabesque, Atomic Spar, Flame Fence, Cloven Rose).
 * **v1.2**: first public release. Compared with the earlier private builds, it adds Mihawk's poster heading in English, the official names on nine posters (both found by the final pass), and a better line break in one dialogue line.
 
@@ -160,13 +161,17 @@ Names follow what most fans use online (the One Piece Wiki), not any one publish
 
    ![Event Battle: Chopper guards Drum Castle](images/31-chopper-castle.png)
 
+32. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/32-monochrome-startup.png)
+
 **How to patch**
 
-Apply the BPS to the Japanese ROM "From TV Animation One Piece - Grand Battle Swan Colosseum (Japan)" (CRC32 F8A1DD2B) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 F3DB0917. The ROM keeps its size (8 MB), so it runs anywhere the original does. Keep the .wsc extension.
+Apply the BPS to the Japanese ROM "From TV Animation One Piece - Grand Battle Swan Colosseum (Japan)" (CRC32 F8A1DD2B) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 7CEC3C7F. The ROM keeps its size (8 MB), so it runs anywhere the original does. Keep the .wsc extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `grand-battle-en-1.3.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.3).
+**Download:** `grand-battle-en-1.4.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/grand-battle-v1.4).
 
 **Known issues**
 

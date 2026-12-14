@@ -1,4 +1,4 @@
-# Kidou Senshi Gundam SEED (WonderSwan Color) - AI English translation patch v1.0
+# Kidou Senshi Gundam SEED (WonderSwan Color) - AI English translation patch v1.1
 
 **Mobile Suit Gundam SEED** (機動戦士ガンダムSEED, *Kidou Senshi Gundam SEED*) is a 2D lock-on shooter for the WonderSwan Color, published by Bandai in 2003. It is a tie-in to the TV anime *Mobile Suit Gundam SEED*: you fly Kira Yamato's Strike Gundam through eight stages, lining a cursor up on the enemy and pressing a button to lock on, and the story is told in typed dialogue boxes with character portraits. The game also has a bonus game mode. It was released only in Japan. This patch translates the whole story and the staff roll and redraws the title logo; the menus and the HUD were already in English in the original.
 
@@ -45,6 +45,7 @@ The three earlier Gundam games have their own pages: [Vol. 1: Side 7](../gundam-
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -102,13 +103,17 @@ The three earlier Gundam games have their own pages: [Vol. 1: Side 7](../gundam-
 
    ![The EXTRA GAME screen (already English)](images/12-bonus-game.png)
 
+13. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/13-monochrome-startup.png)
+
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **Kidou Senshi Gundam Seed (Japan).wsc** (4,194,304 bytes, CRC32 `BCE15137`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `gundam-seed-en-1.0.bps`; the result is 4,194,304 bytes and should be CRC32 3A971AA6.
+Apply the BPS file to the Japanese ROM **Kidou Senshi Gundam Seed (Japan).wsc** (4,194,304 bytes, CRC32 `BCE15137`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The file to use is `gundam-seed-en-1.1.bps`; the result is 4,194,304 bytes and should be CRC32 53E2A397.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `BCE15137`); another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** `gundam-seed-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.0).
+**Download:** `gundam-seed-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-seed-v1.1).
 
 **Known issues**
 

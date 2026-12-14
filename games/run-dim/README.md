@@ -1,4 +1,4 @@
-# RUN=DIM - Return to Earth (WonderSwan Color) - AI English translation patch v1.0
+# RUN=DIM - Return to Earth (WonderSwan Color) - AI English translation patch v1.1
 
 **RUN=DIM - Return to Earth** (ランディム) is a horizontal mecha shooter from Digital Dream for the WonderSwan Color (2002, licensed by Bandai). You pilot the new mecha RUN=DIM for Green Frontier, an environmental group, through six stages against an enemy organisation that dumps nuclear waste, and between stages the story is told in pages of text over background pictures, with two young pilots, Kazuto and Kanna, and their commander. This patch translates all the text the game shows into English.
 
@@ -40,6 +40,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -96,15 +97,19 @@
 
    ![Ranking screen (already English in the original, unchanged)](images/11-ranking.png)
 
+12. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/12-monochrome-startup.png)
+
 **How to patch**
 
 Apply the BPS file to the Japanese ROM **RUN=DIM - Return to Earth (Japan).wsc** (2,097,152 bytes, CRC32 `15C4552E`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes (4 MiB, twice the original, because the English text and letters need new space):
 
-* Standard: `run-dim-en-1.0.bps`; the result should be CRC32 29BFFB91.
+* Standard: `run-dim-en-1.1.bps`; the result should be CRC32 C9C718EE.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `run-dim-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/run-dim-v1.0).
+**Download:** `run-dim-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/run-dim-v1.1).
 
 **Known issues**
 
@@ -125,7 +130,7 @@ It's a WonderSwan Color game, so keep the .wsc extension. You must provide your 
 * The patch expands the ROM to 4 MiB and puts the English text in a new bank, read through the game's window by two patched text routines. The dialogue page tables were rebuilt so a page can have as many lines as the English needs, and one key press less is needed on long pages.
 * The ending code was changed to draw five lines on page 2 (the line count went from 11 to 12 and a new line table was added in space freed by the Japanese text).
 * The title logo change touches 201 picture tiles; the six stage cards are re-encoded in all 8 zoom and rotate frames.
-* The BPS file is 153,723 bytes. Applying it to the original gives the tested build byte for byte. The game has no debug menu (I searched for one).
+* The BPS file is 154,937 bytes. Applying it to the original gives the tested build byte for byte. The game has no debug menu (I searched for one).
 
 **A Note On My Justifications for AI Use**
 

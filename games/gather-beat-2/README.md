@@ -1,4 +1,4 @@
-# SD Gundam G Generation: Gather Beat 2 (WonderSwan Color) - AI English translation patch v1.5 (Extras page: stat boosts by Gigan, Stage Select)
+# SD Gundam G Generation: Gather Beat 2 (WonderSwan Color) - AI English translation patch v1.6 (Extras page: stat boosts by Gigan, Stage Select)
 
 **SD Gundam G Generation: Gather Beat 2** (SDガンダム Gジェネレーション ギャザービート2) is Bandai's 2001 G Generation strategy game for the WonderSwan Color, released only in Japan. You command a mixed force of mobile suits and ships from across the Gundam series on grid maps, replaying battles from Mobile Suit Gundam, The 08th MS Team, 0083, Zeta, ZZ, Char's Counterattack, Victory, G Gundam, Gundam Wing, Gundam X, Turn A and more. Pilots fire ID commands (special abilities with their own speech), between stages you manage the Backstage (buying, developing and modifying units, assigning pilots), and the game adds an encyclopedia of characters and mobile suits, adventure scenes, two endings and unit trading over the link cable. This patch translates it into English. (The first Gather Beat has its own patch and release.)
 
@@ -45,6 +45,7 @@ Link-cable Unit Trade works between a game with the switches on and one without 
 
 **Changelog**
 
+* **v1.6** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The copyright line on that screen is also in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.5. Testing covered startup only, without a physical console.
 * **v1.5**: fixes the game hanging on a black screen when the story advances to Stage EX-6, "Ple and Axis": its title card was missing, in every version until now. The two downloadable scenarios in the WonderGate shop ("Char's Counteratk.", "Soldiers Again") and the "All Clear" label on the save screen are now in English; they showed as garbled characters. Thanks to the players who reported these. The 8 MB edition is v1.5 too. Saves from earlier versions and from the Japanese version work.
 * **v1.4**: one patch with an Extras page on the title's Options row: Gigan's three stat hacks and the stage select as switches, all off by default (with every switch off the game is the same as v1.3). The patched ROM is now 16 MB. SETTINGS on that row is drawn slightly narrower to make room for EXTRAS. The separate Stage Select patch is retired. Saves from v1.3 and from the Japanese version work.
 * **v1.3**: fixes a freeze in battle: every battle in which an attack missed stopped after the MISS! word (thanks to the player who reported it, issue #1). The other battle words (CRITICAL!, I-FIELD ...) now end exactly as in the original too. Nothing else changed; saves from v1.2 work.
@@ -168,18 +169,22 @@ Link-cable Unit Trade works between a game with the switches on and one without 
 
    ![The Extras page (16 MB version only: all switches off on the left, on on the right)](images/27-gb2-extras-page.png)
 
+28. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/28-monochrome-startup.png)
+
 **How to patch**
 
 Apply one of the BPS files to the Japanese ROM "SD Gundam G Generation - Gather Beat 2 (Japan)" (CRC32 4D21A347) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS:
 
-* Standard: `gather-beat-gb2-en-1.5.bps`, the result should be CRC32 8D10DA9C.
-* 8 MB edition (no Extras page): `gather-beat-gb2-en-8mb-1.5.bps`, the result should be CRC32 EE0BE6ED.
+* Standard: `gather-beat-gb2-en-1.6.bps`, the result should be CRC32 440AFFC9.
+* 8 MB edition (no Extras page): `gather-beat-gb2-en-8mb-1.6.bps`, the result should be CRC32 76227B01.
 
 Keep the .wsc extension. With the standard patch the ROM is 16 MB (the original is 8 MB): the game's stat tables are switched by mapping a second copy of part of the game, one per combination of switches. The WonderSwan supports 16 MB cartridges, but it has so far been tested only in our emulator, not on a console, a flash cartridge or other emulators. If it does not start on your setup, use the 8 MB edition, which is the same translation without the Extras page, and please tell me. Saves from the Japanese version and from earlier versions work.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `gather-beat-gb2-en-1.5.bps`, `gather-beat-gb2-en-8mb-1.5.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.5).
+**Download:** `gather-beat-gb2-en-1.6.bps`, `gather-beat-gb2-en-8mb-1.6.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gather-beat-2-v1.6).
 
 **Known issues**
 

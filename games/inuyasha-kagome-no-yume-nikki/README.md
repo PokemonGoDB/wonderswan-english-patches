@@ -1,4 +1,4 @@
-# Inuyasha: Kagome no Yume Nikki (WonderSwan Color) - AI English translation patch v1.0
+# Inuyasha: Kagome no Yume Nikki (WonderSwan Color) - AI English translation patch v1.1
 
 **Inuyasha: Kagome no Yume Nikki** (犬夜叉 かごめの夢日記, "Kagome's Dream Diary") is a raising game for the WonderSwan Color, based on Rumiko Takahashi's Inuyasha (Bandai, 2002). Kagome looks after Inuyasha in a dream: the game runs over 15 days of 6 time slots each, you choose where to go on a map, meet visitors and villagers, give Inuyasha things, and read the results in a dream diary and a status card. A Memory Box (思い出箱) on the title menu keeps a "Daily Life Guide" of what you have seen. It was released only in Japan. This patch translates all the text the game shows into English and lets you type your name with Latin letters.
 
@@ -45,6 +45,7 @@ There is **no Debug Edition** for this game. The ROM holds a developer list (eve
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -112,16 +113,20 @@ There is **no Debug Edition** for this game. The ROM holds a developer list (eve
 
    ![Mini-game introduction: "VS. KOZUE / Which One's Real?" and the instructions](images/14-minigame-intro.png)
 
+15. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/15-monochrome-startup.png)
+
 
 **How to patch**
 
 Apply the BPS file to the Japanese ROM **Inuyasha - Kagome no Yume Nikki (Japan).wsc** (4,194,304 bytes, CRC32 `44453234`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is **8,388,608 bytes (8 MiB)**:
 
-* `inuyasha-kagome-no-yume-nikki-en-1.0.bps`; the result should be CRC32 82518E21.
+* `inuyasha-kagome-no-yume-nikki-en-1.1.bps`; the result should be CRC32 7E065424.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You need an emulator or flash cartridge that accepts an 8 MiB WonderSwan Color image. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `44453234`); another revision is refused or gives a wrong result.
 
-**Download:** `inuyasha-kagome-no-yume-nikki-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-yume-nikki-v1.0).
+**Download:** `inuyasha-kagome-no-yume-nikki-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/inuyasha-kagome-no-yume-nikki-v1.1).
 
 **Known issues**
 
@@ -135,7 +140,7 @@ It's a WonderSwan Color game, so keep the .wsc extension. You need an emulator o
 
 **Technical notes (for the curious)**
 
-* The BPS file is 1,601,334 bytes. Applying it to the original gives the tested build (iyy15) byte for byte (checked with the project's patcher); the result is 8,388,608 bytes, with the footer's size byte set to 8 MiB.
+* The BPS file is 1,603,037 bytes. Applying it to the original gives the tested build (iyy15) byte for byte (checked with the project's patcher); the result is 8,388,608 bytes, with the footer's size byte set to 8 MiB.
 * The new half of the image holds the English text, a variable-width letter routine and the Latin font; the original 4 MiB is kept as the second half. The game's own message tables and drawing code read the new text.
 * The name-entry grid is text drawn by code, not a picture; the project's notes on it are in `games/inuyasha-kagome-no-yume-nikki/notes/name-entry-latin.md`.
 

@@ -1,4 +1,4 @@
-# Raku Jongg (WonderSwan Color) - AI English translation patch v1.0
+# Raku Jongg (WonderSwan Color) - AI English translation patch v1.1
 
 **Raku Jongg** (落雀) is a falling-block puzzle played with mahjong tiles, from Enterbrain for the WonderSwan Color (Bandai, 2001). Tiles fall into a well, and you line up three or more of a kind, build sets and finish mahjong hands to score. In Story mode the broke Eggo enters a mahjong tournament for a 10 million yen prize, to buy his girlfriend Juliet a wedding dress, and beats five strange opponents across five acts. The game also has a rank test (Dan), a time attack, a versus mode for two consoles, a classroom that teaches the rules, and a national score ranking over Bandai's Mobile WonderGate. This patch translates all the text the game shows into English.
 
@@ -39,6 +39,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -99,15 +100,19 @@
 
    ![WonderGate result: 'Story Mode rank: 3 pl. Congrats!' and the Rank Test and Time Attack lines](images/12-wondergate-ranking.png)
 
+13. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/13-monochrome-startup.png)
+
 **How to patch**
 
 Apply the BPS file to the Japanese ROM **Raku Jongg (Japan).wsc** (1,048,576 bytes, CRC32 `FE4FF701`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS.
 
-* Standard: `raku-jongg-en-1.0.bps`; the result should be CRC32 4C72E4EF (1,048,576 bytes).
+* Standard: `raku-jongg-en-1.1.bps`; the result should be CRC32 30EAE632 (1,048,576 bytes).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `FE4FF701`); another revision is refused or gives a wrong result.
 
-**Download:** `raku-jongg-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/raku-jongg-v1.0).
+**Download:** `raku-jongg-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/raku-jongg-v1.1).
 
 **Known issues**
 
@@ -126,7 +131,7 @@ It's a WonderSwan Color game, so keep the .wsc extension. You must provide your 
 * The game keeps 154 messages in 22 count-plus-pointer tables, written in one game-specific glyph code set (digits, small kana, hiragana, katakana, about 70 kanji and pre-drawn speaker names) with opcodes for print, wait, clear and newline, and two uncompressed 4-bit fonts: 8x8 for the classroom and 16x16 for story and menus. The text is not Shift-JIS.
 * The patch hooks the two font routines (`5000:E7D4` and `4000:E52B`) to draw Latin letters proportionally, repacks the messages in free ROM, redraws the picture text in place (title buttons, grid, banners, plates and the keypad), and rewrites the default name. The ROM stays 1 MiB.
 * The game has no debug menu or stage select (I searched for one).
-* The BPS file is 112,172 bytes. Applying it to the original gives the tested build byte for byte (checked). The patch is for this one dump only.
+* The BPS file is 113,381 bytes. Applying it to the original gives the tested build byte for byte (checked). The patch is for this one dump only.
 
 **A Note On My Justifications for AI Use**
 

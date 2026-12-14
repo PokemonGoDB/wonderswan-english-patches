@@ -1,4 +1,4 @@
-# Rhyme Rider Kerorican (WonderSwan Color) - AI English translation patch v1.0
+# Rhyme Rider Kerorican (WonderSwan Color) - AI English translation patch v1.1
 
 **Rhyme Rider Kerorican** (ライムライダー ケロリカン) is a rhythm action game for the WonderSwan Color, made by NanaOn-Sha and published by Bandai in 2000. It was released only in Japan. You play Kerorican, a frog girl who skates down a sloping course and beats the Bad Groove Army by pressing the buttons in time with the music, turning their Bad Groove into Good Groove. There are four stages (the fourth stays hidden until you have cleared the first three), a speech-bubble intro and clear scene for each stage, a high-score table, and two endings that follow a staff roll. I could not find a released English patch of it.
 
@@ -53,6 +53,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -114,6 +115,10 @@
 
    ![Ending](images/13-ending.png)
 
+14. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/14-monochrome-startup.png)
+
 
 **A hidden trick**
 
@@ -121,11 +126,11 @@ There is no developer menu in this game (I searched the code and every scene), b
 
 **How to patch**
 
-Apply the BPS file to your dump of the Japanese ROM **Rhyme Rider Kerorican (Japan).wsc** (4,194,304 bytes, CRC32 `60706555`), in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes with CRC32 `87CAC977`.
+Apply the BPS file to your dump of the Japanese ROM **Rhyme Rider Kerorican (Japan).wsc** (4,194,304 bytes, CRC32 `60706555`), in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes with CRC32 `7ABAAA2B`.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. Another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** `rhyme-rider-kerorican-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.0)
+**Download:** `rhyme-rider-kerorican-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/rhyme-rider-kerorican-v1.1)
 
 **Known issues**
 

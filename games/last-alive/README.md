@@ -1,4 +1,4 @@
-# Last Alive (WonderSwan Color) - AI English translation patch v1.0
+# Last Alive (WonderSwan Color) - AI English translation patch v1.1
 
 **Last Alive** (ラスト アライブ) is a horror adventure in the form of a photo novel for the WonderSwan Color, published by Bandai on 26 July 2001 and played with the console held upright. Japanese tourists on the luxury liner Blue Silence are caught in a typhoon and a seajacking by island separatists. You read the story page by page, choose at the branch points and either survive or die. There are two scenarios, Yosuke's (a job-hunting graduate) and Hikaru's (a high-school girl on a school trip), and the story is told with photographs of the cast. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering.
 
@@ -26,12 +26,13 @@
 
 * **No human playtest.** The game was checked by scripted routes, an automatic reader and forced states, on an emulator only. It has not been played from start to finish by a person, and not on real hardware or a flash cartridge. The 8 MiB image with this cartridge's save type has not been tried on hardware.
 * **Saves:** bookmarks and clear data are kept in the cartridge EEPROM in the same layout as the Japanese version, so they are expected to carry over, but I checked them only inside one emulator run, not across restarts. A bookmark made in the Japanese version stores a text position that may not line up with the English text, so start the English version fresh.
-* **Title rows Continue, Another Story and Bonus** (they appear only after the game sets flags I could not set by playing), the extras mode and its menu, and the warning for a monochrome WonderSwan were not seen.
+* **Title rows Continue, Another Story and Bonus** (they appear only after the game sets flags I could not set by playing), and the extras mode and its menu were not seen.
 * **Endings:** the two scenarios read to the staff credits cover six endings. The endings of the 14 other scenario slots were not seen, and neither was the page after No on the clear-data prompt that says the data was not reflected.
 * **The story pages that carry five of the redrawn pictures** (the handwritten note, the newspaper, the deck plans, the magazine cover and the door plate) were not reached by normal play; the pictures themselves were seen on screen through a test copy. The speed and hint submenus were seen only inline on the in-game menu.
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The English startup warning on the original monochrome WonderSwan now displays in full. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -77,16 +78,20 @@
 
    ![Prompt: All data will be erased. Is that all right? Yes / No](images/09-erase-prompt.png)
 
+10. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/10-monochrome-startup.png)
+
 
 **How to patch**
 
 Apply the BPS file to the Japanese ROM **Last Alive (Japan).wsc** (4,194,304 bytes, CRC32 `DA4479BF`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 8,388,608 bytes (8 MiB, larger than the original):
 
-* `last-alive-en-1.0.bps`; the result should be CRC32 B52EAA1A.
+* `last-alive-en-1.1.bps`; the result should be CRC32 159B3B71.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `DA4479BF`); another revision is refused or gives a wrong result.
 
-**Download:** `last-alive-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-alive-v1.0).
+**Download:** `last-alive-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/last-alive-v1.1).
 
 **Known issues**
 

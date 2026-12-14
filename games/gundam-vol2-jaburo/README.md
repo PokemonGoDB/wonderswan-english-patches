@@ -1,4 +1,4 @@
-# Kidou Senshi Gundam Vol. 2: Jaburo (WonderSwan Color) - AI English translation patch v1.1
+# Kidou Senshi Gundam Vol. 2: Jaburo (WonderSwan Color) - AI English translation patch v1.2
 
 **Kidou Senshi Gundam Vol. 2: Jaburo** (機動戦士ガンダム Vol.2 〜JABURO〜, "Mobile Suit Gundam Vol. 2: Jaburo") is Bandai's 2001 game for the WonderSwan Color, released only in Japan, and the second of three cartridges that retell the 1979 anime *Mobile Suit Gundam*. It covers episodes 13-30: Amuro's reunion with his mother, Ramba Ral and the Black Tri-Stars, the battle of Odessa and the attack on the Federation's headquarters at Jaburo. Each episode is told in story scenes, with mobile-suit battles in between; a new game can carry over Amuro's skill from Vol. 1.
 
@@ -30,6 +30,7 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
 **Changelog**
 
+* **v1.2** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. Fixed the delay routine so the warning can blink without corrupting the display. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.1. Testing covered startup only, without a physical console.
 * **v1.1**: the title logo in English; the staff roll and every character's game-over lines checked on screen.
 * **v1.0**: first release.
 
@@ -161,13 +162,17 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
    ![Battle radar screen with enemy contact](images/29-battle-radar-hud.png)
 
+31. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/30-monochrome-startup.png)
+
 **How to patch**
 
-Apply `gundam-vol2-jaburo-en-1.1.bps` to the Japanese ROM "Kidou Senshi Gundam Vol. 2 - Jaburo (Japan)" (CRC32 39A1391A) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is a 8 MB ROM with CRC32 43BD6D16 (SHA-1 f38c28a858ff27826be3f4df8d8b32012609c3b8).
+Apply `gundam-vol2-jaburo-en-1.2.bps` to the Japanese ROM "Kidou Senshi Gundam Vol. 2 - Jaburo (Japan)" (CRC32 39A1391A) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is a 8 MB ROM with CRC32 4B4949D0 (SHA-1 826fc99841a0a19d44330c890831916628b84346).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `gundam-vol2-jaburo-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.1).
+**Download:** `gundam-vol2-jaburo-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.2).
 
 **Known issues**
 

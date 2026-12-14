@@ -1,4 +1,4 @@
-# Gekitou! Crash Gear Turbo - Gear Champion League (WonderSwan Color) - AI English translation patch v1.0
+# Gekitou! Crash Gear Turbo - Gear Champion League (WonderSwan Color) - AI English translation patch v1.1
 
 **Gekitou! Crash Gear Turbo - Gear Champion League** (激闘!クラッシュギアTURBO ギアチャンピオンリーグ) is a WonderSwan Color game from Wiz, licensed by Bandai, released in August 2002 only in Japan. It is based on the anime Gekitou! Crush Gear Turbo (2001-03), in which kids build and race customised fighting gears. You run a gear team through a monthly cycle: you check the schedule, train, customise your gear, buy parts, and enter tournaments (G3, G2, G1 and the World Cup), with story scenes between the matches. The battles are shown with live commentary, and you call special moves from a command strip. There are also link battles, extra and dream battles, and a trophy room. This patch translates the whole game into English.
 
@@ -53,6 +53,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release, in two editions (Standard and Debug Edition).
 
 **Sources consulted**
@@ -95,18 +96,22 @@
 
    ![The Customize screen with the part stats: Normal Chassis, Durability 250, and the six part slots.](images/08-customize-part-stats.png)
 
+9. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/09-monochrome-startup.png)
+
 **How to patch**
 
 Apply a BPS file to your Japanese ROM in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. Japanese ROM **Gekitou! Crash Gear Turbo - Gear Champion League (Japan).wsc** (CRC32 `8A8B827C`), 4,194,304 bytes. Check your ROM's CRC32 first, then use the file for the edition you want:
 
-* Standard: `crash-gear-turbo-en-1.0.bps`
-* Debug Edition: `crash-gear-turbo-en-special-1.0.bps`
+* Standard: `crash-gear-turbo-en-1.1.bps`
+* Debug Edition: `crash-gear-turbo-en-special-1.1.bps`
 
-The result of the Standard patch should be CRC32 A55C4E7A, and the result of the Debug Edition patch should be CRC32 C31CC3D3. Each result is 4,194,304 bytes. The Standard edition is the one most people want. The Debug Edition is the same game plus the DEBUG button on the title menu; it is a developer tool, so back up your save first.
+The result of the Standard patch should be CRC32 BCBE6A34, and the result of the Debug Edition patch should be CRC32 341A53F6. Each result is 4,194,304 bytes. The Standard edition is the one most people want. The Debug Edition is the same game plus the DEBUG button on the title menu; it is a developer tool, so back up your save first.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patches only fit the dump named above; another revision is refused or gives a wrong result. I could not test the result on real hardware or flash cartridges.
 
-**Download:** `crash-gear-turbo-en-1.0.bps` (Standard) and `crash-gear-turbo-en-special-1.0.bps` (Debug Edition) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.0) (under Assets).
+**Download:** `crash-gear-turbo-en-1.1.bps` (Standard) and `crash-gear-turbo-en-special-1.1.bps` (Debug Edition) on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/crash-gear-turbo-v1.1) (under Assets).
 
 **Known issues**
 

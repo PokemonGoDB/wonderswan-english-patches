@@ -1,4 +1,4 @@
-# Super Robot Taisen Compact 3 (WonderSwan Color) - AI English translation patch v1.2
+# Super Robot Taisen Compact 3 (WonderSwan Color) - AI English translation patch v1.3
 
 **Super Robot Taisen Compact 3** (スーパーロボット大戦コンパクト3) is a turn-based strategy RPG from Banpresto for the WonderSwan Color (2003). It is a crossover of mecha anime: the Mazinger series, Getter Robo, Combattler V, Mechander Robo, several Gundam series, Aura Battler Dunbine, The Vision of Escaflowne, Betterman and Acrobunch, plus an original side of enemies called the Shura. You move units on a map, fight with battle animations and spoken quotes, and between scenarios use the intermission menus to upgrade units and spend the Stage Bonus on your pilots. This patch translates all the text the game shows into English.
 
@@ -19,9 +19,9 @@
 
 Three patches, each applied on its own to the same Japanese ROM:
 
-* **Standard** (`srw-compact-3-en-1.2.bps`): pilot names up to 6 letters (first name, nickname and last name), robot name up to 10 letters.
-* **Long Names** (`srw-compact-3-en-longnames-1.2.bps`): the same, but robot names can have up to 12 letters. Pilot names stay at 6 letters: I planned 8, but eight wide letters (W, M) did not fit the 6-cell name fields with the 12 px font and wrote over the labels.
-* **Debug** (`srw-compact-3-en-debug-1.2.bps`): the same translation as the standard patch, with a visible **Debug** entry added to the title menu. It opens the developers' own debug modes, which are in the original cartridge but cannot be reached from the title menu. Move the cursor right of LOAD (or right of CONTINUE if you have a suspended game) and press A on Debug. The menu has four entries:
+* **Standard** (`srw-compact-3-en-1.3.bps`): pilot names up to 6 letters (first name, nickname and last name), robot name up to 10 letters.
+* **Long Names** (`srw-compact-3-en-longnames-1.3.bps`): the same, but robot names can have up to 12 letters. Pilot names stay at 6 letters: I planned 8, but eight wide letters (W, M) did not fit the 6-cell name fields with the 12 px font and wrote over the labels.
+* **Debug** (`srw-compact-3-en-debug-1.3.bps`): the same translation as the standard patch, with a visible **Debug** entry added to the title menu. It opens the developers' own debug modes, which are in the original cartridge but cannot be reached from the title menu. Move the cursor right of LOAD (or right of CONTINUE if you have a suspended game) and press A on Debug. The menu has four entries:
   * **Battle Test:** the battle-animation test (background, units, portraits, attack, hit result, then the battle with its quotes). It is started with values taken from a real battle, because all-zero values freeze it. START plays the battle; afterwards the game continues on the chapter-1 map, as the original does.
   * **Viewer:** a portrait and unit-sprite viewer.
   * **Map Debug:** a map screen with the turn number, event flags and unit values, shown only as digits. The meaning of its fields is not known, so they are not labelled.
@@ -56,6 +56,7 @@ Three patches, each applied on its own to the same Japanese ROM:
 
 **Changelog**
 
+* **v1.3** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.2. Testing covered startup only, without a physical console.
 * **v1.2** (2026-12-01): labels that were wider than their space no longer spill into the next row. On the Unit Stats page the move type of water/ground/air units (Dragon Driller, Keradous, Shiramic) showed as `Wtr/Gnd` with `/Air` drawn over the `Move` label; it is now `W/G/A`. For ground/underground units (Getter Liger, Shin Getter-2) `Gnd/Und` lost part of its last letter; it is now `Gnd/UG`. An unused menu word `Counterattack!` became `Counter`. Found from a player report; thank you. Only menu text moved in the ROM (checked by comparing the 1.1 and 1.2 ROMs byte by byte), so saves keep working; I did not load a 1.1 save into 1.2. Apply the 1.2 patch to the original Japanese ROM, not to an English ROM. It applies to all three editions.
 * **v1.1** (2026-11-28): fixes after a player report. The status window of an enemy you have not scanned yet showed broken placeholders (and a wrong `S.Def`); they are now whole. Fifteen picture-only battle result words in the animated battle (CRITICAL, DOUBLE IMAGE, BEAM COAT, I-FIELD, MACH SP, AURA BARRIER, GETTER VISION, TRUE MACH SP, SHIELD, STEALTH CLOAK, OPEN GET, FLUID ARMOR, COUNTER, HYPER JAMMER, SWORD CUT) were still Japanese and are now English; the `???` on the Enemy tab got a 1 px margin. With battle animations off, the HIT! / MISS! / CRITICAL! captions were already English. Thanks to the player who sent screenshots. Saves keep working: the 1.0 and 1.1 builds differ only in pictures, window layout and the checksum (checked by comparing the two ROMs byte by byte; I did not load a 1.0 save into 1.1). Apply the 1.1 patch to the original Japanese ROM, not to an English ROM. It applies to all three editions.
 * **v1.0**: first public release.
@@ -135,18 +136,22 @@ Three patches, each applied on its own to the same Japanese ROM:
 
    ![Unit Stats page with the move type that 1.2 shortened to fit (W/G/A; 1.1 cut it to Wtr/Gnd and drew /Air over Move); the Dragon Driller was put in a saved map's slot for the picture (new in 1.2)](images/16-unit-type-fit.png)
 
+17. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/17-monochrome-startup.png)
+
 
 **How to patch**
 
 Apply one BPS file to the Japanese ROM **Super Robot Taisen Compact 3 (Japan).wsc** (8,388,608 bytes, CRC32 `188CA644`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. Every result is 8,388,608 bytes:
 
-* Standard: `srw-compact-3-en-1.2.bps`; the result should be CRC32 AC6D6A70.
-* Long Names edition: `srw-compact-3-en-longnames-1.2.bps`; the result should be CRC32 C9BC2ADA.
-* Debug edition: `srw-compact-3-en-debug-1.2.bps`; the result should be CRC32 3C9E8169.
+* Standard: `srw-compact-3-en-1.3.bps`; the result should be CRC32 330B4D14.
+* Long Names edition: `srw-compact-3-en-longnames-1.3.bps`; the result should be CRC32 093550F1.
+* Debug edition: `srw-compact-3-en-debug-1.3.bps`; the result should be CRC32 99EA90E5.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. Apply only one patch to the original ROM, not one on top of another.
 
-**Download:** `srw-compact-3-en-1.2.bps`, `srw-compact-3-en-longnames-1.2.bps` and `srw-compact-3-en-debug-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.2).
+**Download:** `srw-compact-3-en-1.3.bps`, `srw-compact-3-en-longnames-1.3.bps` and `srw-compact-3-en-debug-1.3.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/srw-compact-3-v1.3).
 
 **Known issues**
 

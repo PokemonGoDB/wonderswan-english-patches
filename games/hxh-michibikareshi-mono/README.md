@@ -1,4 +1,4 @@
-# Hunter x Hunter: Michibikareshi Mono (WonderSwan Color) - AI English translation patch v1.0
+# Hunter x Hunter: Michibikareshi Mono (WonderSwan Color) - AI English translation patch v1.1
 
 **Hunter x Hunter: Michibikareshi Mono** (ハンター×ハンター 導かれし者, "The Guided") is a story and investigation adventure for the WonderSwan Color, based on Yoshihiro Togashi's Hunter x Hunter (Bandai, 2001). It follows the Yorknew City arc: you move over a city map where the time of day matters, choose who to talk to and what to ask from command menus, fight the Phantom Troupe in a command battle, bid in the Cyber Auction and unlock a password bonus corner with mini games. It was released only in Japan. This patch translates all the text the game shows into English.
 
@@ -17,7 +17,7 @@
 
 **One patch**
 
-* `hxh-michibikareshi-mono-en-1.0`: the translation above, and nothing else. There is no developer menu in this game (I searched; see the technical notes), so there is no Debug Edition.
+* `hxh-michibikareshi-mono-en-1.1`: the translation above, and nothing else. There is no developer menu in this game (I searched; see the technical notes), so there is no Debug Edition.
 
 **How it was made: AI translation, independent checks, human decisions**
 
@@ -43,6 +43,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -94,14 +95,18 @@
 
    ![Ending caption: "And there, I met friends."](images/10-ending.png)
 
+11. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/11-monochrome-startup.png)
+
 
 **How to patch**
 
-Apply the BPS file to the Japanese ROM **Hunter X Hunter - Michibikareshi Mono (Japan).wsc** (4,194,304 bytes, CRC32 `9402BCA9`, SHA-1 `BC591FC24D3F8E94B70503FD8B6A35FA58151139`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes, `hxh-michibikareshi-mono-en-1.0.bps`; the result should be CRC32 `49CAF0EF` (SHA-1 `3A81C10200E0083D413CABB5DD94765E73C7996D`).
+Apply the BPS file to the Japanese ROM **Hunter X Hunter - Michibikareshi Mono (Japan).wsc** (4,194,304 bytes, CRC32 `9402BCA9`, SHA-1 `BC591FC24D3F8E94B70503FD8B6A35FA58151139`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes, `hxh-michibikareshi-mono-en-1.1.bps`; the result should be CRC32 `B78EEEB1` (SHA-1 `58413CD11A493D95BE684E1A9620CDC736E0BCB5`).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `9402BCA9`); another revision is refused or gives a wrong result. No other revision is known.
 
-**Download:** `hxh-michibikareshi-mono-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hxh-michibikareshi-mono-v1.0).
+**Download:** `hxh-michibikareshi-mono-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/hxh-michibikareshi-mono-v1.1).
 
 **Known issues**
 
@@ -117,7 +122,7 @@ It's a WonderSwan Color game, so keep the .wsc extension. You must provide your 
 * The text is stored as 16-bit little-endian words in message streams (glyph numbers below 0200h, control words above), described by 2,172 eight-byte descriptors in bank 36h, and drawn by one routine in the game. The patch hooks that routine in three places and adds a variable-width letter engine and a Latin font (13,093 bytes at ROM 0x35B3E0); a bit in the descriptor's bank byte marks an English message, stored as one byte per character, and the English text is repacked into the text banks, which have about 2.3 times the room of the Japanese glyph count.
 * The pictures use one LZ codec; 628 picture streams are catalogued, and the ones that carried Japanese were redrawn and recompressed in place.
 * I found no developer debug menu: a search of the text, the ROM's ASCII strings and the button routes I could trace turned up none. The only hidden content is the password bonus corner; its password table starts at ROM 0x36B70B.
-* The BPS file is 896,967 bytes. Applying it to the original gives the tested build byte for byte (checked with the project's patcher), and the ROM stays 4 MiB.
+* The BPS file is 897,574 bytes. Applying it to the original gives the tested build byte for byte (checked with the project's patcher), and the ROM stays 4 MiB.
 
 **A Note On My Justifications for AI Use**
 

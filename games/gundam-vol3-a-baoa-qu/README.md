@@ -1,4 +1,4 @@
-# Kidou Senshi Gundam Vol. 3: A Baoa Qu (WonderSwan Color) - AI English translation patch v1.1
+# Kidou Senshi Gundam Vol. 3: A Baoa Qu (WonderSwan Color) - AI English translation patch v1.2
 
 **Kidou Senshi Gundam Vol. 3: A Baoa Qu** (機動戦士ガンダム Vol.3 -A BAOA QU-, "Mobile Suit Gundam Vol. 3: A Baoa Qu") is Bandai's 2002 game for the WonderSwan Color, released only in Japan, and the last of three cartridges that retell the 1979 anime *Mobile Suit Gundam*. It covers episodes 31-43: the White Base back in space, Solomon, Lalah Sune and the Elmeth, and the final battle at A Baoa Qu. Each episode is told in story scenes, with mobile-suit battles in between; a new game can carry over Amuro's skill from the earlier volumes.
 
@@ -31,6 +31,7 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
 **Changelog**
 
+* **v1.2** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. Fixed the delay routine so the warning can blink without corrupting the display. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.1. Testing covered startup only, without a physical console.
 * **v1.1**: the title logo in English; the two sets of pictures the game never shows (a feature announcement and a second event-list layout) are translated; all four side stories checked on screen.
 * **v1.0**: first release.
 
@@ -158,13 +159,17 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
    ![The bridge: the pursuing ship will catch up in 20 minutes](images/28-bridge-catch-us.png)
 
+30. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/29-monochrome-startup.png)
+
 **How to patch**
 
-Apply `gundam-vol3-a-baoa-qu-en-1.1.bps` to the Japanese ROM "Kidou Senshi Gundam Vol. 3 - A Baoa Qu (Japan)" (CRC32 A9F5BF54) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is a 8 MB ROM with CRC32 E245AF80 (SHA-1 6b3146e8c5b5ea51a7bed47d8afbc607d6f91051).
+Apply `gundam-vol3-a-baoa-qu-en-1.2.bps` to the Japanese ROM "Kidou Senshi Gundam Vol. 3 - A Baoa Qu (Japan)" (CRC32 A9F5BF54) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is a 8 MB ROM with CRC32 88C35283 (SHA-1 3ed6d3b87ee2db46f3b6f19a61274e0bd36a5457).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `gundam-vol3-a-baoa-qu-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol3-a-baoa-qu-v1.1).
+**Download:** `gundam-vol3-a-baoa-qu-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol3-a-baoa-qu-v1.2).
 
 **Known issues**
 

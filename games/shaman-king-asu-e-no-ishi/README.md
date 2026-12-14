@@ -1,4 +1,4 @@
-# Shaman King: Asu e no Ishi (WonderSwan Color) - AI English translation patch v1.0
+# Shaman King: Asu e no Ishi (WonderSwan Color) - AI English translation patch v1.1
 
 **Shaman King: Asu e no Ishi** (シャーマンキング 未来への意志, "Shaman King: Will for the Future") is a story RPG for the WonderSwan Color, published by Bandai in 2002. Based on Hiroyuki Takei's manga *Shaman King*, it follows Yoh Asakura, Amidamaru, Anna, Manta, Ren, Horohoro, Ryu, Faust, Chocolove, Lyserg and the rest of the cast through 31 chapters from Funbari Hill to the Shaman Fight and the battles against Hao. Between story chapters you visit locations on the Funbari Hill map, grow your shamans and guardian ghosts on the Training Ground board using Five-Element Seals, and fight turn-based battles with Arts, elemental attacks and Over Souls; it also supports 2-player co-op link battles against the CPU. It was released only in Japan. This patch translates the whole game and redraws the pictures that carry lettering.
 
@@ -15,8 +15,8 @@
 
 **Two patches: Standard and Debug edition**
 
-* **Standard** (`shaman-king-asu-e-no-ishi-en-1.0.bps`): the full English translation above, with gameplay and menus unchanged. Play this one.
-* **Debug edition** (`shaman-king-asu-e-no-ishi-en-debug-1.0.bps`): the exact same translation plus a 99-byte patch that opens the developers' two unused screens from the `PUSH START BUTTON` title screen:
+* **Standard** (`shaman-king-asu-e-no-ishi-en-1.1.bps`): the full English translation above, with gameplay and menus unchanged. Play this one.
+* **Debug edition** (`shaman-king-asu-e-no-ishi-en-debug-1.1.bps`): the exact same translation plus a 99-byte patch that opens the developers' two unused screens from the `PUSH START BUTTON` title screen:
   * **Hold B + press START** for the **Test Menu** (mode `0Bh`): `Battle` starts a fixed cemetery battle against Silva and returns to the test menu; `Select 1–3` show `UNDER CONSTRUCTION`; B or START restarts cleanly from the copyright screen.
   * **Hold any Y button (Y1–Y4) + press START** for the **Portrait / Background Viewer** (mode `14h`): X up/down cycles characters, X left/right expressions, Y left/right backgrounds, Y up/down special-move cut-ins (clamped safely to `0–28` so it does not crash past the ends like the original). B restarts cleanly when the screen is still.
   * Pressing **START** alone plays the game identically to the standard patch. For testers; checked in an emulator only.
@@ -37,6 +37,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release (Standard and Debug edition).
 
 **Sources consulted**
@@ -102,16 +103,20 @@
 
     ![Staff credits](images/14-credits.png)
 
+15. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/15-monochrome-startup.png)
+
 **How to patch**
 
 Apply the BPS file to the Japanese ROM **Shaman King - Asu e no Ishi (Japan) (Rev 1).wsc** (4,194,304 bytes, CRC32 `34908CB4`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes:
 
-* Standard: `shaman-king-asu-e-no-ishi-en-1.0.bps`; the result should be CRC32 CAC549DB.
-* Debug edition: `shaman-king-asu-e-no-ishi-en-debug-1.0.bps`; the result should be CRC32 2B6AD9D5.
+* Standard: `shaman-king-asu-e-no-ishi-en-1.1.bps`; the result should be CRC32 2B105D02.
+* Debug edition: `shaman-king-asu-e-no-ishi-en-debug-1.1.bps`; the result should be CRC32 14473A20.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits the v1.1 dump (CRC32 `34908CB4`); another revision is refused or gives a wrong result.
 
-**Download:** `shaman-king-asu-e-no-ishi-en-1.0.bps`, `shaman-king-asu-e-no-ishi-en-debug-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.0).
+**Download:** `shaman-king-asu-e-no-ishi-en-1.1.bps`, `shaman-king-asu-e-no-ishi-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/shaman-king-asu-e-no-ishi-v1.1).
 
 **Known issues**
 

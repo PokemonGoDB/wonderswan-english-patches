@@ -1,10 +1,10 @@
-# Naruto: Konoha Ninpouchou (WonderSwan Color) - AI English translation patch v1.0
+# Naruto: Konoha Ninpouchou (WonderSwan Color) - AI English translation patch v1.1
 
 **NARUTO -ナルト- 木ノ葉忍法帖** (Naruto: Konoha Ninpouchou, "Konoha Ninja Arts") is Bandai's 2003 WonderSwan Color RPG based on the anime. The game follows Naruto and Team 7 through the start of the story, from the Academy to the Land of Waves, with extra missions woven in between. Battles are fought with seals: the player picks seal cards, and certain combinations of seals make jutsu. This patch translates the whole game into English.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
-**What you need:** the Japanese ROM of Naruto: Konoha Ninpouchou (4,194,304 bytes, CRC32 `71556E6A`). One patch applies to it and makes an **8 MiB** ROM (CRC32 `11D3625F`). There is also an optional second patch, a **Debug Menu** edition (see below).
+**What you need:** the Japanese ROM of Naruto: Konoha Ninpouchou (4,194,304 bytes, CRC32 `71556E6A`). One patch applies to it and makes an **8 MiB** ROM (CRC32 `01E7AD91`). There is also an optional second patch, a **Debug Menu** edition (see below).
 
 **What's translated**
 
@@ -18,7 +18,7 @@
 * **Credits** list the staff in Western order. The readings of the names are best guesses: no official English credit list was found.
 * **Saves:** the save format is unchanged, so a save should move between the Japanese and English version. This was not tested.
 
-**Debug Menu edition (optional):** `naruto-konoha-ninpouchou-en-debugmenu-1.0.bps` is the same translation with the cartridge's own developer menu switched on at power-on: a map with eight entries (stage and ending tests, a sound test). It is not for normal play, its own labels stay in Japanese, and it was only booted to its menu in the emulator.
+**Debug Menu edition (optional):** `naruto-konoha-ninpouchou-en-debugmenu-1.1.bps` is the same translation with the cartridge's own developer menu switched on at power-on: a map with eight entries (stage and ending tests, a sound test). It is not for normal play, its own labels stay in Japanese, and it was only booted to its menu in the emulator.
 
 **How it was made: AI translation, independent checks, human decisions**
 
@@ -42,6 +42,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release.
 
 **Sources consulted**
@@ -112,18 +113,22 @@
 
     ![Staff credits](images/15-credits.png)
 
+16. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/16-monochrome-startup.png)
+
 **How to patch**
 
 Apply the BPS file to the Japanese ROM in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS:
 
-* Standard: `naruto-konoha-ninpouchou-en-1.0.bps`; the Japanese ROM must have CRC32 71556E6A and the result should be CRC32 11D3625F.
-* Debug Menu edition: `naruto-konoha-ninpouchou-en-debugmenu-1.0.bps`; the result should be CRC32 AABA651B.
+* Standard: `naruto-konoha-ninpouchou-en-1.1.bps`; the Japanese ROM must have CRC32 71556E6A and the result should be CRC32 01E7AD91.
+* Debug Menu edition: `naruto-konoha-ninpouchou-en-debugmenu-1.1.bps`; the result should be CRC32 BA8EAAD5.
 
 The patched ROM is 8 MiB, twice the size of the original (4 MiB). It's a WonderSwan Color game, so keep the .wsc extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `naruto-konoha-ninpouchou-en-1.0.bps` and `naruto-konoha-ninpouchou-en-debugmenu-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.0).
+**Download:** `naruto-konoha-ninpouchou-en-1.1.bps` and `naruto-konoha-ninpouchou-en-debugmenu-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/naruto-konoha-ninpouchou-v1.1).
 
 **Known issues**
 

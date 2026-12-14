@@ -1,4 +1,4 @@
-# From TV Animation One Piece: Niji no Shima Densetsu (WonderSwan Color) - AI English translation patch v1.0
+# From TV Animation One Piece: Niji no Shima Densetsu (WonderSwan Color) - AI English translation patch v1.1
 
 **From TV Animation One Piece: Niji no Shima Densetsu** (From TV animation ワンピース 虹の島伝説, "Legend of Rainbow Island") is Bandai's 2001 One Piece RPG for the WonderSwan Color, released only in Japan. You play a new hero (DIAS by default), an orphaned 12-year-old street peddler in Loguetown who fights with a boomerang and wears his late father's pendant, the Proof of the Sea Folk. He joins the Straw Hats and Atori, a girl who carries the Proof of the King, to search for the legendary Rainbow Island. The voyage follows the manga through Reverse Mountain, Laboon and Whisky Peak (where Vivi and Karoo join), then sails on to the game's own islands: Silver Arrow, Royale Sun, Great Ground, Festa Circle and Rainbow Island itself. On the way you explore towns and islands, fight turn-based battles with a party of three, chat with the crew on deck to earn and engrave Marks of Friendship (the skills of the battle system), and check the wanted posters of the crews you run into. This patch translates it into English.
 
@@ -24,7 +24,7 @@ Characters, places and attacks use the official English names from the VIZ manga
 
 **The special edition: the developers' debug mode**
 
-The developers left a debug mode in the game that the retail cartridge always switches off at power-on. The special edition (`one-piece-niji-en-special-1.0.bps`) is the same English patch with it switched on:
+The developers left a debug mode in the game that the retail cartridge always switches off at power-on. The special edition (`one-piece-niji-en-special-1.1.bps`) is the same English patch with it switched on:
 
 * **Chapter select:** on the sea chart (at a new game or the start of a chapter), after the ship stops, press B. X1/X3 choose STAGE 01-09 and A starts that chapter.
 * **In battle**, at a turn's command input: hold START and press Y1/Y3 to switch to another of the game's 81 battles; hold B and press A to win the battle at once (rewards and level-ups follow).
@@ -33,6 +33,7 @@ The developers left a debug mode in the game that the retail cartridge always sw
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first release.
 
 **Sources consulted**
@@ -42,13 +43,13 @@ The developers left a debug mode in the game that the retail cartridge always sw
 
 **Images** (original on the left, English on the right)
 
-1. Copyright notice at power-on
-
-   ![Copyright notice at power-on](images/01-copyright.png)
-
-2. Title screen
+1. Title screen
 
    ![Title screen](images/02-title.png)
+
+2. Copyright notice at power-on
+
+   ![Copyright notice at power-on](images/01-copyright.png)
 
 3. The opening narration
 
@@ -202,24 +203,27 @@ The developers left a debug mode in the game that the retail cartridge always sw
 
    ![Learning a new move](images/40-learned-move.png)
 
+41. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/41-monochrome-startup.png)
+
 **How to patch**
 
 Apply the BPS to the Japanese ROM "From TV Animation One Piece - Niji no Shima Densetsu (Japan)" (CRC32 427056C4) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS:
 
-* Standard: `one-piece-niji-en-1.0.bps`, the result should be CRC32 AD5D5163.
-* Special edition (debug mode on): `one-piece-niji-en-special-1.0.bps`, the result should be CRC32 42912FF4.
+* Standard: `one-piece-niji-en-1.1.bps`, the result should be CRC32 0636754E.
+* Special edition (debug mode on): `one-piece-niji-en-special-1.1.bps`, the result should be CRC32 C73B6CFB.
 
 The patched ROM is **8 MB** (the original is 4 MB): the English needs more room, so the patch doubles the ROM. Use an emulator or a flash cart that takes 64 Mbit WonderSwan Color ROMs. It's a WonderSwan Color game, so keep the .wsc extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `one-piece-niji-en-1.0.bps`, `one-piece-niji-en-special-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/one-piece-niji-v1.0).
+**Download:** `one-piece-niji-en-1.1.bps`, `one-piece-niji-en-special-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/one-piece-niji-v1.1).
 
 **Known issues**
 
 * It hasn't been played start to finish by a person, and it was tested on emulators, not on real hardware. If you find leftover Japanese, cut text or a crash, please tell me where it happened.
 * A few things were checked without being seen in normal play: the final boss battle (its text was drawn in the game's own boxes and the screens around it were played), the Whisky Peak island map, the departure narration on the sea chart, and three sound-effect pictures (TWINKLE, SHOCK!, GA-BOOM!) and the healing bubble, which were redrawn and checked in their graphics but never caught on a frame.
-* The screen a mono WonderSwan shows for this colour-only game was not tested.
 
 **Technical notes (for the curious)**
 

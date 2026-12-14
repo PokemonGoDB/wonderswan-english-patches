@@ -1,4 +1,4 @@
-# Mikeneko Holmes: Ghost Panic (WonderSwan Color) - AI English translation patch v1.0
+# Mikeneko Holmes: Ghost Panic (WonderSwan Color) - AI English translation patch v1.1
 
 **Mikeneko Holmes: Ghost Panic** (サウンドコミック 三毛猫ホームズ ゴーストパニック, "Sound Comic: Mikeneko Holmes, Ghost Panic") is a "sound comic" for the WonderSwan Color, published by Kobunsha with Mint Julep under a Bandai licence in 2001 and played with the console held upright. It is based on Jiro Akagawa's *Mikeneko Holmes* mystery series. Tokyo detective Yoshitaro Katayama, his sister Harumi, his junior Ishizu and the calico cat Holmes go to a castle hotel in Germany, where a crown is swapped for a fake, guests are murdered and the castle is cut off. You read the story page by page in speech balloons over comic panels, with sound effects, and choose at the branch points; the story branches into 11 endings. It was released only in Japan. This patch translates the whole script and redraws the pictures that carry lettering. It comes as two editions: the standard one, and a Debug edition that opens the developers' hidden DEBUG_MODE menu.
 
@@ -17,8 +17,8 @@
 
 **Two patches: Standard and Debug edition**
 
-* **Standard** (`mikeneko-holmes-ghost-panic-en-1.0`): the translation above, and nothing else. Play this one.
-* **Debug edition** (`mikeneko-holmes-ghost-panic-en-debug-1.0`): the same translation, plus a small hook (110 bytes) that opens the developers' unused DEBUG_MODE menu. The menu is in the original ROM, but nothing in the original game calls it. In this edition, **hold B on the title screen** while the title picture waits for X3/X4, before you press either, and the menu opens. JUMP (K, a number, then A) starts the story at any of 1,219 listed script positions; SOUND plays the sound table; the F L G line does nothing; EXIT returns to the title. The labels are the developers' own English letters and codes, not chapter names. If B is not held the edition plays exactly like the standard one (240 of 240 screenshot checks over 4,800 idle frames were identical). It is for the curious, not for normal play.
+* **Standard** (`mikeneko-holmes-ghost-panic-en-1.1`): the translation above, and nothing else. Play this one.
+* **Debug edition** (`mikeneko-holmes-ghost-panic-en-debug-1.1`): the same translation, plus a small hook (110 bytes) that opens the developers' unused DEBUG_MODE menu. The menu is in the original ROM, but nothing in the original game calls it. In this edition, **hold B on the title screen** while the title picture waits for X3/X4, before you press either, and the menu opens. JUMP (K, a number, then A) starts the story at any of 1,219 listed script positions; SOUND plays the sound table; the F L G line does nothing; EXIT returns to the title. The labels are the developers' own English letters and codes, not chapter names. If B is not held the edition plays exactly like the standard one (240 of 240 screenshot checks over 4,800 idle frames were identical). It is for the curious, not for normal play.
 
 **How it was made: AI translation, independent checks, human decisions**
 
@@ -38,6 +38,7 @@
 
 **Changelog**
 
+* **v1.1** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.0. Testing covered startup only, without a physical console.
 * **v1.0**: first public release (standard and Debug edition).
 
 **Sources consulted**
@@ -107,17 +108,21 @@
 
    ![Debug edition only: the title, and the DEBUG_MODE menu (JUMP, SOUND, F L G, EXIT) opened by holding B](images/15-debug-menu.png)
 
+16. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/16-monochrome-startup.png)
+
 
 **How to patch**
 
 Apply the BPS file to the Japanese ROM **Mikeneko Holmes - Ghost Panic (Japan).wsc** (4,194,304 bytes, CRC32 `D75EFFC2`) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is 4,194,304 bytes:
 
-* Standard: `mikeneko-holmes-ghost-panic-en-1.0.bps`; the result should be CRC32 C75A6FF5.
-* Debug edition: `mikeneko-holmes-ghost-panic-en-debug-1.0.bps`; the result should be CRC32 96007859.
+* Standard: `mikeneko-holmes-ghost-panic-en-1.1.bps`; the result should be CRC32 DAC5EBEB.
+* Debug edition: `mikeneko-holmes-ghost-panic-en-debug-1.1.bps`; the result should be CRC32 5C95436D.
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it. The patch only fits this dump (CRC32 `D75EFFC2`); another revision is refused or gives a wrong result.
 
-**Download:** `mikeneko-holmes-ghost-panic-en-1.0.bps`, `mikeneko-holmes-ghost-panic-en-debug-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.0).
+**Download:** `mikeneko-holmes-ghost-panic-en-1.1.bps`, `mikeneko-holmes-ghost-panic-en-debug-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/mikeneko-holmes-ghost-panic-v1.1).
 
 **Known issues**
 

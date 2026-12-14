@@ -1,4 +1,4 @@
-# Kidou Senshi Gundam Vol. 1: Side 7 (WonderSwan Color) - AI English translation patch v1.1
+# Kidou Senshi Gundam Vol. 1: Side 7 (WonderSwan Color) - AI English translation patch v1.2
 
 **Kidou Senshi Gundam Vol. 1: Side 7** (機動戦士ガンダム Vol.1 〜SIDE7〜, "Mobile Suit Gundam Vol. 1: Side 7") is Bandai's 2001 game for the WonderSwan Color, released only in Japan, and the first of three cartridges that retell the 1979 anime *Mobile Suit Gundam*. This one covers episodes 1-12: Zeon's raid on Side 7, Amuro Ray climbing into the Gundam, the White Base's flight to Earth and the fight with Garma Zabi. Each episode is told in story scenes, with mobile-suit battles in between, and the crew's trust in Amuro rises and falls with how he fights.
 
@@ -29,6 +29,7 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
 **Changelog**
 
+* **v1.2** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. Fixed the delay routine so the warning can blink without corrupting the display. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.1. Testing covered startup only, without a physical console.
 * **v1.1**: the title logo in English.
 * **v1.0**: first release.
 
@@ -168,13 +169,17 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
    ![The Save Point screen: save data or continue without saving](images/31-save-point.png)
 
+33. Startup warning on the original monochrome WonderSwan
+
+   ![Startup warning on the original monochrome WonderSwan](images/32-monochrome-startup.png)
+
 **How to patch**
 
-Apply `gundam-vol1-side7-en-1.1.bps` to the Japanese ROM "Kidou Senshi Gundam Vol. 1 - Side 7 (Japan)" (CRC32 08C0247B) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is a 4 MB ROM with CRC32 19AC67B5 (SHA-1 5f3b81c2f7459b602fecb621d288cf4ddf5e640f).
+Apply `gundam-vol1-side7-en-1.2.bps` to the Japanese ROM "Kidou Senshi Gundam Vol. 1 - Side 7 (Japan)" (CRC32 08C0247B) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is a 4 MB ROM with CRC32 26C09D8C (SHA-1 20241632d63a4179c664c12842532df48be5b77f).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `gundam-vol1-side7-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol1-side7-v1.1).
+**Download:** `gundam-vol1-side7-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol1-side7-v1.2).
 
 **Known issues**
 
