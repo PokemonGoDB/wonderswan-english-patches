@@ -7,6 +7,10 @@ English translation patches for Japanese-only WonderSwan and WonderSwan Color ga
 > Nobody on the project is a professional translator. Please **don't upload these patches to romhacking sites**
 > (romhacking.net and the like).
 
+[Browse the full catalog on Retro Retold](https://retroretold.com/games/) to check compatible versions and apply patches in your browser.
+
+Featured game guides · [Tonpuusou](https://retroretold.com/games/tonpuusou/)
+
 ## Patches
 
 | Game | System | Version | Patch | Original ROM (CRC32) | Patched ROM (CRC32) |
@@ -122,7 +126,7 @@ the [Releases](https://github.com/PokemonGoDB/wonderswan-english-patches/release
 ## How to patch
 
 1. Get your own copy of the original Japanese ROM. Check its CRC32 against the table: a different revision won't work.
-2. Patch it in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/): choose the ROM (or the
+2. Patch it in your browser with the [Retro Retold patcher](https://retroretold.com/patcher/): choose the ROM (or the
    .zip it came in), and it recognises the game, checks the ROM, and saves the English one. Or apply the patch with
    [Floating IPS](https://www.smwcentral.net/?p=section&a=details&id=11474), beat, or
    [ROM Patcher JS](https://www.marcrobledo.com/RomPatcher.js/). BPS patches check the source ROM and refuse the
