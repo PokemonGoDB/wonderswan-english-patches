@@ -1,4 +1,4 @@
-# Star Hearts: Hoshi to Daichi no Shisha (WonderSwan Color) - AI English translation patch v1.4
+# Star Hearts: Hoshi to Daichi no Shisha (WonderSwan Color) - AI English translation patch v1.5
 
 **Star Hearts: Hoshi to Daichi no Shisha** (スターハーツ ～星と大地の使者～, "Star Hearts: Messenger of the Stars and the Earth") is Bandai's 2001 action RPG for the WonderSwan Color, released only in Japan. You play the child of Inde Village's chief, sent out on the day you come of age to free the land's spirits and fairies from the Evil Emperor Zorg. It is a top-down adventure with magic, animal abilities, weapon "Arts", charms you fit to your gear, a pet that hatches from a meteorite egg and fights other players' pets over the link cable, and an online bazaar on Bandai's WonderGate service.
 
@@ -50,6 +50,7 @@ Before v1.4 the English letters had no values, so every ordinary English name go
 
 **Changelog**
 
+* **v1.5** (2026-12-29) — Shops now show the correct selling price for the selected Talisman or Amulet. The amount paid was already correct. Giving the Rusty Sword to the smith now keeps the next weapon in your inventory. The same fix covers other weapon and armor handoffs. To recover an item you already lost, load a save from before the handoff. Codex made this update and tested it in an emulator.
 * **v1.4**: your hero's name sets the starting stats again, as in the Japanese game. In earlier versions every ordinary English name got the same stats, and with them the same treasure chests. Start a new game to see it; saves from v1.3 keep working and keep their stats. Nothing else changed.
 * **v1.3**: fixes the smith's menu: the first choice, "Weapons", was blank (it could still be chosen), and after opening it the screen wipes between rooms were garbled until another menu was opened. Earlier versions all had this (thanks to the player who reported it). Nothing else changed; your in-game saves from v1.2 keep working.
 * **v1.2**: fixes the game freezing in story scenes where a character's name tag is set (for example right after Tirawaka's introduction in the Holy Temple). This affected 1.0 and 1.1 in every such scene, 216 events in all; each one was checked in the fixed version. Your in-game saves from v1.1 keep working: just patch again and keep the save file next to the new ROM under the same name.
@@ -198,11 +199,11 @@ Before v1.4 the English letters had no values, so every ordinary English name go
 
 **How to patch**
 
-Apply `star-hearts-en-1.4.bps` to the Japanese ROM "Star Hearts - Hoshi to Daichi no Shisha (Japan)" (CRC32 138D1018) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is an 8 MB ROM with CRC32 C5636D5E (SHA-1 535dbdc9481fd8cce04dc6d4ecea49ba06762f19).
+Apply `star-hearts-en-1.5.bps` to the Japanese ROM "Star Hearts - Hoshi to Daichi no Shisha (Japan)" (CRC32 138D1018) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is an 8 MB ROM with CRC32 9955D4CB (SHA-1 b74836e022eac8c6299de6f55d704e59212b9d44).
 
 It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `star-hearts-en-1.4.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.4).
+**Download:** `star-hearts-en-1.5.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/star-hearts-v1.5).
 
 **Known issues**
 
