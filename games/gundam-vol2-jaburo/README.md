@@ -1,8 +1,10 @@
-# Kidou Senshi Gundam Vol. 2: Jaburo (WonderSwan Color) - AI English translation patch v1.2
+# Kidou Senshi Gundam Vol. 2: Jaburo (WonderSwan Color) - AI English translation patch v1.3
 
 **Kidou Senshi Gundam Vol. 2: Jaburo** (機動戦士ガンダム Vol.2 〜JABURO〜, "Mobile Suit Gundam Vol. 2: Jaburo") is Bandai's 2001 game for the WonderSwan Color, released only in Japan, and the second of three cartridges that retell the 1979 anime *Mobile Suit Gundam*. It covers episodes 13-30: Amuro's reunion with his mother, Ramba Ral and the Black Tri-Stars, the battle of Odessa and the attack on the Federation's headquarters at Jaburo. Each episode is told in story scenes, with mobile-suit battles in between; a new game can carry over Amuro's skill from Vol. 1.
 
 This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their own patch and their own page.
+
+Choose **Stories Unlocked** to play Sayla’s Memories and Kai’s Memories offline, or **WonderGate** to experience the original connection sequence. Both editions include the full English game. The standard v1.2 patch is unchanged.
 
 > **Please read:** this translation was made **with AI** (Claude), as a hobby project. A person (me) made every judgement call before release, but nobody on the project is a professional translator. I'm sharing it as it is for anyone who wants to play. Please **don't upload it to romhacking sites** (romhacking.net and the like). It may not be up to the standard of a real fan translation and it doesn't belong there.
 
@@ -13,12 +15,20 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 * Everything drawn as a picture: the title logo (MOBILE SUIT GUNDAM), the episode title cards, the battle report panel, the carry-over panel and the bonus-mode panel.
 * WonderGate: Sayla's side-story downloads, the phone keypad (OK / CANCEL / DEFAULT) and the side stories themselves (Sayla's and Kai's Memories).
 
+**WonderGate edition**
+
+With `gundam-vol2-jaburo-en-wondergate-1.3.bps`, **Wonder Gate** appears on the title screen from the start. You’ll see Sayla’s introduction and the original phone keypad. Select a story, answer **Yes** to “Download it?” and confirm the call with a compatible adapter emulator such as [RevivalGate](https://retroretold.com/revival-gate/play/). Bandai’s service has closed. The setup guide covers Swan Revival Link and other ways to emulate the adapter. Both stories are on the cartridge. In testing, the game dialled `##` and hung up without transferring any story data.
+
+**Stories Unlocked edition**
+
+With `gundam-vol2-jaburo-en-unlocked-1.3.bps`, choose **Wonder Gate** on the title screen to go straight to the story list. Highlight **Sayla’s Memories** or **Kai’s Memories** and press **A** to play. Press **B** at the list to return to the title. You can play either story as often as you like, even on a fresh game with no adapter or internet connection.
+
 **How it was made: AI translation, independent checks, human decisions**
 
-* Claude translated everything directly from the Japanese in the ROM and did all the hacking. The game's text engine draws English with a variable-width font, with the letters, the page breaks and the colours added to the engine; the English text is moved to free space and every reference to it is rewritten. Every picture with words in it was redrawn in the original's lettering.
+* Claude translated the original Japanese script and programmed the English text and graphics changes. The game's text engine draws English with a variable-width font, with the letters, the page breaks and the colours added to the engine; the English text is moved to free space and every reference to it is rewritten. Every picture with words in it was redrawn in the original's lettering.
 * Five separate Claude reviewers checked the three games against the Japanese, packet by packet. Their findings were verified and fixed.
 * On screen: every page of every story message was drawn in the game's own box, and every one of the 7,304 English rows was compared pixel for pixel with what it should look like (anything cut short, drawn over or missing would show). Random walks through menus, battles and the map looked for leftover Japanese, with sample screenshots checked by eye. The attract loop, the ending and the staff credits were seen on screen, every graphics resource was examined for lettering, and the screens were compared side by side with the original for alignment.
-* Online: the WonderGate download was played for real against a private copy of Swan Revival's server, on both the original and the English ROM, and the downloaded side story was played in English. The live server was not used for testing.
+* Both stories ran through to the title in each special edition in an emulator. The WonderGate edition used an emulated adapter. Stories Unlocked also worked without an adapter and issued no adapter commands with one attached.
 * The judgement calls (official English names, ranks and forms of address, catchphrases, the title cards, the logo) were listed with the Japanese and the options, and I decided all 30 by hand (for the three volumes together).
 * English patches for these games already exist elsewhere. This is an independent translation: those patches were used only to compare which parts of the ROM they change, to make sure no text had been missed. Their English wasn't read or used.
 
@@ -26,10 +36,11 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
 * The title logo is redrawn in English (my call, after 1.0): MOBILE SUIT over GUNDAM, in the original logo's colours, outline and slant.
 * The carry-over reads the previous volume's data the same way as the original.
-* The bonus mode (event and sound test) opens after you clear the game, as in the original.
+* Neither special edition changes campaign progress or unlocks the separate Bonus menu.
 
 **Changelog**
 
+* **v1.3** (2026-12-29) — Codex added two optional editions, WonderGate and Stories Unlocked. Both make the side stories accessible from the title screen. The standard patch remains at v1.2.
 * **v1.2** (2026-12-14) — The startup notice on an original monochrome WonderSwan is now in English. Fixed the delay routine so the warning can blink without corrupting the display. The game still requires Color hardware. Codex made this update. Startup was checked in an emulator using both hardware IDs. All six Color captures through frame 1,200 matched v1.1. Testing covered startup only, without a physical console.
 * **v1.1**: the title logo in English; the staff roll and every character's game-over lines checked on screen.
 * **v1.0**: first release.
@@ -38,7 +49,7 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
 * Japanese text: the WonderSwan Color ROM itself.
 * Names: Bandai's official English spellings (its English Gundam Card Game database), and the English dub's episode titles for the title cards. A few minor characters have no official English spelling; theirs are ours.
-* WonderGate behaviour: the game's code and Swan Revival's server.
+* [Bandai’s pre-release notice](https://web.archive.org/web/20010810022921/http://www.swan.channel.or.jp/swan/software/line_up/gundamvol2/index.html) withdrew WonderGate support. In an emulator test of the Japanese game’s ending, the progress counter skipped from 29 to 31. The unlock check expected 30, so saving after Episode 30 left Wonder Gate hidden.
 
 **Images** (original on the left, English on the right)
 
@@ -166,18 +177,27 @@ This patch translates it into English. Vol. 1, Vol. 2 and Vol. 3 each have their
 
    ![Startup warning on the original monochrome WonderSwan](images/30-monochrome-startup.png)
 
+32. The Wonder Gate title option in both special editions
+
+   ![The Wonder Gate title option in both special editions](images/31-special-editions.png)
+
+33. Kai remembers Miharu in Stories Unlocked
+
+   ![Kai remembers Miharu in Stories Unlocked](images/32-kai-memories.png)
+
 **How to patch**
 
-Apply `gundam-vol2-jaburo-en-1.2.bps` to the Japanese ROM "Kidou Senshi Gundam Vol. 2 - Jaburo (Japan)" (CRC32 39A1391A) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result is a 8 MB ROM with CRC32 4B4949D0 (SHA-1 826fc99841a0a19d44330c890831916628b84346).
+Apply **one** of the three patches to the Japanese ROM "Kidou Senshi Gundam Vol. 2 - Jaburo (Japan)" (CRC32 39A1391A) with the [Retro Retold patcher](https://retroretold.com/patcher/), Floating IPS, beat or ROM Patcher JS. Start with your own clean Japanese copy each time. Keep the .wsc extension on the 8 MiB result.
 
-It's a WonderSwan Color game, so keep the .wsc extension. You must provide your own copy of the original Japanese game to apply it.
+* Standard: `gundam-vol2-jaburo-en-1.2.bps`, result CRC32 4B4949D0 (SHA-1 826fc99841a0a19d44330c890831916628b84346).
+* WonderGate edition: `gundam-vol2-jaburo-en-wondergate-1.3.bps`, result CRC32 886B37B6 (SHA-1 0e3837c35579908eef8b6d3a694a1e8c2cb0f50e).
+* Stories Unlocked edition: `gundam-vol2-jaburo-en-unlocked-1.3.bps`, result CRC32 AA42AE4F (SHA-1 d5b2408ca6ce933561bdeabf7051b67437ed048f).
 
-**Download:** `gundam-vol2-jaburo-en-1.2.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.2).
+**Download:** `gundam-vol2-jaburo-en-1.2.bps`, `gundam-vol2-jaburo-en-wondergate-1.3.bps`, `gundam-vol2-jaburo-en-unlocked-1.3.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/gundam-vol2-jaburo-v1.3).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. The opening, battles, the battle report, game over, the bonus mode, the WonderGate download and its side story were played; the text of the other episodes was checked in the game's own box. The staff roll and every character's game-over lines were seen on screen with test ROMs.
-* Bandai's WonderGate server is long gone. Swan Revival's server supports this game's WonderGate features.
+* Testing for v1.3 covered startup, title menus, both side stories and returning to the main game in an emulator. Physical hardware and a complete playthrough of the campaign remain untested.
 * If you find leftover Japanese or anything broken, please tell me where it happened.
 
 **Technical notes (for the curious)**
