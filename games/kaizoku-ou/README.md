@@ -1,4 +1,4 @@
-# From TV Animation One Piece: Mezase Kaizoku Ou! (WonderSwan) - AI English translation patch v1.0
+# From TV Animation One Piece: Mezase Kaizoku Ou! (WonderSwan) - AI English translation patch v1.1
 
 **From TV Animation One Piece: Mezase Kaizoku Ou!** (From TV animation ワンピース めざせ海賊王!, "Aim to be King of the Pirates!") is Bandai's 2000 One Piece game for the original (monochrome) WonderSwan, released only in Japan. It is a board game on the sea: you lay route cards to sail Luffy's ship across each chapter's map, recruit crewmates, fight the villains of the early story (Alvida, Morgan, Buggy, Kuro, Krieg, Arlong) and pick up items and treasure on the way, over six chapters from Romance Dawn to Loguetown plus an Extra stage. Up to four players can share one WonderSwan in the multiplayer board game, and there is a Strongest Pirate Tournament (build a three-member crew and fight the CPU crews), Carddass Hyper Battle (a card game for 2-4 players with the system turned sideways), three mini-games (the Baratie eating contest, a cannon battle against the Marines, and Mihawk), and link-cable crew trading. This patch translates it into English.
 
@@ -18,7 +18,7 @@ Characters, places and attacks use the official English names from the VIZ manga
 
 **How it was made: AI translation, independent checks, human decisions**
 
-* Claude translated everything directly from the Japanese in the ROM and did all the hacking: a variable-width font, a 2 MB ROM, English name entry and about 90 redrawn pictures.
+* Claude translated everything directly from the Japanese in the ROM and did all the hacking: a variable-width font, a 2 MB ROM, English name entry and more than 100 redrawn pictures.
 * A separate, independent Claude reviewer checked the whole game against the Japanese; its findings were verified and fixed.
 * On screen: every text box of the story played through the game's own boxes with every character the game drew logged (no Japanese left), every page of the script drawn on screen, a whole tournament, a four-player eating contest, Carddass battles and the chapter clear played, the attract mode watched from power-on, and every screen compared with the Japanese, enlarged, for centring and spacing.
 * Link play was tested by linking two emulated WonderSwans, English with English and English with Japanese.
@@ -30,6 +30,7 @@ Trading a crew over the link cable (Settings > Send Personal Data on one system,
 
 **Changelog**
 
+* **v1.1** (2026-12-30): fixes words that were still Japanese. In battle, the speech bubble when a character reaches a dead end now says "Attack" / "Failed!" (thanks to the player who reported it). A search through all the game's sprite pictures found more, now in English too: the eight event cards (KING, WHIRL, ROCK, WAIT, CANNON, two WIND cards and FLOW), the TAIL WIND / HEAD WIND sign, the SKIP! bubble, the TRAP! square and the pressed Attack, Special and Item buttons of the Mihawk mini-game. The eating contest's GIVEUP! has its "!" back, which v1.0 had erased by mistake. Only pictures changed. Claude chose the wording of these new pictures.
 * **v1.0**: first release.
 
 **Sources consulted**
@@ -200,19 +201,23 @@ Trading a crew over the link cable (Settings > Send Personal Data on one system,
 
    ![Carddass: place the console on the play area, then press START](images/40-carddass-place-console.png)
 
+41. Battle: the dead-end bubble (v1.0 on the left, v1.1 on the right)
+
+   ![Battle: the dead-end bubble in v1.0 and v1.1](images/41-battle-bubble.png)
+
 **How to patch**
 
-Apply `kaizoku-ou-en-1.0.bps` to the Japanese ROM "From TV Animation One Piece - Mezase Kaizoku Ou! (Japan)" (CRC32 F2E362B8) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 30F6CAAF.
+Apply `kaizoku-ou-en-1.1.bps` to the Japanese ROM "From TV Animation One Piece - Mezase Kaizoku Ou! (Japan)" (CRC32 F2E362B8) in your browser with the [Swan Revival patcher](https://swanrevival.com/patcher/), or with Floating IPS, beat or ROM Patcher JS. The result should be CRC32 A0D6CC1B.
 
 The patched ROM is **2 MB** (the original is 1 MB): the English needs more room, so the patch doubles the ROM. It's a WonderSwan (mono) game, so keep the .ws extension.
 
 You must provide your own copy of the original Japanese game to apply it.
 
-**Download:** `kaizoku-ou-en-1.0.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.0).
+**Download:** `kaizoku-ou-en-1.1.bps` on the [release page](https://github.com/PokemonGoDB/wonderswan-english-patches/releases/tag/kaizoku-ou-v1.1).
 
 **Known issues**
 
-* It hasn't been played start to finish by a person. If you find leftover Japanese, cut text or a crash, please tell me where it happened.
+* It hasn't been played start to finish by a person. Most of the pictures new in v1.1 were checked by making the game show them, not by meeting them in normal play. If you find leftover Japanese, cut text or a crash, please tell me where it happened.
 * Link play was tested between two emulated systems, not on real hardware.
 * The mini-games' rules pages (shown in the board game's versions of the mini-games) were checked in a test display, not in their own box.
 
@@ -221,7 +226,7 @@ You must provide your own copy of the original Japanese game to apply it.
 * The game prints every character into its own 16x16 cell. The patch adds a variable-width renderer that packs English letters by their pixel width into the same tiles, in all three orientations (horizontal and both sideways Carddass screens), and draws fast enough for screens the game redraws every other frame.
 * The ROM is expanded from 1 MB to 2 MB: the game moves to the upper half and the English script goes in the lower half.
 * Names the game copies into fixed four-character fields (tournament members, CPU crews) use single codes that expand to whole words.
-* About 90 words drawn as pictures are redrawn in their tile sets; where the original shares tiles between two pictures (two mode-select bubbles, the roulette reactions, two Extras buttons), one of them gets its own tiles.
+* More than 100 words drawn as pictures are redrawn in their tile sets; where the original shares tiles between two pictures (two mode-select bubbles, the roulette reactions, two Extras buttons), one of them gets its own tiles.
 
 **A Note On My Justifications for AI Use**
 
